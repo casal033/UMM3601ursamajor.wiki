@@ -1,6 +1,6 @@
 Iteration #1
 ==============
-[plansandgoals](#plansandgoals) <br>
+[plansandgoals](#Schedule) <br>
 [Predicted Complications](#PredictedComp)
 
 
