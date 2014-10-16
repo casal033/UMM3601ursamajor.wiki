@@ -1,6 +1,6 @@
 Iteration #1
 ==============
-Initial Plans and Goals [Initial goals / plans] <br>
+Initial Plans and Goals [Initial goals / plans][] <br>
 [Predicted Complications](#PredictedComp)
 
 
