@@ -1,8 +1,11 @@
 Iteration #1
 ==============
+[Initial Plans and Goals](#InitialPLans)
+[Predicted Complications](#PredictedComp)
+
 
 ##Group
-####360NoCode
+#####360NoCode
 - Joseph T.
 - Peter H.
 - Nic R.
@@ -16,6 +19,7 @@ Iteration #1
 - Joseph: pretty much any time.
 - Nic: Anytime after 4, not really Monday nights.
 
+<a name="InitialPlans"></a>
 ##Initial goals / plans:
 - Set up project / environment and make placeholder site.
 -- As of 10/8, got it all set up and began work.
@@ -33,6 +37,7 @@ Iteration #1
 - Make it look as it might for later on in the project.
 -- Currently, form looks pretty similar to familiar ones. Web pages are certainly not final yet.
 
+<a name="PredictedComp"></a>
 ##Predicted Complications:
 - Balance between database and Google drive for storage.
 -- For this iteration, we decided to focus on just having form data stored in a database. No Google Drive integration.
