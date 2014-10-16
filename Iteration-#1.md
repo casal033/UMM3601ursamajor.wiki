@@ -12,7 +12,7 @@ Iteration #1
 - Jacob O.
 - Mitch F.
 
-##Schedule
+#####Schedule
 - Mitch: Weekends, late.
 - Peter: Anytime after 4, except Sunday.
 - Jacob: After 4, most weekends.
