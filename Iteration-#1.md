@@ -1,9 +1,5 @@
 Iteration #1
 ==============
-[plansandgoals](#Schedule) <br>
-[Predicted Complications](#PredictedComp)
-
-
 ##Group
 #####360NoCode
 - Joseph T.
@@ -36,7 +32,6 @@ Iteration #1
 - Make it look as it might for later on in the project.
 -- Currently, form looks pretty similar to familiar ones. Web pages are certainly not final yet.
 
-<a name="PredictedComp"></a>
 ##Predicted Complications:
 - Balance between database and Google drive for storage.
 -- For this iteration, we decided to focus on just having form data stored in a database. No Google Drive integration.
