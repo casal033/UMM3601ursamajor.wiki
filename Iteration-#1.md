@@ -1,7 +1,7 @@
 Iteration #1
 ==============
 [Initial Goals](#goals) <br>
-[Predicted Complications](#complications)
+[Predicted Complications](#complications) <br>
 [Progress Reports](#progressReports)
 
 ##Group
