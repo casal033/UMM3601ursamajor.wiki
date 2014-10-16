@@ -41,3 +41,29 @@ Iteration #1
 - Figuring out how access to api stuff is restricted on a per-user basis?
 -- Until we figure this out, it seems as though we will be unable to make use of the database.
 - Validating that actual emails are entered instead of just strings.
+
+## Progress Reports
+#### 10-10
+- Peter attempted to tackle a CSS issue with one of the form controls.
+- More than half the form's HTML and Angular is complete.
+- Mitch integrated the sign in with google. Still need to modify so that is the initial page seen.
+- A component was added to display a list of submissions wherever the component is desired.
+-- Needs too be made to only show relevant submissions, but it will help with testing database storage.
+
+#### 10-14
+- Joe pulled the submission form from KK and updated it to work with our app.
+- Jacob updated angular to store the submission data in a data structure in the controller.
+- Joe worked to get a submission stored in the database. Seems to be working. Further testing required.
+- Nic and Mitch updated the routing to be user specific and contain the submission form.
+- Peter updated CSS for the home page and the submission form.
+
+#### 10-15
+- Database is fully working to store submitted applications.
+- Added filters for the submission component.
+- Finished cleaning up the submission form.
+- Updated seeds for database for presentation.
+- Made Home page look presentable.
+- Made it so you can't see a submission button without being logged in.
+- Added extra junk to the form. Collapse doesn't work for firefox.
+- Fixed the picture.
+
