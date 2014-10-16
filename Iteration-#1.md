@@ -1,6 +1,6 @@
 Iteration #1
 ==============
-[Initial Plans and Goals](#Initial goals / plans) <br>
+[Initial Plans and Goals](#Initial goals / plans)
 [Predicted Complications](#PredictedComp)
 
 
@@ -19,7 +19,6 @@ Iteration #1
 - Joseph: pretty much any time.
 - Nic: Anytime after 4, not really Monday nights.
 
-<a name="InitialPlans"></a>
 ##Initial goals / plans:
 - Set up project / environment and make placeholder site.
 -- As of 10/8, got it all set up and began work.
