@@ -1,6 +1,6 @@
 Iteration #1
 ==============
-[[link | #Schedule]]
+[Initial Goals](#goals)
 
 ##Group
 #####360NoCode
@@ -17,6 +17,7 @@ Iteration #1
 - Joseph: pretty much any time.
 - Nic: Anytime after 4, not really Monday nights.
 
+<a name="goals" />
 ##Initial goals / plans:
 - Set up project / environment and make placeholder site.
 -- As of 10/8, got it all set up and began work.
