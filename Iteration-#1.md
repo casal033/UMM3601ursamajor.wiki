@@ -50,6 +50,10 @@ Iteration #1
 -- Until we figure this out, it seems as though we will be unable to make use of the database.
 - Validating that actual emails are entered instead of just strings.
 
+#### Notes after Iteration #1 presentation
+It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
+so). Solutions to this suggested by the customer primarily included creating a control panel to effortlessly edit the form and have database models and views update automatically, or moving to using google as the primary means of data storage and handling as opposed to a database.
+
 <a name="testingAndStuff" />
 ##Testing & pair programming
 - All Angular for the submission form has been tested manually by displaying the data through data-binding upon input.
