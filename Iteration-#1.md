@@ -51,6 +51,28 @@ Iteration #1
 
 <a name="testingAndStuff" />
 ##Testing & pair programming
+- All Angular for the submission form has been tested manually by displaying the data through data-binding upon input.
+- All CSS has been tested for any given change visually. More specifically, a change is made, and we watch carefully where it was changed at.
+- Data base storage is being tested by viewing the entries in the plug-in, in the browser, and via a component that was created to view a submission list.
+-- 9-15:  We have, in fact, tested the database using all those means.
+- Log-in has been tested using an actual Google account not made for our testing purposes to check that it was recognized.
+- Submission form is being double-checked to make sure it includes all the necessary information from the old form.
+
+- When we met up, we always had at least 4 people.
+- Pair programming was employed near constantly as we almost always had 2 people at a workstation pair programming.
+- Examples include: (first is driver, second is navigator)
+-- Jacob and Mitch for angular.
+-- Joseph and Jacob for Angular.
+-- Jacob and Nic for Angular.
+-- Peter and Joseph for CSS.
+-- Peter and Nic for CSS.
+-- Mitch and Nic for Google login.
+-- Nic and Peter for CSS.
+-- Joseph and Mitch for Database.
+-- Nic and Peter for submission component.
+-- Nic and Joseph for submission display
+-- Joseph and Nic for submission display filters
+-- There are certainly more examples than this...
 
 <a name="progressReports" />
 ## Progress Reports
