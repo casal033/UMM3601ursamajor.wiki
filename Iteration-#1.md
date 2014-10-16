@@ -2,7 +2,8 @@ Iteration #1
 ==============
 [Initial Goals](#goals) <br>
 [Predicted Complications](#complications) <br>
-[Progress Reports](#progressReports)
+[Progress Reports](#progressReports) <br>
+[Testing and Pair Programming](#testingAndStuff)
 
 ##Group
 #####360NoCode
@@ -47,6 +48,9 @@ Iteration #1
 - Figuring out how access to api stuff is restricted on a per-user basis?
 -- Until we figure this out, it seems as though we will be unable to make use of the database.
 - Validating that actual emails are entered instead of just strings.
+
+<a name="testingAndStuff" />
+##Testing & pair programming
 
 <a name="progressReports" />
 ## Progress Reports
