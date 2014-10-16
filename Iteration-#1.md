@@ -2,6 +2,7 @@ Iteration #1
 ==============
 [Initial Goals](#goals) <br>
 [Predicted Complications](#complications)
+[Progress Reports](#progressReports)
 
 ##Group
 #####360NoCode
@@ -47,6 +48,7 @@ Iteration #1
 -- Until we figure this out, it seems as though we will be unable to make use of the database.
 - Validating that actual emails are entered instead of just strings.
 
+<a name="progressReports" />
 ## Progress Reports
 #### 10-10
 - Peter attempted to tackle a CSS issue with one of the form controls.
