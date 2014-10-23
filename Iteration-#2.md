@@ -1,0 +1,63 @@
+Iteration #2
+==============
+[Initial Goals](#goals) <br>
+[Predicted Complications](#complications) <br>
+[Testing and Pair Programming](#testingAndStuff) <br>
+[Progress Reports](#progressReports) 
+
+
+##Group
+#####720NoCode
+- Matt K.
+- Peter H.
+- Nic R.
+- Jacob O.
+- Mags C.
+
+
+#####Schedule
+- Matt: After 4 T,TH. After 2, M,W. Weekends good.
+- Peter: Anytime after 4, except Sunday.
+- Jacob: After 4, most weekends.
+- Joseph: pretty much any time.
+- Nic: Anytime after 4, not really Monday nights.
+- Mags: Free T,TH mostly. Free after 4:30 M,F. W kinda busy. Weekends mostly open.
+
+<a name="goals" />
+##Initial goals / plans:
+- __Story__: Make the form text editable.
+-- 
+- __Story__: Get submission form "production" ready.
+--
+- __Story__: Get the different users able to log in.
+-- 
+- Have to be logged in to do stuff.
+-- 
+
+##Additional goals / hopes:
+- Filter submission list based on users.
+-- 
+- Make this stuff only work for MORRIS Google accounts.
+-- 
+
+<a name="complications" />
+##Predicted Complications:
+- Being production ready for the form might not mean what our customers (Elena) wants it to mean.
+-- 
+- Filtering out non UMM/UMN Google logins.
+-- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
+- Figuring out how access to api stuff is restricted on a per-user basis?
+
+#### Notes after Iteration #1 presentation
+It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
+so). Solutions to this suggested by the customer primarily included creating a control panel to effortlessly edit the form and have database models and views update automatically, or moving to using google as the primary means of data storage and handling as opposed to a database.
+
+<a name="testingAndStuff" />
+##Testing & pair programming
+
+
+<a name="progressReports" />
+## Progress Reports
+#### 10-23
+
+
