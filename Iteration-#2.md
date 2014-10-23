@@ -29,7 +29,7 @@ Iteration #2
 - __Story__: Make the form text editable.
 -- 
 - __Story__: Get submission form "production" ready.
---
+-- Involves making sure text doesn't run off the side for the submission list.
 - __Story__: Get the different users able to log in.
 -- 
 - __Story__: Have to be logged in to do stuff.
