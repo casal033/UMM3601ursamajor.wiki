@@ -31,7 +31,7 @@ Iteration #2
 --
 - __Story__: Get the different users able to log in.
 -- 
-- Have to be logged in to do stuff.
+- __Story__: Have to be logged in to do stuff.
 -- 
 
 ##Additional goals / hopes:
