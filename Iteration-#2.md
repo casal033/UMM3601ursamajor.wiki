@@ -25,21 +25,15 @@ Iteration #2
 <a name="goals" />
 ##Initial goals / plans:
 - Make the stuff work.
--- 
 - __Story__: Make the form text editable.
--- 
 - __Story__: Get submission form "production" ready.
 -- Involves making sure text doesn't run off the side for the submission list.
 - __Story__: Get the different users able to log in.
--- 
 - __Story__: Have to be logged in to do stuff.
--- 
 
 ##Additional goals / hopes:
 - Filter submission list based on users.
--- 
 - Make this stuff only work for MORRIS Google accounts.
--- 
 
 <a name="complications" />
 ##Predicted Complications:
