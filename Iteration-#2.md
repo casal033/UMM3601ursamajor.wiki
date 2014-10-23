@@ -14,7 +14,6 @@ Iteration #2
 - Jacob O.
 - Mags C.
 
-
 #####Schedule
 - Matt: After 4 T,TH. After 2, M,W. Weekends good.
 - Peter: Anytime after 4, except Sunday.
@@ -25,6 +24,8 @@ Iteration #2
 
 <a name="goals" />
 ##Initial goals / plans:
+- Make the stuff work.
+-- 
 - __Story__: Make the form text editable.
 -- 
 - __Story__: Get submission form "production" ready.
