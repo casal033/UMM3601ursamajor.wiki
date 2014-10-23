@@ -38,7 +38,6 @@ Iteration #2
 <a name="complications" />
 ##Predicted Complications:
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
--- 
 - Filtering out non UMM/UMN Google logins.
 -- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
 - Figuring out how access to api stuff is restricted on a per-user basis?
@@ -54,5 +53,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
 <a name="progressReports" />
 ## Progress Reports
 #### 10-23
-
+- Created the new wiki page.
+- Decided on user stories and informed customer of them.
+- Met with customer and got approval to only shoot for editable form questions.
+- Started removing hard coding in HTML submission form.
 
