@@ -42,6 +42,7 @@ Iteration #2
 - Filtering out non UMM/UMN Google logins.
 -- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
 - Figuring out how access to api stuff is restricted on a per-user basis?
+-Auth.login within the subform controller is always returning TRUE
 
 #### Notes after Iteration #1 presentation
 It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
