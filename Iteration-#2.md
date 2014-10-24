@@ -25,7 +25,7 @@ Iteration #2
 <a name="goals" />
 ##Initial goals / plans:
 - Make the stuff work.
-- __Story__: Make the form text editable.
+- __Story__: Make the submission form text editable.
 - __Story__: Get submission form "production" ready.
 -- Involves making sure text doesn't run off the side for the submission list.
 - __Story__: Get the different users able to log in.
@@ -38,6 +38,7 @@ Iteration #2
 <a name="complications" />
 ##Predicted Complications:
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
+-- Steph has approved only having the text of the submission form being editable. (10/23)
 - Filtering out non UMM/UMN Google logins.
 -- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
 - Figuring out how access to api stuff is restricted on a per-user basis?
@@ -57,4 +58,9 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Decided on user stories and informed customer of them.
 - Met with customer and got approval to only shoot for editable form questions.
 - Started removing hard coding in HTML submission form.
+- Fixed issue with sources and made it non-static.
+- Fixed abstracts going off the page on the submission list component.
+- Fixed user getting log-in page when logged in.'
+
+### 10-26
 
