@@ -42,7 +42,7 @@ Iteration #2
 - Filtering out non UMM/UMN Google logins.
 -- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
 - Figuring out how access to api stuff is restricted on a per-user basis?
--Auth.login within the subform controller is always returning TRUE
+- Auth.login within the subform controller is always returning TRUE
 
 #### Notes after Iteration #1 presentation
 It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
@@ -50,6 +50,15 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 <a name="testingAndStuff" />
 ##Testing & pair programming
+- Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
+- Tested various final touches that were being made to the submission form.
+
+- Here are a few of the various examples of pair programming:
+-- Jacob and Matt testing/fixing the submission form.
+-- Nic and Mags trying to figure out having different users.
+-- Peter and Matt fixing some hard coding in the submission form.
+
+- Almost never had someone working completely alone without others to help or watch.
 
 
 <a name="progressReports" />
@@ -64,4 +73,6 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Fixed user getting log-in page when logged in.'
 
 ### 10-26
+- Tested to make sure all data is stored properly to the database.
+- Fixed issue with nulls showing up in the array of sponsors.
 
