@@ -58,6 +58,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
 -- Jacob and Matt testing/fixing the submission form.
 -- Nic and Mags trying to figure out having different users.
 -- Peter and Matt fixing some hard coding in the submission form.
+-- Peter Matt and Nic working on restricting web pages to those who are logged in.
+-- Jacob and Mags working on the submission form editor.
 
 - Almost never had someone working completely alone without others to help or watch.
 
@@ -76,4 +78,11 @@ so). Solutions to this suggested by the customer primarily included creating a c
 ### 10-26
 - Tested to make sure all data is stored properly to the database.
 - Fixed issue with nulls showing up in the array of sponsors.
+- Generated new routes a page for the list of submissions and an editor for the submission page.
+- Generated an endpoint to store the submission form text.
+- Created schema for aforementioned endpoint.
+- Got data-binding working with the text areas in the front end of the subformeditor.
+
+### 10-28
+- Finished front-end for the submission form editor.
 
