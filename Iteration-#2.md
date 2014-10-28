@@ -99,7 +99,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Started removing hard coding in HTML submission form.
 - Fixed issue with sources and made it non-static.
 - Fixed abstracts going off the page on the submission list component.
-- Fixed user getting log-in page when logged in.'
+- Fixed user getting log-in page when logged in.
 
 ### 10-26
 - Tested to make sure all data is stored properly to the database.
@@ -114,3 +114,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Got the submission form editor to be able to display the current form text from the database.
 - Made pages route back to the home/login page if a user is not logged in. This completes a story.
 - Due to not being able to test HTML alone, went through the submission form HTML and read through making sure it is production ready (minus the changes needed for editable text). This finalizes the completion of a story.
+- Added a timestamp to a submission when it is submitted.
+- Added first and last name for adviser to match the presenters.
+- Updated submission list to display yes/no instead of true/false.
+- Got the database to successfully update the default form from the form editor.
+- Asked Steph about potential options suggested for form editor. Went with the one she chose. (Put the text from the form directly into the text field.
