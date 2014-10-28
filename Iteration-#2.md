@@ -23,6 +23,10 @@ Iteration #2
 - Nic: Anytime after 4, not really Monday nights.
 - Mags: Free T,TH mostly. Free after 4:30 M,F. W kinda busy. Weekends mostly open.
 
+#####Communication
+- We primarily communicate by simply talking since we have been good at getting our entire group together. Additionally, we have used email to communicate as well. 
+- We have been very careful with GitHub to avoid push/pull issues.
+
 
 
 <a name="goals" />
