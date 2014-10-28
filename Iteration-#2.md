@@ -2,7 +2,8 @@ Iteration #2
 ==============
 [Initial Goals](#goals) <br>
 [Predicted Complications](#complications) <br>
-[Testing and Pair Programming](#testingAndStuff) <br>
+[Pair Programming](#teamwork) <br>
+[Testing](#testing) <br>
 [Progress Reports](#progressReports) 
 
 
@@ -65,8 +66,8 @@ Iteration #2
 It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
 so). Solutions to this suggested by the customer primarily included creating a control panel to effortlessly edit the form and have database models and views update automatically, or moving to using google as the primary means of data storage and handling as opposed to a database.
 
-<a name="testingAndStuff" />
-##pair programming
+<a name="teamwork" />
+##Pair Programming
 - Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
 
 - Tested various final touches that were being made to the submission form.
@@ -82,6 +83,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
+<a name="testing" />
 ##Testing / Manual Tests to Run
 - To test the submission form storing data in the database, fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
   * Check the sponsors box by only selecting a few of the checkboxes (not all!), make sure no nulls are stored. Additionally, click and unclick at least one checkbox, make sure no empty string is stored.
