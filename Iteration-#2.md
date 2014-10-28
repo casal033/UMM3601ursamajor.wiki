@@ -76,8 +76,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
 ##Manual Tests to Run
--To test the submission form fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored.
--CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly.
+- To test the submission form fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored.
+- CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly.
 
 
 
@@ -105,4 +105,3 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Got the submission form editor to be able to display the current form text from the database.
 - Made pages route back to the home/login page if a user is not logged in. This completes a story.
 - Due to not being able to test HTML alone, went through the submission form HTML and read through making sure it is production ready (minus the changes needed for editable text). This finalizes the completion of a story.
-
