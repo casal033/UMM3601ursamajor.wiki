@@ -66,25 +66,23 @@ It seems as though the customer liked the interface that we have, but was extrem
 so). Solutions to this suggested by the customer primarily included creating a control panel to effortlessly edit the form and have database models and views update automatically, or moving to using google as the primary means of data storage and handling as opposed to a database.
 
 <a name="testingAndStuff" />
-##Testing & pair programming
+##pair programming
 - Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
 
 - Tested various final touches that were being made to the submission form.
 - Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc..
 
-
 - Here are a few of the various examples of pair programming:
-- Jacob and Matt testing/fixing the submission form.
-- Nic and Mags trying to figure out having different users.
-- Peter and Matt fixing some hard coding in the submission form.
-- Peter Matt and Nic working on restricting web pages to those who are logged in.
-- Jacob and Mags working on the submission form editor.
-- Jacob and Nic working on storing the submission form's text in the database.
-
+  * Jacob and Matt testing/fixing the submission form.
+  * Nic and Mags trying to figure out having different users.
+  * Peter and Matt fixing some hard coding in the submission form.
+  * Peter Matt and Nic working on restricting web pages to those who are logged in.
+  * Jacob and Mags working on the submission form editor.
+  * Jacob and Nic working on storing the submission form's text in the database.
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
-##Manual Tests to Run
+##Testing / Manual Tests to Run
 - To test the submission form fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored.
 ⋅⋅- check the sponsors box by only touching a few of the checkboxes, make sure no nulls are stored.
 - CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly.
