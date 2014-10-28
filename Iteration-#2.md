@@ -44,11 +44,13 @@ Iteration #2
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
 - Steph has approved only having the text of the submission form being editable. (10/23)
 
+
 - Filtering out non UMM/UMN Google logins.
 - Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
 
+
 - Figuring out how access to api stuff is restricted on a per-user basis?
-- Auth.login within the subform controller is always returning TRUE
+
 
 #### Notes after Iteration #1 presentation
 It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
@@ -60,6 +62,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 - Tested various final touches that were being made to the submission form.
 - Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc...
+
 
 - Here are a few of the various examples of pair programming:
 - Jacob and Matt testing/fixing the submission form.
@@ -94,4 +97,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 ### 10-28
 - Finished front-end for the submission form editor.
+- Got the submission form editor to be able to display the current form text from the database.
+- Made pages route back to the home/login page if a user is not logged in. This completes a story.
+- Due to not being able to test HTML alone, went through the submission form HTML and read through making sure it is production ready (minus the changes needed for editable text). This finalizes the completion of a story.
 
