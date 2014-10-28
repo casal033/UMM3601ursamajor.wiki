@@ -26,12 +26,15 @@ Iteration #2
 ##Initial goals / plans:
 - Make the stuff work.
 - __Story__: Make the submission form text editable.
+
 - __Story__: Get submission form "production" ready.
--- Involves making sure text doesn't run off the side for the submission list.
--- As of 10/26, we have reached this point.
+- Involves making sure text doesn't run off the side for the submission list.
+- As of 10/26, we have reached this point.
+
 - __Story__: Get the different users able to log in.
+
 - __Story__: Have to be logged in to do stuff.
--- As of 10/27, we have reached this point.
+- As of 10/27, we have reached this point.
 
 ##Additional goals / hopes:
 - Filter submission list based on users.
