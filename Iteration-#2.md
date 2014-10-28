@@ -28,9 +28,10 @@ Iteration #2
 - __Story__: Make the submission form text editable.
 - __Story__: Get submission form "production" ready.
 -- Involves making sure text doesn't run off the side for the submission list.
--- As of 10/26, it seems we have reached this point.
+-- As of 10/26, we have reached this point.
 - __Story__: Get the different users able to log in.
 - __Story__: Have to be logged in to do stuff.
+-- As of 10/27, we have reached this point.
 
 ##Additional goals / hopes:
 - Filter submission list based on users.
@@ -53,6 +54,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 ##Testing & pair programming
 - Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
 - Tested various final touches that were being made to the submission form.
+-- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc...
 
 - Here are a few of the various examples of pair programming:
 -- Jacob and Matt testing/fixing the submission form.
@@ -60,8 +62,10 @@ so). Solutions to this suggested by the customer primarily included creating a c
 -- Peter and Matt fixing some hard coding in the submission form.
 -- Peter Matt and Nic working on restricting web pages to those who are logged in.
 -- Jacob and Mags working on the submission form editor.
+-- Jacob and Nic working on storing the submission form's text in the database.
 
-- Almost never had someone working completely alone without others to help or watch.
+
+- Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
 
 <a name="progressReports" />
