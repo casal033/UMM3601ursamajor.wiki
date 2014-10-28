@@ -25,24 +25,33 @@ Iteration #2
 <a name="goals" />
 ##Initial goals / plans:
 - __Story__: Make the submission form text editable.
+  * This was a high priority for the customer, we want to ensure this is done.
+  * While developing this, potential additional user stories were spawned. These include:  seeing the submission form on the side while editing, integrating a sort of mark-down language system like this wiki uses for stylizing that the admin can do, and adding hidden questions that can later be unhidden to give the form additional future edit-ability.
+  * Notified the customers of new additional stories. They can choose to prioritize them however they'd like. They only know the specifics of the hidden question story, will fill them in on the others during the presentation. 
+  * On 10/28, verified that Steph wanted the current form text to go to the text area to be modified in the editor instead of other alternatives. Stopped by her office for the verification.
 
 - __Story__: Get submission form "production" ready.
-  * Involves making sure text doesn't run off the side for the submission list.
+  * Involves making sure text doesn't run off the side for the submission list. Done as of 10/24.
   * As of 10/26, we have reached this point.
+  * As of 10/28, we added more features based on feedback from KK and Kirbie after iteration 1. This includes adding a time stamp to the submitted data, moving the to the submission list page after submitting so they can see it worked, and standardizing using two names for the adviser as well (note, we only did it the other way in the first place because the original form did it).
 
-- __Story__: Get the different users able to log in.
+- __Story__: Create different user types (admin, presenter, adviser, etc) so the view would be different based on the user.
+  * Note: This story has dependencies. Until we get pages specifically to be used by all the types of users respectively, it is not practical to say we have made all the types of users.
+  * As of 10/27, this is completed to the extent we can with the given dependencies. The only roles that were relevant to create at this point due to needing other stories fulfilled include Admin and presenter. Also, we do not use Google accounts for this yet. 
 
-- __Story__: Have to be logged in to do stuff.
-- As of 10/27, we have reached this point.
+- __Story__: Have to be logged in to access pages beyond login and homepage with login button.
+  * As of 10/27, we have reached this point. Attempting to access other pages re-directs back to the home page or log in page.
 
 ##Additional goals / hopes:
 - Filter submission list based on users.
 - Make this stuff only work for MORRIS Google accounts.
 
+- Due to the time the main stories are taken, we will not likely get to these. That's fine as we never initially told the customers they would be done. These stories were just extra goals should we burn through our initial estimates.
+
 <a name="complications" />
 ##Predicted Complications:
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
-- Steph has approved only having the text of the submission form being editable. (10/23)
+  * Steph has approved only having the text of the submission form being editable. (10/23)
 
 
 - Filtering out non UMM/UMN Google logins.
