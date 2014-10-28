@@ -96,12 +96,15 @@ so). Solutions to this suggested by the customer primarily included creating a c
 <a name="testing" />
 ##Testing / Manual Tests to Run
 - We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times.
-- To test the submission form storing data in the database, fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
+
+- To test the submission form storing data in the database, fill in ALL fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
   * Check the sponsors box by only selecting a few of the checkboxes (not all!), make sure no nulls are stored. Additionally, click and unclick at least one checkbox, make sure no empty string is stored.
-- CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly. Changes are made one at a time when implemented to verify they work as expected. If they don't work as expected, we verify our code and knowledge of how it should work is correct.
+  * If it is known that the database is storing individual fields properly and just want to check that the submission shows up, the submission list on the submissions page can be checked. 
+- To test editing of submission form text being stored to the database, make recognizable changes in ALL of the text areas. Hit the submit changes button. Verify the changes were made in either the browser or mongo plugin.
+- CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly. Changes are made one at a time when implemented to verify they work as expected. THis is easily done with grunt serve updating the page instantly when saved. If they don't work as expected, we verify our code and knowledge of how it should work is correct.
 - To manually test not being able to access pages while not logged in, enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list page, submission form editor), you should be redirected to the home page or the login page. If not, document the issue and make sure everyone is aware.
   * Needs to be done anytime a new page/route is added to the system.
-- To test the data-binding for the submission form and the submission form editor manually, put the variable being data-bound to temporarily in the HTML. Proceed to change where that variable is modified usually while watching to check that the variable displays the appropriate changes. be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
+- To test the data-binding for the submission form and the submission form editor manually (or future forms), put the variable being data-bound to temporarily in the HTML. Proceed to change the variable where that variable is modified (on the page, not in the code!) while watching to check that the variable displays the appropriate changes. Be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
 
 
 
