@@ -86,7 +86,9 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - To test the submission form storing data in the database, fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
   * Check the sponsors box by only selecting a few of the checkboxes (not all!), make sure no nulls are stored. Additionally, click and unclick at least one checkbox, make sure no empty string is stored.
 - CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly. Changes are made one at a time when implemented to verify they work as expected. If they don't work as expected, we verify our code and knowledge of how it should work is correct.
-- Enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list) you should be redirected to the home page or the login page.
+- To manually test not being able to access pages while not logged in, enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list page, submission form editor), you should be redirected to the home page or the login page. If not, document the issue and make sure everyone is aware.
+- To test the data-binding for the submission form and the submission form editor manually, put the variable being data-bound to temporarily in the HTML. Proceed to change where that variable is modified usually while watching to check that the variable displays the appropriate changes. be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
+- 
 
 
 
