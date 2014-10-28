@@ -27,10 +27,12 @@ Iteration #2
 
 <a name="goals" />
 ##Initial goals / plans:
+- __Overview__: We chose stories that seemed to be high priority to the customers after the previous iteration as well as some that were still revolved around finishing the foundation to ensure stories are "bullet-proof." Some also stem from feedback from KK. At the beginning of the iteration we emailed the estimates to our customers. With Steph, we confirmed she was okay with them the same day. We also discussed how editable she wanted the submission form to be and came to an agreement. Elena also approved via an email. This led to potential future stories, but she was on board for stories we had suggested. With this in mind, we went about the agreed upon stories. Main dependencies are listed below. We used previous estimates to help determine what stories could be accomplished in the given, shorter, iteration as well. As of 10/28, it seems our estimates are on track to be completed as well as they can be given the dependencies.
+
 - __Story__: Make the submission form text editable.
   * This was a high priority for the customer, we want to ensure this is done.
   * While developing this, potential additional user stories were spawned. These include:  seeing the submission form on the side while editing, integrating a sort of mark-down language system like this wiki uses for stylizing that the admin can do, and adding hidden questions that can later be unhidden to give the form additional future edit-ability.
-  * Notified the customers of new additional stories. They can choose to prioritize them however they'd like. They only know the specifics of the hidden question story, will fill them in on the others during the presentation. 
+  * Notified the customers of new additional stories. They can choose to prioritize them however they'd like. They only know the specifics of the hidden question story (via email), will fill them in on the others during the presentation. 
   * On 10/28, verified that Steph wanted the current form text to go to the text area to be modified in the editor instead of other alternatives. Stopped by her office for the verification.
 
 - __Story__: Get submission form "production" ready.
@@ -44,6 +46,7 @@ Iteration #2
 
 - __Story__: Have to be logged in to access pages beyond login and homepage with login button.
   * As of 10/27, we have reached this point. Attempting to access other pages re-directs back to the home page or log in page.
+  * Will need to continue adding checks as more pages are added.
 
 
 ##Additional goals / hopes:
