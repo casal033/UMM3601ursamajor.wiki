@@ -61,7 +61,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
 
 - Tested various final touches that were being made to the submission form.
-- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc...
+- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc..
 
 
 - Here are a few of the various examples of pair programming:
@@ -74,6 +74,11 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
+
+##Manual Tests to Run
+-To test the submission form fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored.
+-CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly.
+
 
 
 <a name="progressReports" />
