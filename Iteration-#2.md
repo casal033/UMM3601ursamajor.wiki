@@ -77,7 +77,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 ##Manual Tests to Run
 - To test the submission form fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored.
-- - check the sponsors box by only touching a few of the checkboxes, make sure no nulls are stored.
+..- check the sponsors box by only touching a few of the checkboxes, make sure no nulls are stored.
 - CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly.
 - Enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list) you should be redirected to the home page or the login page.
 
