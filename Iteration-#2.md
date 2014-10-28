@@ -24,9 +24,9 @@ Iteration #2
 
 <a name="goals" />
 ##Initial goals / plans:
-1. __Story__: Make the submission form text editable.
+- __Story__: Make the submission form text editable.
 
-2. __Story__: Get submission form "production" ready.
+- __Story__: Get submission form "production" ready.
   * Involves making sure text doesn't run off the side for the submission list.
   * As of 10/26, we have reached this point.
 
