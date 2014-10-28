@@ -53,12 +53,12 @@ Iteration #2
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
   * Steph has approved only having the text of the submission form being editable. (10/23)
 
-
 - Filtering out non UMM/UMN Google logins.
-- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
+  * Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
+  * Only part of our extra goals for this iteration anyways.
 
-
-- Figuring out how access to api stuff is restricted on a per-user basis?
+- Figuring out how access to page contents is restricted on a per-user basis.
+  * For now, only focused on admin and presenter since they are not any contents specific to other users yet.
 
 
 #### Notes after Iteration #1 presentation
