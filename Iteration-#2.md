@@ -24,7 +24,6 @@ Iteration #2
 
 <a name="goals" />
 ##Initial goals / plans:
-- Make the stuff work.
 - __Story__: Make the submission form text editable.
 
 - __Story__: Get submission form "production" ready.
@@ -43,9 +42,11 @@ Iteration #2
 <a name="complications" />
 ##Predicted Complications:
 - Being production ready for the form might not mean what our customers (Elena) wants it to mean.
--- Steph has approved only having the text of the submission form being editable. (10/23)
+- Steph has approved only having the text of the submission form being editable. (10/23)
+
 - Filtering out non UMM/UMN Google logins.
--- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
+- Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
+
 - Figuring out how access to api stuff is restricted on a per-user basis?
 - Auth.login within the subform controller is always returning TRUE
 
@@ -56,16 +57,17 @@ so). Solutions to this suggested by the customer primarily included creating a c
 <a name="testingAndStuff" />
 ##Testing & pair programming
 - Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
+
 - Tested various final touches that were being made to the submission form.
--- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc...
+- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc...
 
 - Here are a few of the various examples of pair programming:
--- Jacob and Matt testing/fixing the submission form.
--- Nic and Mags trying to figure out having different users.
--- Peter and Matt fixing some hard coding in the submission form.
--- Peter Matt and Nic working on restricting web pages to those who are logged in.
--- Jacob and Mags working on the submission form editor.
--- Jacob and Nic working on storing the submission form's text in the database.
+- Jacob and Matt testing/fixing the submission form.
+- Nic and Mags trying to figure out having different users.
+- Peter and Matt fixing some hard coding in the submission form.
+- Peter Matt and Nic working on restricting web pages to those who are logged in.
+- Jacob and Mags working on the submission form editor.
+- Jacob and Nic working on storing the submission form's text in the database.
 
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
