@@ -23,6 +23,8 @@ Iteration #2
 - Nic: Anytime after 4, not really Monday nights.
 - Mags: Free T,TH mostly. Free after 4:30 M,F. W kinda busy. Weekends mostly open.
 
+
+
 <a name="goals" />
 ##Initial goals / plans:
 - __Story__: Make the submission form text editable.
@@ -43,11 +45,14 @@ Iteration #2
 - __Story__: Have to be logged in to access pages beyond login and homepage with login button.
   * As of 10/27, we have reached this point. Attempting to access other pages re-directs back to the home page or log in page.
 
+
 ##Additional goals / hopes:
 - Filter submission list based on users.
 - Make this stuff only work for MORRIS Google accounts.
 
 - Due to the time the main stories are taken, we will not likely get to these. That's fine as we never initially told the customers they would be done. These stories were just extra goals should we burn through our initial estimates.
+
+
 
 <a name="complications" />
 ##Predicted Complications:
@@ -62,35 +67,37 @@ Iteration #2
   * For now, only focused on admin and presenter since they are not any contents specific to other users yet.
 
 
+
 #### Notes after Iteration #1 presentation
 It seems as though the customer liked the interface that we have, but was extremely apprehensive regarding how the form would be updated in the future (apparently minor changes are made every 2 years or
 so). Solutions to this suggested by the customer primarily included creating a control panel to effortlessly edit the form and have database models and views update automatically, or moving to using google as the primary means of data storage and handling as opposed to a database.
 
+
+
 <a name="teamwork" />
 ##Pair Programming
-- Tested the submission form to make sure all data is being stored properly again after issues with different versions of Angular.
-
-- Tested various final touches that were being made to the submission form.
-- Includes testing storage after hard coding is removed in various spots. Manually testing that character limits are in place. Etc..
-
 - Here are a few of the various examples of pair programming:
-  * Jacob and Matt testing/fixing the submission form.
+  * Jacob and Matt testing/fixing the submission form after Angular updates.
   * Nic and Mags trying to figure out having different users.
   * Peter and Matt fixing some hard coding in the submission form.
   * Peter Matt and Nic working on restricting web pages to those who are logged in.
   * Jacob and Mags working on the submission form editor.
   * Jacob and Nic working on storing the submission form's text in the database.
+  * Mags and Nic working on adding KK suggestions to the submission form.
+  * Matt and Peter updating submission list to fix some of the displayed information.
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
+
+
 <a name="testing" />
 ##Testing / Manual Tests to Run
+- We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times.
 - To test the submission form storing data in the database, fill in all fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
   * Check the sponsors box by only selecting a few of the checkboxes (not all!), make sure no nulls are stored. Additionally, click and unclick at least one checkbox, make sure no empty string is stored.
 - CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly. Changes are made one at a time when implemented to verify they work as expected. If they don't work as expected, we verify our code and knowledge of how it should work is correct.
 - To manually test not being able to access pages while not logged in, enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list page, submission form editor), you should be redirected to the home page or the login page. If not, document the issue and make sure everyone is aware.
 - To test the data-binding for the submission form and the submission form editor manually, put the variable being data-bound to temporarily in the HTML. Proceed to change where that variable is modified usually while watching to check that the variable displays the appropriate changes. be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
-- 
 
 
 
