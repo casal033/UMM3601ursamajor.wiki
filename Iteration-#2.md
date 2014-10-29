@@ -92,6 +92,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
   * Jacob and Nic working on storing the submission form's text in the database.
   * Mags and Nic working on adding KK suggestions to the submission form.
   * Matt and Peter updating submission list to fix some of the displayed information.
+  * Nic and Mags working on restricting admin pages to users
+
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
