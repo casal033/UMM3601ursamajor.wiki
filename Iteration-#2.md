@@ -109,6 +109,8 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - To manually test not being able to access pages while not logged in, enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list page, submission form editor), you should be redirected to the home page or the login page. If not, document the issue and make sure everyone is aware.
   * Needs to be done anytime a new page/route is added to the system.
 - To test the data-binding for the submission form and the submission form editor manually (or future forms), put the variable being data-bound to temporarily in the HTML. Proceed to change the variable where that variable is modified (on the page, not in the code!) while watching to check that the variable displays the appropriate changes. Be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
+- To test that only the admin account can see the admin pages, log into a non-admin and try to access them by typing the page into the browser manually, they should re-direct you away. Then, sign in as the admin, should be able to get to the pages via links or typing into the browser. Also, try to access while not logged in at all, shouldn't be able to.
+- To test confirmation for submitting to the database on submission form or submission form editor, prepare either for submitting like usual, then hit submit; a confirmation window should appear. Try hitting cancel, you will go back to submission page and the database should not have vhanged yet; verify this through the browser or mongo plug-in. Also, hit submit and then confirm; verify that the page re-directs and the database IS changed.
 
 
 
@@ -141,3 +143,6 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Updated submission list to display yes/no instead of true/false.
 - Got the database to successfully update the default form from the form editor.
 - Asked Steph about potential options suggested for form editor. Went with the one she chose. (Put the text from the form directly into the text field.
+- Prevent users other than admin from getting to admin pages.
+- Added confirm for submitting submission form or submission form changes.
+- UPdated seed to have better examples for submissions.
