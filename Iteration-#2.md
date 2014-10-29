@@ -38,6 +38,7 @@ Iteration #2
   * While developing this, potential additional user stories were spawned. These include:  seeing the submission form on the side while editing, integrating a sort of mark-down language system like this wiki uses for stylizing that the admin can do, and adding hidden questions that can later be unhidden to give the form additional future edit-ability.
   * Notified the customers of new additional stories. They can choose to prioritize them however they'd like. They only know the specifics of the hidden question story (via email), will fill them in on the others during the presentation. 
   * On 10/28, verified that Steph wanted the current form text to go to the text area to be modified in the editor instead of other alternatives. Stopped by her office for the verification.
+  * As of 10/29, this is completed. However, it may be worked on more in the future with the other stories.
 
 - __Story__: Get submission form "production" ready.
   * Involves making sure text doesn't run off the side for the submission list. Done as of 10/24.
@@ -59,6 +60,10 @@ Iteration #2
 
 - Due to the time the main stories are taken, we will not likely get to these. That's fine as we never initially told the customers they would be done. These stories were just extra goals should we burn through our initial estimates.
 
+- Joe of special forces gave us a prototype for the system where an admin can change the submission status via the submission list component. There are some flaws with it as it is not production ready yet. This is not a problem though since it was not an original story. Like won't focus on it too much during the presentation (despite how cool it is).
+
+- KK told us towards the end that she would like us to be able to run the application through Hiroku. We are doing what we can to make that happen.
+
 
 
 <a name="complications" />
@@ -68,7 +73,7 @@ Iteration #2
 
 - Filtering out non UMM/UMN Google logins.
   * Not sure if we can prevent them from logging in, but we might be able to prevent them from doing things based on email.
-  * Only part of our extra goals for this iteration anyways.
+  * Only part of our extra goals for this iteration anyway.
 
 - Figuring out how access to page contents is restricted on a per-user basis.
   * For now, only focused on admin and presenter since they are not any contents specific to other users yet.
@@ -93,7 +98,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
   * Mags and Nic working on adding KK suggestions to the submission form.
   * Matt and Peter updating submission list to fix some of the displayed information.
   * Nic and Mags working on restricting admin pages to users
-
+  * Jacob and various others working on modifying the front-end of the submission form to pull its text from the new endpoint.
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
@@ -101,11 +106,11 @@ so). Solutions to this suggested by the customer primarily included creating a c
 
 <a name="testing" />
 ##Testing / Manual Tests to Run
-- We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times.
+- We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times. Absent of a specific date stating when it was tested does NOT mean it wasn't tested. On 10/29, went through and tested everything and communicated results as we worked together.
 
 - To test the submission form storing data in the database, fill in ALL fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value.
   * Check the sponsors box by only selecting a few of the checkboxes (not all!), make sure no nulls are stored. Additionally, click and unclick at least one checkbox, make sure no empty string is stored.
-    * This has been tested and is no longer broken (?somehow?) (10-28)
+    * This has been tested and is no longer broken (10-28)
   * If it is known that the database is storing individual fields properly and just want to check that the submission shows up, the submission list on the submissions page can be checked. 
   * All subform fields tested and are displaying data as intended (found and fixed a bug for how presenter email was saved) (10-28)
 - To test editing of submission form text being stored to the database, make recognizable changes in ALL of the text areas. Hit the submit changes button. Verify the changes were made in either the browser or mongo plugin.
@@ -150,4 +155,13 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Asked Steph about potential options suggested for form editor. Went with the one she chose. (Put the text from the form directly into the text field.
 - Prevent users other than admin from getting to admin pages.
 - Added confirm for submitting submission form or submission form changes.
-- UPdated seed to have better examples for submissions.
+- Updated seed to have better examples for submissions.
+
+### 10/29
+- Finished pulling text to submission form from the database.
+- Added Joe's prototype for having the Admin be able to modify certain attributes of a submission.
+  * Note: It is a prototype and is therefore not production ready. Time allowing, we will try to make changes needed to demo it appropriately tomorrow. If we can't fix all issues or test it thoroughly, it will not be shown in detail.
+- Updated submission list to display timestamp.
+- Various CSS stylings to get a tag to work appropriately with the database while still looking reasonable.
+- Started trying to deploy with Hiroku. May not update back here with results, they will be seen at the demo.
+- Thoroughly tested the parts of the system that we said we'd have done.
