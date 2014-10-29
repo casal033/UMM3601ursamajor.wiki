@@ -39,6 +39,7 @@ Iteration #2
   * Notified the customers of new additional stories. They can choose to prioritize them however they'd like. They only know the specifics of the hidden question story (via email), will fill them in on the others during the presentation. 
   * On 10/28, verified that Steph wanted the current form text to go to the text area to be modified in the editor instead of other alternatives. Stopped by her office for the verification.
   * As of 10/29, this is completed. However, it may be worked on more in the future with the other stories.
+  * Looks near-identical to the previous iteration as desired.
 
 - __Story__: Get submission form "production" ready.
   * Involves making sure text doesn't run off the side for the submission list. Done as of 10/24.
@@ -48,9 +49,11 @@ Iteration #2
 - __Story__: Create different user types (admin, presenter, adviser, etc) so the view would be different based on the user.
   * Note: This story has dependencies. Until we get pages specifically to be used by all the types of users respectively, it is not practical to say we have made all the types of users.
   * As of 10/27, this is completed to the extent we can with the given dependencies. The only roles that were relevant to create at this point due to needing other stories fulfilled include Admin and presenter. Also, we do not use Google accounts for this yet. 
+  * Got our different current users to work with Google accounts as well as the built in accounts. This "fully" completes the story as we can generalize this knowledge to make the other users when they have their own specific features.
 
 - __Story__: Have to be logged in to access pages beyond login and homepage with login button.
   * As of 10/27, we have reached this point. Attempting to access other pages re-directs back to the home page or log in page.
+  * As of 10/19, this works with all our final additions made to the system (even the new submission list).
   * Will need to continue adding checks as more pages are added.
 
 
@@ -61,8 +64,10 @@ Iteration #2
 - Due to the time the main stories are taken, we will not likely get to these. That's fine as we never initially told the customers they would be done. These stories were just extra goals should we burn through our initial estimates.
 
 - Joe of special forces gave us a prototype for the system where an admin can change the submission status via the submission list component. There are some flaws with it as it is not production ready yet. This is not a problem though since it was not an original story. Like won't focus on it too much during the presentation (despite how cool it is).
+  * Fixed all known issues with this, so will make it a bigger deal during the demo.
 
 - KK told us towards the end that she would like us to be able to run the application through Hiroku. We are doing what we can to make that happen.
+  * 10/29: This is not happenening for this iteration. Time is lacking.
 
 
 
@@ -99,6 +104,7 @@ so). Solutions to this suggested by the customer primarily included creating a c
   * Matt and Peter updating submission list to fix some of the displayed information.
   * Nic and Mags working on restricting admin pages to users
   * Jacob and various others working on modifying the front-end of the submission form to pull its text from the new endpoint.
+  * Lots of combinations for testing throughout the iteration.
 
 - Almost never had someone working completely alone without others to help or watch. Definitely had pair programming for more than 90% of the time.
 
@@ -114,13 +120,21 @@ so). Solutions to this suggested by the customer primarily included creating a c
   * If it is known that the database is storing individual fields properly and just want to check that the submission shows up, the submission list on the submissions page can be checked. 
   * All subform fields tested and are displaying data as intended (found and fixed a bug for how presenter email was saved) (10-28)
 - To test editing of submission form text being stored to the database, make recognizable changes in ALL of the text areas. Hit the submit changes button. Verify the changes were made in either the browser or mongo plugin.
+  * Can also now test by looking directly in the submission form.
 - CSS and HTML are tested by visually confirming all the proper information is stored and is displayed correctly. Changes are made one at a time when implemented to verify they work as expected. THis is easily done with grunt serve updating the page instantly when saved. If they don't work as expected, we verify our code and knowledge of how it should work is correct.
+  * Tested various times as we went along.
 - To manually test not being able to access pages while not logged in, enter the routes of any and all pages that shouldn't be open to the public (submission form, admin page, submission list page, submission form editor), you should be redirected to the home page or the login page. If not, document the issue and make sure everyone is aware.
-  * All pages redirect to login if a user is not logged in. Working as intended as of (10-28)
+  * All pages redirect to login if a user is not logged in. Working as intended as of (10-29)
 - To test the data-binding for the submission form and the submission form editor manually (or future forms), put the variable being data-bound to temporarily in the HTML. Proceed to change the variable where that variable is modified (on the page, not in the code!) while watching to check that the variable displays the appropriate changes. Be sure to remove the testing variable upon completion! Do this with each and every data-bound field/variable.
+  * As of 10/29, all tested manually multiple times.
 - To test that only the admin account can see the admin pages, log into a non-admin and try to access them by typing the page into the browser manually, they should re-direct you away. Then, sign in as the admin, should be able to get to the pages via links or typing into the browser. Also, try to access while not logged in at all, shouldn't be able to.
+Also, make sure only the admin accounts can edit the items in the submission list with the new status change features.
   * Only admin can access the admin and subformeditor page. Tested with all forms of users (admin, google, testuser, and no login). Working as intended as of (10-28)
+  * As of 10/29, tested to make sure all areas the admin should see are only seen by admin, this includes Joe's new sublist editor.
 - To test confirmation for submitting to the database on submission form or submission form editor, prepare either for submitting like usual, then hit submit; a confirmation window should appear. Try hitting cancel, you will go back to submission page and the database should not have vhanged yet; verify this through the browser or mongo plug-in. Also, hit submit and then confirm; verify that the page re-directs and the database IS changed.
+  * As of 10/29, works for both submission forms.
+- To test changing the approvals and statuses of submissions, sign into an admin account and make sure an edit and delete button appear. Change the status to a different status, hit cancel; no changes go through. Change status again, hit submit; change goes through and new color appears. If status is "Awaiting Adviser Approval", then approval should be false (No). If status is any of the other three, then approval should be true (Yes). Make sure changes between any statuses results in the appropriate approval changes. Try the delete button; make sure the submission is no longer in the submission list.
+  * As of 10/29, all works as expected and makes appropriate changes in DB as well as front-end.
 
 
 
@@ -161,7 +175,11 @@ so). Solutions to this suggested by the customer primarily included creating a c
 - Finished pulling text to submission form from the database.
 - Added Joe's prototype for having the Admin be able to modify certain attributes of a submission.
   * Note: It is a prototype and is therefore not production ready. Time allowing, we will try to make changes needed to demo it appropriately tomorrow. If we can't fix all issues or test it thoroughly, it will not be shown in detail.
-- Updated submission list to display timestamp.
+  * Update:  Most issues that it had have been fixed. We will likely show it off in a bit more detail at the demo.
+- Updated new submission list to display timestamp.
 - Various CSS stylings to get a tag to work appropriately with the database while still looking reasonable.
+  * Looks nearly identical to the previous way we had it.
 - Started trying to deploy with Hiroku. May not update back here with results, they will be seen at the demo.
+  * Due to time constraints and needing Mitch, we are not going to be using Hiroku for the demo.
 - Thoroughly tested the parts of the system that we said we'd have done.
+- Got a google account to be an admin user. THis means we officially know we can support different users as desired through google. Matt's GMail is the admin.
