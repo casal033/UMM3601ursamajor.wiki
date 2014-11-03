@@ -8,6 +8,7 @@ Goals for Iteration 3
 * Restriction to Morris only emails - .5 pts
 * List of sponsors being editable - 3-4 pts
 * Notifications - 3 pts
+* Fix code for submission list interface - 4 pts
 
 
 Out of Scope
