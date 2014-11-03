@@ -18,7 +18,6 @@ Goals for Iteration 3
 * List of sponsors being editable - 3-4 pts
 * Notifications - 3 pts
 * Fix code for submission list interface - 4 pts
-
 * Research to see how easy it would be for programs to send emails automatically
 
 Out of Scope
