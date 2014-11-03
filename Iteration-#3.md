@@ -19,8 +19,10 @@ Goals for Iteration 3
 * Notifications - 3 pts
 * Fix code for submission list interface - 4 pts
 
+* Research to see how easy it would be for programs to send emails automatically
 
 Out of Scope
 ============
+* Automatic adviser approval, email sent to adviser upon submission, with a link back to the app for the adviser to accept each submission
 * Template and automatic emailing to presenters for feedback
 * Room assignments
