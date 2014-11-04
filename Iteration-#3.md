@@ -27,7 +27,7 @@ Out of Scope
 * Room assignments
 
 ###Nov. 4th 2014
-* Added filtering of submissions by people 
-    * Refactoring of code is needed
-* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct.
-* Added emailing template sending
+* Added filtering of submissions by people - Emma & Dalton
+    * Refactoring of code is needed 
+* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
+* Added emailing template sending - Mags & Nic
