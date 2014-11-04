@@ -30,4 +30,4 @@ Out of Scope
 * Added filtering of submissions by people 
     * Refactoring of code is needed
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct.
-* Emailing template sending
+* Added emailing template sending
