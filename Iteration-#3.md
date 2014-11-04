@@ -26,7 +26,7 @@ Out of Scope
 * Template and automatic emailing to presenters for feedback
 * Room assignments
 
-Nov. 4th 2014
+###Nov. 4th 2014
 * Added filtering of submissions by people 
     * Refactoring of code is needed
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct.
