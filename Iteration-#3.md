@@ -19,6 +19,7 @@ Goals for Iteration 3
 * Notifications - 3 pts
 * Fix code for submission list interface - 4 pts
 * Research to see how easy it would be for programs to send emails automatically
+* Put copresenters on the submission list view - 1 pt
 
 Out of Scope
 ============
@@ -27,7 +28,7 @@ Out of Scope
 * Room assignments
 
 ###Nov. 4th 2014
-* Added filtering of submissions by people - Emma & Dalton
-    * Refactoring of code is needed 
+* Added filtering of submissions by people, and refactored and added functions isPresenter and isCoPresenter - Emma & Dalton
+* Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
 * Added emailing template sending - Mags & Nic
