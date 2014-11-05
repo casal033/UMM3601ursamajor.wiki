@@ -20,6 +20,7 @@ Goals for Iteration 3
 * Fix code for submission list interface - 4 pts
 * Research to see how easy it would be for programs to send emails automatically
 * Put copresenters on the submission list view - 1 pt
+* Separating adviser approval versus review process also adjust coloration in the sublist- 2pt
 
 Out of Scope
 ============
