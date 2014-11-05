@@ -33,3 +33,4 @@ Out of Scope
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
       * Look at this: http://www.developphp.com/page.php?id=822
 * Added emailing template sending - Mags & Nic
+* Added user assignment drop downs under admin tab. - Mitch
