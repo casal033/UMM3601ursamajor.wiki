@@ -8,6 +8,7 @@ Welcome to the UMM3601ursamajor wiki!
 - Dalton After 2 on M, Tu, W, F and after 4 on Thur. Work on Mon 6-8 and Tu 5-6
 - Otto After 6 any day. Weekends. 12-2 TTh. 10:30-11:45 MWF.
 - Mitch Floating in the mist
+- 
 
 Goals for Iteration 3
 =====================
@@ -35,3 +36,4 @@ Out of Scope
       * Look at this: http://www.developphp.com/page.php?id=822
 * Added emailing template sending - Mags & Nic
 * Added user assignment drop downs under admin tab. - Mitch
+* Separating adviser approval versus review process also adjust coloration in the sublist- Maggie and Nic
