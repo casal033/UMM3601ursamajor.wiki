@@ -12,16 +12,16 @@ Welcome to the UMM3601ursamajor wiki!
 
 Goals for Iteration 3
 =====================
-** Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt
+* Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE
 * Filtering of submissions for co-presenters on the submission list view - 1 pt
-** Adjust status drop-down so adviser approval is always first - 1 pt
-** Restriction to Morris only emails - ~~.5~~ 2 pt
+* Adjust status drop-down so adviser approval is always first - 1 pt DONE
+* Restriction to Morris only emails - ~~.5~~ 2 pt DONE
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
-** Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt
-* Notification emails for submitter's about their statuses - 3 pt
-** List of sponsors being editable as a admin - 4 pt
-** Fix code for submission list interface to make colors editable and add information to submission display - 4 pt
-** Add commenting process for reviewing editing abstracts (Google docs?) - 5 pt
+* Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE
+* Notification emails for submitter's about their statuses - 3 pt DONE
+* List of sponsors being editable as a admin - 4 pt DONE
+* Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
+* Add commenting process for reviewing editing abstracts (Google docs?) - 5 pt
 
 Out of Scope
 ============
@@ -30,7 +30,7 @@ Out of Scope
 * Generating room assignments for presentations.
 * Adviser approval button/option for them to approve of a abstract, also generating an email to their adviser when an abstract is submitted.
 
-###Nov. 4th 2014
+### DONE so Far
 * Restricted users to Morris only emails - Dalton
 * Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton
 * Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
