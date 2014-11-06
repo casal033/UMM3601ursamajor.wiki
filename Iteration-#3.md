@@ -34,6 +34,7 @@ Out of Scope
 * Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
       * Look at this: http://www.developphp.com/page.php?id=822
+      * And this: http://www.developphp.com/view.php?tid=1193
 * Added emailing template sending - Mags & Nic
 * Added user assignment drop downs under admin tab. - Mitch
 * Separating adviser approval versus review process also adjust coloration in the sublist- Maggie and Nic
