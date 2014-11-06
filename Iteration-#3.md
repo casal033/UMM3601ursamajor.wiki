@@ -25,10 +25,9 @@ Goals for Iteration 3
 
 Out of Scope
 ============
-* Automatic adviser approval, email sent to adviser upon submission, with a link back to the app for the adviser to accept each submission.
 * Automatically sending emails to co-presenters for feedback.
 * Generating room assignments for presentations.
-* Adviser approval button/option for them to approve of a abstract, also generating an email to their adviser when an abstract is submitted.
+* Adviser approval button/option for them to approve of a abstract, also generating an email to their adviser when an abstract is submitted with a link to the approval page.
 
 ### DONE so Far
 * Restricted users to Morris only emails - Dalton
