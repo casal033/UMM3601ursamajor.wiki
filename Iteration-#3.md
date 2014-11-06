@@ -35,6 +35,8 @@ Out of Scope
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
       * Look at this: http://www.developphp.com/page.php?id=822
       * And this: http://www.developphp.com/view.php?tid=1193
+      * http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
+      * http://textangular.com/
 * Added emailing template sending - Mags & Nic
 * Added user assignment drop downs under admin tab. - Mitch
 * Separating adviser approval versus review process also adjust coloration in the sublist- Maggie and Nic
