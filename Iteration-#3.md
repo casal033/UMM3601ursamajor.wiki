@@ -5,10 +5,10 @@ Welcome to the UMM3601ursamajor wiki!
 - Nic: Anytime after 4, not really Monday nights.
 - Mags: Free T,TH mostly. Free after 4:30 M,F. W kinda busy. Weekends mostly open.
 - Emma: See google calendar for more info, otherwise, afternoons until 4:30ish, Tuesday nights, weekends, mornings, ALSO, EMMA WILL BE GONE FRIDAY NOVEMBER 7
-- Dalton After 2 on M, Tu, W, F and after 4 on Thur. Work on Mon 6-8 and Tu 5-6
-- Otto After 6 any day. Weekends. 12-2 TTh. 10:30-11:45 MWF.
-- Mitch Floating in the mist
-- 
+- Dalton: After 2 on M, Tu, W, F and after 4 on Thur. Work on Mon 6-8 and Tu 5-6
+- Otto: After 6 any day. Weekends. 12-2 TTh. 10:30-11:45 MWF
+- Mitch: Floating in the mist
+
 
 Goals for Iteration 3
 =====================
