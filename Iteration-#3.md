@@ -13,7 +13,7 @@ Welcome to the UMM3601ursamajor wiki!
 Goals for Iteration 3
 =====================
 * Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE
-* Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt
+* Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE
 * Adjust status drop-down so adviser approval is always first - 1 pt DONE
 * Restriction to Morris only emails - ~~.5~~ 2 pt DONE
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
@@ -34,8 +34,10 @@ Out of Scope
 * Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton
 * Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
 * Added emailing template sending with change of submission status - Mags & Nic
+* Notification emails for submitter's about their statuses (the email message depends on the status choice) - Nic & Matt
 * Added user assignment drop downs under admin tab. - Mitch
-* Separating adviser approval versus review process also adjust coloration in the sublist- Maggie and Nic
+* Separating adviser approval versus review process also adjust coloration in the sublist- Mags and Nic
+* Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton
 *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
       * Look at this: http://www.developphp.com/page.php?id=822
       * And this: http://www.developphp.com/view.php?tid=1193
