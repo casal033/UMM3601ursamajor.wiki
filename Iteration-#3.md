@@ -15,7 +15,7 @@ Goals for Iteration 3
 * Add member roles (presenter, reviewer, admin, etc) - 2 pts
 * Add commenting process for reviewing editing abstracts (google docs?) - 5 pts
 * Filtering of submissions for presenters and copresenters, and groups for the reviewers so they only see submissions they're assigned - 1 pt
-* Restriction to Morris only emails - ~~.5~~ 2 pts
+* Restriction to Morris only emails - ~~.5 ~~(2 pts instead 4/11/14)
 * List of sponsors being editable - 3-4 pts
 * Notifications - 3 pts
 * Fix code for submission list interface - 4 pts
@@ -29,7 +29,7 @@ Out of Scope
 * Template and automatic emailing to presenters for feedback
 * Room assignments
 
-###Nov. 4th 2014
+###FINISHED!!!
 * Added filtering of submissions by people, and refactored and added functions isPresenter and isCoPresenter - Emma & Dalton
 * Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
 * Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
