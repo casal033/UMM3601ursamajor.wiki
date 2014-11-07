@@ -15,7 +15,8 @@ Goals for Iteration 3
 * Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE
 * Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE
 * Adjust status drop-down so adviser approval is always first - 1 pt DONE
-* Get Travis working - Need Emma to do this since her GitHub holds our project - 2 pts
+* Get Travis working - Need Emma to do this since her GitHub holds our project - 2 pt
+* Get Heroku working as well - 3 pt
 * Restriction to Morris only emails - ~~.5~~ 2 pt DONE
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
 * Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE
