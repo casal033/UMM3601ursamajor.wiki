@@ -12,6 +12,7 @@ Welcome to the UMM3601ursamajor wiki!
 FROM EMMA:
 - I will be gone this Friday and potentially Saturday for some previous engagements. I will try to help out as much as possible and be around on Sunday and Monday for last iteration workings. I'm sincerely sorry I couldn't have more of a presence this iteration; it's been a short iteration and I've been super busy this entire past week. Thanks for everything guys!
 - For Friday, feel free to put the heroku information into Mitch's google console thingy. The URL of the heroku app is: https://ursamajormongo.herokuapp.com/, and the redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
+* Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try.
 
 
 Goals for Iteration 3
@@ -44,11 +45,11 @@ Out of Scope
 * Added user assignment drop downs under admin tab. - Mitch (11/5)
 * Separating adviser approval versus review process also adjust coloration in the sublist - Mags and Nic (11/6)
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
+* Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
+
 - *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4 - )
       * Look at this: http://www.developphp.com/page.php?id=822 <- could be pretty useful
       * And this: http://www.developphp.com/view.php?tid=1193 <- could be pretty useful
       * http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
       * http://textangular.com/ <- could be useful
       * also the thing about aloha looks cool as well
-* Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
-* Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try.
