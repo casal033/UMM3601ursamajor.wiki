@@ -1,5 +1,15 @@
 Welcome to the UMM3601ursamajor wiki!
 
+##Group
+#####1080NoCode
+- Matt K.
+- Emma S.
+- Nic R.
+- Dalton G.
+- Mags C.
+- Otto M.
+- Mitch F.
+
 #####Schedule
 - Matt: After 4 T,TH. After 2, M,W. Weekends good.
 - Nic: Anytime after 4, not really Monday nights.
