@@ -15,11 +15,12 @@ Goals for Iteration 3
 * Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE
 * Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE
 * Adjust status drop-down so adviser approval is always first - 1 pt DONE
+* Get Travis working - Need Emma to do this since her GitHub holds our project - 2 pts
 * Restriction to Morris only emails - ~~.5~~ 2 pt DONE
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
 * Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE
 * Notification emails for submitter's about their statuses - 3 pt DONE
-* List of sponsors being editable as a admin - 4 pt DONE
+* List of sponsors being editable as a admin - 4 pt 
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
 * Add commenting process for reviewing editing abstracts (Google docs?) - 5 pt
 
@@ -36,7 +37,7 @@ Out of Scope
 * Added emailing template sending with change of submission status - Mags & Nic
 * Notification emails for submitter's about their statuses (the email message depends on the status choice) - Nic & Matt
 * Added user assignment drop downs under admin tab. - Mitch
-* Separating adviser approval versus review process also adjust coloration in the sublist- Mags and Nic
+* Separating adviser approval versus review process also adjust coloration in the sublist - Mags and Nic
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton
 *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
       * Look at this: http://www.developphp.com/page.php?id=822
