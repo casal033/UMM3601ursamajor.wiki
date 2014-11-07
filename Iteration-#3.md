@@ -27,7 +27,7 @@ Goals for Iteration 3
 * Notification emails for submitter's about their statuses - 3 pt DONE
 * List of sponsors being editable as a admin - 4 pt 
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
-* Add commenting process for reviewing editing abstracts (Google docs?) - 5 pt
+* Add commenting process for reviewing editing abstracts - 5 pt
 
 Out of Scope
 ============
