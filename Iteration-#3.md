@@ -32,15 +32,15 @@ Out of Scope
 * Adviser approval button/option for them to approve of a abstract, also generating an email to their adviser when an abstract is submitted with a link to the approval page.
 
 ### DONE so Far
-* Restricted users to Morris only emails - Dalton
-* Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton
-* Renamed submission status options so they made more sense and gave more detail - Dalton & Emma
-* Added emailing template sending with change of submission status - Mags & Nic
-* Notification emails for submitter's about their statuses (the email message depends on the status choice) - Nic & Matt
-* Added user assignment drop downs under admin tab. - Mitch
-* Separating adviser approval versus review process also adjust coloration in the sublist - Mags and Nic
-* Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton
-*Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto
+* Restricted users to Morris only emails - Dalton (11/4)
+* Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton (11/4)
+* Renamed submission status options so they made more sense and gave more detail - Dalton & Emma, Mags & Nic (11/4-11/5)
+* Added emailing template sending with change of submission status - Mags & Nic (11/4)
+* Notification emails for submitter's about their statuses (the email message depends on the status choice) - Nic & Matt (11/5)
+* Added user assignment drop downs under admin tab. - Mitch (11/5)
+* Separating adviser approval versus review process also adjust coloration in the sublist - Mags and Nic (11/6)
+* Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
+*Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4 - )
       * Look at this: http://www.developphp.com/page.php?id=822
       * And this: http://www.developphp.com/view.php?tid=1193
       * http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
