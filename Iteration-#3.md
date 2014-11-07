@@ -56,6 +56,7 @@ Out of Scope
 * Separating adviser approval versus review process also adjust coloration in the sublist - Mags and Nic (11/6)
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
 * Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
+*Automated e-mail templates now generate specific bodies based on what status chosen. Also contains the the presenters name in the template - Nic & Mags (11/7)
 
 - *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4 - )
       * Look at this: http://www.developphp.com/page.php?id=822
