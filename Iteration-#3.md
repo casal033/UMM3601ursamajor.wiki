@@ -61,7 +61,9 @@ Out of Scope
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
 * Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
 * Automated e-mail templates now generate specific bodies based on what status chosen. Also contains the the presenters name in the template - Nic & Mags (11/7)
-* Filtered submissions for advisers and changed it from reviewer to member - Nic & Mags (11/9)
+* Filtered submissions based on member group - Nic & Mags (11/9)
+* Filtered submissions based on your advisees - Nic & Mags (11/9)
+* Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
 
 - *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4 - )
       * Look at this: http://www.developphp.com/page.php?id=822
