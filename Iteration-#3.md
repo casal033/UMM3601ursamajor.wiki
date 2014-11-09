@@ -24,7 +24,7 @@ Welcome to the UMM3601ursamajor wiki!
 - For Friday, feel free to put the heroku information into Mitch's google console thingy. The URL of the heroku app is: https://ursamajormongo.herokuapp.com/, and the redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
 
 NEXT TIME:
-I think that we should work on testing and planning out what we're going to present for Tuesday on Monday. Also, we should try to finish a little bit more about commenting. We are super behind on this iteration. AAAHHHH!
+I think that we should work on testing and planning out what we're going to present for Tuesday on Monday. Also, we should try to finish a little bit more about commenting. We are super behind on this iteration. AAAHHHH! Also, we should try to finish getting heroku set up.
 
 
 
