@@ -20,22 +20,22 @@ Welcome to the UMM3601ursamajor wiki!
 - Mitch: Floating in the mist
 
 ~~FROM EMMA:~~
-- I will be gone this Friday and potentially Saturday for some previous engagements. I will try to help out as much as possible and be around on Sunday and Monday for last iteration workings. I'm sincerely sorry I couldn't have more of a presence this iteration; it's been a short iteration and I've been super busy this entire past week. Thanks for everything guys!~~
+~~- I will be gone this Friday and potentially Saturday for some previous engagements. I will try to help out as much as possible and be around on Sunday and Monday for last iteration workings. I'm sincerely sorry I couldn't have more of a presence this iteration; it's been a short iteration and I've been super busy this entire past week. Thanks for everything guys!~~
 - For Friday, feel free to put the heroku information into Mitch's google console thingy. The URL of the heroku app is: https://ursamajormongo.herokuapp.com/, and the redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
 
 
 
 Goals for Iteration 3
 =====================
-* Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE
-* Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE
-* Adjust status drop-down so adviser approval is always first - 1 pt DONE
+* ~~Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE~~
+* ~~Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE~~
+* ~~Adjust status drop-down so adviser approval is always first - 1 pt DONE~~
 * Get Travis working - Need Emma to do this since her GitHub holds our project - 2 pt
 * Get Heroku working as well - 3 pt
-* Restriction to Morris only emails - ~~.5~~ 2 pt (Gives error message, still working to redirect to login)
+* Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
-* Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE
-* Notification emails for submitter's about their statuses - 3 pt DONE
+* ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
+* ~~Notification emails for submitter's about their statuses - 3 pt DONE~~
 * List of sponsors being editable as a admin - 4 pt <- TBD
 * Assigning reviewers to an abstract as an admin - 4 pt <- TBD
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
