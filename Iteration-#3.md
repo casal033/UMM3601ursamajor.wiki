@@ -34,23 +34,23 @@ Welcome to the UMM3601ursamajor wiki!
 <a name="goals" />
 Goals for Iteration 3
 =====================
-* ~~Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE~~
+* ~~Filtering of submissions for the reviewers so they see submissions they're assigned - 1 pt DONE~~
 * ~~Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE~~
 * ~~Get Travis working - 2 pt DONE~~
 * ~~Get Heroku working as well - 3 pt DONE~~
-* ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)~~
+* ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to log in)~~
 * ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt~~
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
 * Change roles of other users as a admin - 3 pt (Having difficulty assigning changes to the database)
 * List of sponsors being editable as a admin - 4 pt <- TBD
-* Assigning reviewers to an abstract as an admin - 4 pt <- TBD
+* ~~Assigning reviewers to an abstract as an admin - 4 pt DONE~~
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
 * Add commenting process for reviewing editing abstracts - 5 pt
 
 Out of Scope
 ============
-* Automatically sending emails to co-presenters for feedback.
+* Automatically sending emails to co-presenters for feedback. (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
 * Generating an email to adviser when an abstract is submitted with a link to the approval page.
 * Adviser approval button/option for them to approve of a abstract.
