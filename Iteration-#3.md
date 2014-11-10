@@ -1,7 +1,7 @@
 Welcome to the UMM3601ursamajor wiki!
 
 [Initial Goals](#goals) <br>
-[Completed so Far](#done) <br
+[Completed so Far](#done) <br>
 [Notes](#notes) <br>
 [To Do Before Presenting](#todo) 
 
