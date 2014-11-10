@@ -88,9 +88,8 @@ Out of Scope
 
 
 
-Things to show at presentation
-==============================
-* show error login page when trying to login w/out morris email
-* filtering based on different user roles (presenter, member, admin, adviser)
-* change someone to an admin to show that capability
-* send email changing a submission status
+#####Things to show at presentation
+* Filtering submissions based on different user roles (Presenter, Co-Presenter, Co-Presenter 2, Member, Admin, or Adviser).
+* Show change of user role.
+* Change a submission status and start an email.
+* Error when trying to log in w/non X-500.
