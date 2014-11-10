@@ -1,5 +1,10 @@
 Welcome to the UMM3601ursamajor wiki!
 
+[Initial Goals](#goals) <br>
+[Predicted Complications](#complications) <br>
+[Testing and Pair Programming](#testingAndStuff) <br>
+[Progress Reports](#progressReports) 
+
 ##Group
 #####1080NoCode
 - Matt K.
