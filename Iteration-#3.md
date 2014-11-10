@@ -41,10 +41,10 @@ Goals for Iteration 3
 * ~~Get Travis working - 2 pt DONE~~
 * Get Heroku working as well - 3 pt
 * ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)~~
-* Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
-* Change roles of other users as a admin - 2 pt
+* ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt ~~
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
+* Change roles of other users as a admin - 3 pt (Having difficulty assigning changes to the database)
 * List of sponsors being editable as a admin - 4 pt <- TBD
 * Assigning reviewers to an abstract as an admin - 4 pt <- TBD
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
@@ -80,4 +80,3 @@ Out of Scope
       * http://textangular.com/
       * also the thing about aloha looks cool as well
       * Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try. 
-
