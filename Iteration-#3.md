@@ -44,7 +44,7 @@ Goals for Iteration 3
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
 * ~~Change roles of other users as a admin - 3 pt DONE~~
 * List of sponsors being editable as a admin - 4 pt <- TBD
-* ~~Assigning reviewers to an abstract as an admin - 4 pt DONE~~
+* Assigning reviewers to an abstract as an admin - 4 pt 
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
 * Add commenting process for reviewing editing abstracts - 5 pt
 
