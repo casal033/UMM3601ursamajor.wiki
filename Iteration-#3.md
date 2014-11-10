@@ -1,9 +1,9 @@
 Welcome to the UMM3601ursamajor wiki!
 
 [Initial Goals](#goals) <br>
-[Predicted Complications](#complications) <br>
-[Testing and Pair Programming](#testingAndStuff) <br>
-[Progress Reports](#progressReports) 
+[Completed so Far](#done) <br
+[Notes](#notes) <br>
+[To Do Before Presenting](#todo) 
 
 ##Group
 #####1080NoCode
@@ -31,14 +31,15 @@ Welcome to the UMM3601ursamajor wiki!
 - The URL of the heroku app is: https://ursamajormongo.herokuapp.com/
 - The redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
 
-#####For Moday:
+<a name="todo" />
+#####For Monday:
 - Testing/Travis
 - Heroku
 - Commenting on abstracts
 - Changing user roles
 - Practice for presentation
 
-
+<a name="goals" />
 Goals for Iteration 3
 =====================
 * ~~Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE~~
@@ -62,6 +63,7 @@ Out of Scope
 * Generating an email to adviser when an abstract is submitted with a link to the approval page.
 * Adviser approval button/option for them to approve of a abstract.
 
+<a name="done" />
 ### DONE so Far
 * Restricted users to Morris only emails - Dalton (11/4)
 * Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton (11/4)
@@ -80,6 +82,7 @@ Out of Scope
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
 * Continued to work on commenting - Otto, Dalton, Mitch, and Emma (11/9)
 
+<a name="notes" />
 #####Notes
       - Look at this: http://www.developphp.com/page.php?id=822
       - And this: http://www.developphp.com/view.php?tid=1193 
