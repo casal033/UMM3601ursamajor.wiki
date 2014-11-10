@@ -50,7 +50,8 @@ Goals for Iteration 3
 
 Out of Scope
 ============
-* Automatically sending emails to co-presenters for feedback. (Currently brings up email template, not automatically sending)
+* Automatically sending emails to co-presenters* for feedback. 
+* Automatically sending emails (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
 * Generating an email to adviser when an abstract is submitted with a link to the approval page.
 * Adviser approval button/option for them to approve of a abstract.
