@@ -43,7 +43,7 @@ Goals for Iteration 3
 * ~~Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE~~
 * ~~Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE~~
 * ~~Get Travis working - 2 pt DONE~~
-* Get Heroku working as well - 3 pt
+* ~~Get Heroku working as well - 3 pt~~
 * ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)~~
 * ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt~~
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
@@ -79,6 +79,10 @@ Out of Scope
 * Filtered submissions based on your advisees - Nic & Mags (11/9)
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
 * Continued to work on commenting - Otto, Dalton, Mitch, and Emma (11/9)
+* Began looking into the vast amounts of travis error emails we're receiving - Emma (11/10)
+* Got rid of the thing endpoint and all of the associations with it - Emma (11/10)
+* Got all of the test working, especially the one for sublist filter isntempty!!! - Emma (11/10)
+* Got heroku fully working - Emma (11/10)
 
 <a name="notes" />
 #####Notes
