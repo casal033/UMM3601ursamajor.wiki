@@ -40,7 +40,7 @@ Goals for Iteration 3
 * ~~Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE~~
 * ~~Get Travis working - 2 pt DONE~~
 * Get Heroku working as well - 3 pt
-* Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)
+* ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)~~
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
 * Change roles of other users as a admin - 2 pt
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
