@@ -42,7 +42,7 @@ Goals for Iteration 3
 * ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt~~
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
-* Change roles of other users as a admin - 3 pt (Having difficulty assigning changes to the database)
+* ~~Change roles of other users as a admin - 3 pt DONE~~
 * List of sponsors being editable as a admin - 4 pt <- TBD
 * ~~Assigning reviewers to an abstract as an admin - 4 pt DONE~~
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
