@@ -69,6 +69,7 @@ Out of Scope
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
 * Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
 * Automated e-mail templates now generate specific bodies based on what status chosen. Also contains the the presenters name in the template - Nic & Mags (11/7)
+* Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try. - Emma (11/8)
 * Filtered submissions based on member group - Nic & Mags (11/9)
 * Filtered submissions based on your advisees - Nic & Mags (11/9)
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
@@ -79,5 +80,3 @@ Out of Scope
       * And this: http://www.developphp.com/view.php?tid=1193 
       * http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
       * http://textangular.com/
-      * also the thing about aloha looks cool as well
-      * Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try. 
