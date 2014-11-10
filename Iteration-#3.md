@@ -41,7 +41,7 @@ Goals for Iteration 3
 * ~~Get Travis working - 2 pt DONE~~
 * Get Heroku working as well - 3 pt
 * ~~Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)~~
-* ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt ~~
+* ~~Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt~~
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
 * Change roles of other users as a admin - 3 pt (Having difficulty assigning changes to the database)
