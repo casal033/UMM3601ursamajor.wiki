@@ -1,9 +1,10 @@
 Welcome to the UMM3601ursamajor wiki!
 
+[To Do Before Presenting](#todo) <br>
 [Initial Goals](#goals) <br>
 [Completed so Far](#done) <br>
-[Notes](#notes) <br>
-[To Do Before Presenting](#todo) 
+[Notes](#notes)
+
 
 ##Group
 #####1080NoCode
