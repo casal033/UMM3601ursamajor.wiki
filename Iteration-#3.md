@@ -25,9 +25,6 @@ Welcome to the UMM3601ursamajor wiki!
 - Otto: After 6 any day. Weekends. 12-2 TTh. 10:30-11:45 MWF
 - Mitch: Floating in the mist
 
-~~FROM EMMA:~~
-~~- I will be gone this Friday and potentially Saturday for some previous engagements. I will try to help out as much as possible and be around on Sunday and Monday for last iteration workings. I'm sincerely sorry I couldn't have more of a presence this iteration; it's been a short iteration and I've been super busy this entire past week. Thanks for everything guys!~~
-
 #####For Heroku:
 - The URL of the heroku app is: https://ursamajormongo.herokuapp.com/
 - The redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
