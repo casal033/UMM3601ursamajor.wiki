@@ -21,24 +21,30 @@ Welcome to the UMM3601ursamajor wiki!
 
 ~~FROM EMMA:~~
 ~~- I will be gone this Friday and potentially Saturday for some previous engagements. I will try to help out as much as possible and be around on Sunday and Monday for last iteration workings. I'm sincerely sorry I couldn't have more of a presence this iteration; it's been a short iteration and I've been super busy this entire past week. Thanks for everything guys!~~
-- For Friday, feel free to put the heroku information into Mitch's google console thingy. The URL of the heroku app is: https://ursamajormongo.herokuapp.com/, and the redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
 
-NEXT TIME:
-I think that we should work on testing and planning out what we're going to present for Tuesday on Monday. Also, we should try to finish a little bit more about commenting. We are super behind on this iteration. AAAHHHH! Also, we should try to finish getting heroku set up.
+#####For Heroku:
+- The URL of the heroku app is: https://ursamajormongo.herokuapp.com/
+- The redirect uri is: https://ursamajormongo.herokuapp.com/auclient_id=id
 
+#####For Moday:
+- Testing/Travis
+- Heroku
+- Commenting on abstracts
+- Changing user roles
+- Practice for presentation
 
 
 Goals for Iteration 3
 =====================
 * ~~Filtering of submissions for the reviewers so they only see submissions they're assigned - 1 pt DONE~~
 * ~~Filtering of submissions for co-presenters on the submission list view and add the co-presenter information to the displayed submission - 1 pt DONE~~
-* ~~Adjust status drop-down so adviser approval is always first - 1 pt DONE~~
-* ~~Get Travis working - Need Emma to do this since her GitHub holds our project - 2 pt~~
+* ~~Get Travis working - 2 pt DONE~~
 * Get Heroku working as well - 3 pt
 * Restriction to Morris only emails - 2 pt (Gives error message, still working to redirect to login)
 * Add member roles (Admin, Presenter, Committee member, Committee co-chair, Adviser) - 2 pt
+* Change roles of other users as a admin - 2 pt
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
-* ~~Notification emails for submitter's about their statuses - 3 pt DONE~~
+* ~~Notification emails for submitter's about their status change - 3 pt DONE~~
 * List of sponsors being editable as a admin - 4 pt <- TBD
 * Assigning reviewers to an abstract as an admin - 4 pt <- TBD
 * Fix code for submission list interface to make colors editable and add information to submission display - 4 pt 
@@ -48,7 +54,8 @@ Out of Scope
 ============
 * Automatically sending emails to co-presenters for feedback.
 * Generating room assignments for presentations.
-* Adviser approval button/option for them to approve of a abstract, also generating an email to their adviser when an abstract is submitted with a link to the approval page.
+* Generating an email to adviser when an abstract is submitted with a link to the approval page.
+* Adviser approval button/option for them to approve of a abstract.
 
 ### DONE so Far
 * Restricted users to Morris only emails - Dalton (11/4)
@@ -64,6 +71,7 @@ Out of Scope
 * Filtered submissions based on member group - Nic & Mags (11/9)
 * Filtered submissions based on your advisees - Nic & Mags (11/9)
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
+* Continued to work on commenting - Otto, Dalton, Mitch, and Emma (11/9)
 
 - *Notes* Commenting is researched, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4 - )
       * Look at this: http://www.developphp.com/page.php?id=822
@@ -73,4 +81,3 @@ Out of Scope
       * also the thing about aloha looks cool as well
       * Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try. 
 
-Otto, Mitch, and Emma are still working on ways to comment and trying to figure out the best things to do when it comes to commenting
