@@ -85,3 +85,12 @@ Out of Scope
       - And this: http://www.developphp.com/view.php?tid=1193 
       - http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
       - http://textangular.com/
+
+
+
+Things to show at presentation
+==============================
+* show error login page when trying to login w/out morris email
+* filtering based on different user roles (presenter, member, admin, adviser)
+* change someone to an admin to show that capability
+* send email changing a submission status
