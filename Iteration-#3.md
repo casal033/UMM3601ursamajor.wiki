@@ -45,7 +45,7 @@ Goals for Iteration 3
 * ~~Change roles of other users as a admin - 3 pt DONE~~
 * List of sponsors being editable as a admin - 4 pt <- TBD
 * Assigning reviewers to an abstract as an admin - 4 pt 
-* Fix code for submission list interface to make colors editable - 4 pt 
+* Make colors editable as admin - 4 pt 
 * Add commenting process for reviewing editing abstracts - 5 pt
 
 Out of Scope
