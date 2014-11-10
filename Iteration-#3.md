@@ -75,8 +75,8 @@ Out of Scope
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
 * Continued to work on commenting - Otto, Dalton, Mitch, and Emma (11/9)
 
-*Notes* 
-      * Look at this: http://www.developphp.com/page.php?id=822
-      * And this: http://www.developphp.com/view.php?tid=1193 
-      * http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
-      * http://textangular.com/
+#####Notes
+      - Look at this: http://www.developphp.com/page.php?id=822
+      - And this: http://www.developphp.com/view.php?tid=1193 
+      - http://tracks.roojoom.com/u/or-meirov,41/list-of-html5-wysiwyg-editors,4164#/trek?page=1 
+      - http://textangular.com/
