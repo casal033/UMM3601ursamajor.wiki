@@ -43,12 +43,12 @@ Goals for Iteration 3
 * ~~Separating adviser approval versus review process also adjust coloration in the sublist - 2 pt DONE~~
 * ~~Notification emails for submitter's about their status change - 3 pt DONE~~
 * ~~Change roles of other users as a admin - 3 pt DONE~~
-* List of sponsors being editable as a admin - 4 pt <- TBD
-* Assigning reviewers to an abstract as an admin - 4 pt 
+* ~~Assigning reviewers to an abstract as an admin - 4 pt DONE~~
 * Add commenting process for reviewing editing abstracts - 5 pt
 
 Out of Scope
 ============
+* List of sponsors being editable as a admin.
 * Make colors editable as admin.
 * Automatically sending emails to co-presenters* for feedback. 
 * Automatically sending emails (Currently brings up email template, not automatically sending)
@@ -69,15 +69,19 @@ Out of Scope
 * Filtering of submissions for co-presenters (checking/testing) on the submission list view and add the co-presenter information to the displayed submission -Mags & Dalton (11/6)
 * Connected Travis and heroku (have to change google URI directs in Mitch's google console account) - Emma (11/6)
 * Automated e-mail templates now generate specific bodies based on what status chosen. Also contains the the presenters name in the template - Nic & Mags (11/7)
-* Watched the several videos above and then read some of the links posted above as well. We can talk more about it later, but I think that we should try to push a  little farther on the two videos' example, and then if we can't get it to work, then the textangular thing could be the next thing we try. - Emma (11/8)
+* Watched the several videos above and then read some of the links posted above as well. If we can't get it to work, then the textangular thing could be the next thing we try. - Emma (11/8)
 * Filtered submissions based on member group - Nic & Mags (11/9)
 * Filtered submissions based on your advisees - Nic & Mags (11/9)
 * Edited roles display on admin page, and changed role selection to existing roles Nic & Mags (11/9)
 * Continued to work on commenting - Otto, Dalton, Mitch, and Emma (11/9)
-* Finished with travis... all tests pass! - Emma (11/10)
+* Finished with Travis, all tests pass. - Emma (11/10)
 * Got rid of the thing endpoint and all of the associations with it - Emma (11/10)
-* Got all of the test working, especially the one for sublist filter isntempty!!! - Emma (11/10)
-* Got heroku fully working - Emma (11/10)
+* Got all of the test working, especially the one for sublist filter inst empty - Emma (11/10)
+* Got Heroku fully working - Emma (11/10)
+* Role Change is functioning as well as Group Change - Nic & Mitch (11/10)
+* Added css for buttons on various pages - Mags (11/10)
+* Removed register and set up options for log in - Mags (11/10)
+* Moved role change/group change to it's own page - Mags & Mitch (11/10)
 
 <a name="notes" />
 #####Notes
