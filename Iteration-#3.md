@@ -25,12 +25,6 @@ Welcome to the UMM3601ursamajor wiki!
 - Otto: After 6 any day. Weekends. 12-2 TTh. 10:30-11:45 MWF
 - Mitch: Floating in the mist
 
-<a name="todo" />
-#####For Monday:
-- Commenting on abstracts
-- Changing user roles
-- Practice for presentation
-
 <a name="goals" />
 Goals for Iteration 3
 =====================
