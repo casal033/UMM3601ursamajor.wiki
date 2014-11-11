@@ -91,3 +91,18 @@ Out of Scope
 * Show change of user role.
 * Change a submission status and start an email.
 * Error when trying to log in w/non X-500.
+
+
+#####Notes from Presentation
+* Keep status options, add adviser button for approval.
+* Make the change status change area a button itself to open and edit versus the current small button in the corner.
+* Make it so their 4 review groups versus 3 and prevent the -1 from showing.  
+* To log out of the page, we could redirect to the Google+ log out page so the website is totally logged out of.
+* Sort submission by timestamp or statuses
+* Search though the submission list for presenter/co-presenters, featured presentations, or if there are special requirements.
+* Multiple roles - could be issue for someone who presents & reviews or admin & reviews
+* For role change, display better names for roles, warning if adviser is being assigned to their student's group for review.
+* For group change, don't display the -1 auto assigned.
+* Change 'member' to 'reviewer'.
+* Add co-chair role.
+
