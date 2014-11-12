@@ -55,7 +55,7 @@ Out of Scope
 * Restricted users to Morris only emails - Dalton (11/4)
 * Added filtering of submissions by people, and re-factored and added functions isPresenter and isCoPresenter - Emma & Dalton (11/4)
 * Researched commenting, looks like bootstrap may be the way to go. Needs more searching. onselelct. - Matt & Otto (11/4)
-* Renamed submission status options so they made more sense and gave more detail - Dalton & Emma, Mags & Nic (11/4-11/5)
+* Renamed submission status options so they made more sense and gave more detail - Mags & Nic (11/4-11/5)
 * Added emailing template sending with change of submission status - Mags & Nic (11/4)
 * Notification emails for submitter's about their statuses (the email message depends on the status choice) - Nic & Matt (11/5)
 * Added user assignment drop downs under admin tab. - Mitch (11/5)
