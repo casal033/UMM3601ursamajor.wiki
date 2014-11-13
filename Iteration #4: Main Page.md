@@ -46,6 +46,7 @@ Smaller Stories
 * Notifications
 * Google+ log out (link available)
 * ~~4 Reviewer groups~~
+* ~~'Member' -> 'Reviewer'~~
 * Heroku database
     * Button to upload submissions
 * Improve/check usability of the website.
