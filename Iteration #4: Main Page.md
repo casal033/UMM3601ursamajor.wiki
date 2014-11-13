@@ -32,21 +32,16 @@ Groups for Iteration 4
 Stories for this Iteration
 ==========================
 
-- __Commenting__     * Team Sub 0
-- __Making statuses editable__
-  * Team 10
-- __Resubmitting/Submission history__
-  * Team Sub 0
-- __Adviser approval__
-  * Numeros Unos
-- __Submission list view/Related to multiple roles__
-  * Team 10?
-  * Break into more stories?
-- __Filter testing__
-  * Numeros Unos
-- __Transferring things from Google group to Mongo group__
-  * Jacob and Joe
-- __Baby stories__
+- __Commenting__     - Team Sub 0
+- __Making statuses editable__     - Team 10
+- __Resubmitting/Submission history__     - Team Sub 0
+- __Adviser approval__     - Team Numeros Unos
+- __Submission list view/Related to multiple roles__     - Team 10
+- __Filter testing__     - Numeros Unos
+- __Transferring things from Google group to Mongo group__     - Jacob and Joe
+
+Smaller Stories
+==========================
   * Warning when reviewers are assigned  their advisee's submissions
   * Notifications
   * Real logout (link available)
