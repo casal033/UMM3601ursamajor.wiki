@@ -5,7 +5,7 @@
 - Mark:
 - Brandon: 
 
-#####In-Scop
+#####In-Scope
 * Making statuses editable
 * Submission list view/Related to multiple roles
 
