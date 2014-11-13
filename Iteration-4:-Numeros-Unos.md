@@ -15,3 +15,6 @@ Stories for this Iteration (only Numeros Unos)
     * seed file not going to heroku properly
     * button to save to another collection?
   * Usability
+
+What We've Done So Far
+======================
