@@ -1,24 +1,31 @@
-### Stories for this Iteration (only Team 10)
+#####Schedule
+- Matt: After 4 T,TH. After 2, M,W. Weekends good.
+- Nic: Anytime after 4, not really Monday nights.
+- Mags: Free after 4:30 M,F. Free T,TH mostly. Weekends mostly open.
+- Mark:
+- Brandon: 
 
-- __Making statuses editable__
-  * Team 10
-- __Submission list view/Related to multiple roles__
-  * Team 10?
-  * Break into more stories?
-- __Baby stories__
-  * Warning when reviewers are assigned  their advisee's submissions
-  * Notifications
-  * Real logout (link available)
-    * Numeros Unos?
-  * Can have up to 4 reviewer groups
-  * Heroku stuff
-    * seed file not going to heroku properly
-    * button to save to another collection?
-  * Usability
-  * Ask Maggie or Jacob if more baby stories are needed!
+#####In-Scop
+* Making statuses editable
+* Submission list view/Related to multiple roles
 
-### Done so Far
+#####Smaller Stories
+* Warning when reviewers are assigned their advise-e's submissions
+* Notifications
+* Google+ log out (link available)
+* 4 Reviewer groups
+* Heroku database
+    * Button to upload submissions
+* Improve/check usability of the website.
+* List of sponsors being editable as a admin.
+* Automatically sending emails to co-presenters* for feedback. 
+* Automatically sending emails (Currently brings up email template, not automatically sending)
+* Generating room assignments for presentations.
+* Generating an email to adviser when an abstract is submitted with a link to the approval page.
 
-### Notes and Resources
+#####Out of Scope
 
-### Out of Scope
+#####Done so Far
+
+#####Notes and Resources
+
