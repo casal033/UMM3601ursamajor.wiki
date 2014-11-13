@@ -12,7 +12,8 @@
 #####Smaller Stories
 * Warning when reviewers are assigned their advise-e's submissions
 * Google+ log out (link available)
-* 4 Reviewer groups
+* ~~4 Reviewer groups~~
+* ~~'Member' -> 'Reviewer'~~
 * Heroku database
     * Button to upload submissions
 * Improve/check usability of the website.
@@ -27,4 +28,3 @@
 #####Done so Far
 
 #####Notes and Resources
-
