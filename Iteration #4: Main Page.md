@@ -1,5 +1,9 @@
 Welcome to the UMM3601ursamajor wiki!
 
+* Heroku - Maggie
+* Travis - Maggie
+* Google Developers - Mitch
+
 Each group has its own wiki page for communication within teams.
 
 Groups for Iteration 4
