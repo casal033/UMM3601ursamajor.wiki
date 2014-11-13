@@ -37,21 +37,23 @@ Stories for this Iteration
 - __Resubmitting/Submission history__     - Team Sub 0
 - __Adviser approval__     - Team Numeros Unos
 - __Submission list view/Related to multiple roles__     - Team 10
-- __Filter testing__     - Numeros Unos
+- __Filter testing__     - Team Numeros Unos
 - __Transferring things from Google group to Mongo group__     - Jacob and Joe
 
 Smaller Stories
 ==========================
-  * Warning when reviewers are assigned  their advisee's submissions
-  * Notifications
-  * Real logout (link available)
-    * Numeros Unos?
-  * Can have up to 4 reviewer groups
-  * Heroku stuff
-    * seed file not going to heroku properly
-    * button to save to another collection?
-  * Usability
-  * Ask Maggie or Jacob if more baby stories are needed!
+* Warning when reviewers are assigned their advise-e's submissions
+* Notifications
+* Google+ log out (link available)
+* ~~4 Reviewer groups~~
+* Heroku database
+    * Button to upload submissions
+* Improve/check usability of the website.
+* List of sponsors being editable as a admin.
+* Automatically sending emails to co-presenters* for feedback. 
+* Automatically sending emails (Currently brings up email template, not automatically sending)
+* Generating room assignments for presentations.
+* Generating an email to adviser when an abstract is submitted with a link to the approval page.
 
 Notes for inter-group communication
 ===================================
