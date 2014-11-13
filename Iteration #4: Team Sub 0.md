@@ -16,6 +16,7 @@
     * seed file not going to heroku properly
     * button to save to another collection?
   * Usability
+  * Ask Maggie or Jacob if more baby stories are needed!
 
 ### Done so Far
 
