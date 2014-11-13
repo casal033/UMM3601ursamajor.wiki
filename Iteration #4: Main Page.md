@@ -32,8 +32,7 @@ Groups for Iteration 4
 Stories for this Iteration
 ==========================
 
-- __Commenting__
-  * Team Sub 0
+- __Commenting__     * Team Sub 0
 - __Making statuses editable__
   * Team 10
 - __Resubmitting/Submission history__
