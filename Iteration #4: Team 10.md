@@ -6,7 +6,7 @@
 - Brandon: 
 
 #####In-Scope
-* Making statuses editable
+* Making status drop-down and associated colors editable
 * Submission list view/Related to multiple roles
 
 #####Smaller Stories
