@@ -1,5 +1,4 @@
-Stories for this Iteration (only Numeros Unos)
-==========================
+### Stories for this Iteration (only Numeros Unos)
 
 - __Adviser approval__
   * Numeros Unos
@@ -16,5 +15,8 @@ Stories for this Iteration (only Numeros Unos)
     * button to save to another collection?
   * Usability
 
-What We've Done So Far
-======================
+### Done so Far
+
+### Notes and Resources
+
+### Out of Scope
