@@ -53,6 +53,7 @@ Stories for this Iteration
     * seed file not going to heroku properly
     * button to save to another collection?
   * Usability
+  * Ask Maggie or Jacob if more baby stories are needed!
 
 Notes for inter-group communication
 ===================================
