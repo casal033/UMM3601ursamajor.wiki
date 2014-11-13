@@ -28,7 +28,6 @@ Stories for this Iteration
 Smaller Stories
 ==========================
 * Warning when reviewers are assigned their advise-e's submissions
-* Notifications
 * Google+ log out (link available)
 * ~~4 Reviewer groups~~
 * ~~'Member' -> 'Reviewer'~~
