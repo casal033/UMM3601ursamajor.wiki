@@ -1,0 +1,58 @@
+Welcome to the UMM3601ursamajor wiki!
+
+Each group has its own wiki page for communication within teams.
+
+Groups for Iteration 4
+======================
+
+#####Team Sub 0
+* Joe
+* Jacob
+* Mitch
+* Savannah
+* Peter
+
+#####Numeros Unos
+* Otto
+* Dalton
+* Emma
+* Hongya
+
+#####Team 10
+* Matt
+* Nic
+* Mark
+* Maggie
+* Brandon
+
+Stories for this Iteration
+==========================
+
+- __Commenting__
+  * Team Sub 0
+- __Making statuses editable__
+  * Team 10
+- __Resubmitting/Submission history__
+  * Team Sub 0
+- __Adviser approval__
+  * Numeros Unos
+- __Submission list view/Related to multiple roles__
+  * Team 10?
+  * Break into more stories?
+- __Filter testing__
+  * Numeros Unos
+- __Transferring things from Google group to Mongo group__
+  * Jacob and Joe
+- __Baby stories__
+  * Warning when reviewers are assigned  their advisee's submissions
+  * Notifications
+  * Real logout (link available)
+    * Numeros Unos?
+  * Can have up to 4 reviewer groups
+  * Heroku stuff
+    * seed file not going to heroku properly
+    * button to save to another collection?
+  * Usability
+
+Notes for inter-group communication
+===================================
