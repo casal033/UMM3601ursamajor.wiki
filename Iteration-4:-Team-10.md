@@ -1,4 +1,4 @@
-### Stories for this Iteration (only Numeros Unos)
+### Stories for this Iteration (only Team 10)
 
 - __Making statuses editable__
   * Team 10
