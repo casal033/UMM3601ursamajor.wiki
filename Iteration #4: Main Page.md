@@ -8,11 +8,11 @@ Each group has its own wiki page for communication within teams.
 
 Groups for Iteration 4
 ======================
-*Team Sub 0 - Joe, Jacob, Mitch, Savannah, & Peter
+* Team Sub 0 - Joe, Jacob, Mitch, Savannah, & Peter
 
-*Team Numeros Unos - Otto, Dalton, Emma, & Hongya
+* Team Numeros Unos - Otto, Dalton, Emma, & Hongya
 
-*Team 10 - Matt, Nic, Mark, Maggie, & Brandon
+* Team 10 - Matt, Nic, Mark, Maggie, & Brandon
 
 Stories for this Iteration
 ==========================
