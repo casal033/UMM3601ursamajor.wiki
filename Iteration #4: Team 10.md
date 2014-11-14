@@ -2,7 +2,7 @@
 - Matt: After 4 T,TH. After 2, M,W. Weekends good.
 - Nic: Anytime after 4, not really Monday nights.
 - Mags: Free after 4:30 M,F. Free T,TH mostly. Weekends mostly open.
-- Mark:
+- Mark: After 6 T, TH. After 1:30 M, W, F.  Weekends are open after noon.
 - Brandon: 
 
 #####In-Scope
