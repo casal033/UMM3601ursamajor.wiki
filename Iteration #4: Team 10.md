@@ -6,8 +6,11 @@
 - Brandon: 
 
 #####In-Scope
-* Making status drop-down and associated colors editable
-* Submission list view/Related to multiple roles
+* Putting statuses in the database
+* Making status editable by the admin.
+- drop-down options editable
+-associated colors editable - 4 pt
+* Submission list view/Related to multiple roles - 
 
 #####Smaller Stories
 * Warning when reviewers are assigned their advise-e's submissions
