@@ -20,9 +20,11 @@ Stories for this Iteration
 * Commenting
 * Resubmitting/Submission history
 * Transferring things from Google group to Mongo group
+
 ####Team Numeros Unos
 * Adviser approval
 * Filter testing
+
 ####Team 10
 * Making status editable by the admin.
    * Drop-down options editable
