@@ -22,8 +22,10 @@ Stories for this Iteration
 * Transferring things from Google group to Mongo group
 
 ####Team Numeros Unos
+* Separate user roles
+  * co-chair, separate tabs for different roles
 * Adviser approval
-* Filter testing
+* ~~Filter testing~~
 
 ####Team 10
 * Making status editable by the admin.
