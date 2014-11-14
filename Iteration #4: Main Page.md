@@ -16,13 +16,13 @@ Groups for Iteration 4
 
 Stories for this Iteration
 ==========================
-
-- __Commenting__     - Team Sub 0
-- __Resubmitting/Submission history__     - Team Sub 0
-- __Adviser approval__     - Team Numeros Unos
-- __Filter testing__     - Team Numeros Unos
-- __Transferring things from Google group to Mongo group__     - Jacob and Joe
-
+####Team Sub 0
+* Commenting
+* Resubmitting/Submission history
+* Transferring things from Google group to Mongo group
+####Team Numeros Unos
+* Adviser approval
+* Filter testing
 ####Team 10
 * Making status editable by the admin.
    * Drop-down options editable
