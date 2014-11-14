@@ -11,7 +11,6 @@
   * Notifications
   * Real logout (link available)
     * Numeros Unos?
-  * Can have up to 4 reviewer groups
   * Heroku stuff
     * seed file not going to heroku properly
     * button to save to another collection?
