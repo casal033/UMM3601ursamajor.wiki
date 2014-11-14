@@ -6,11 +6,11 @@
 - Brandon: 
 
 #####In-Scope
-* Putting statuses in the database
 * Making status editable by the admin.
-   * drop-down options editable
-   * associated colors editable - 4 pt
-* Submission list view/Related to multiple roles - 
+   * Drop-down options editable
+   * Associated colors editable 
+* Multiple submission list views "My Submissions", "My Reviews", "My Advise-es", etc.
+* Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer)
 
 #####Smaller Stories
 * Warning when reviewers are assigned their advise-e's submissions
