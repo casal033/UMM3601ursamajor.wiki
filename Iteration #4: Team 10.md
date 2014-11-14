@@ -8,8 +8,8 @@
 #####In-Scope
 * Putting statuses in the database
 * Making status editable by the admin.
-   *drop-down options editable
-   *associated colors editable - 4 pt
+   * drop-down options editable
+   * associated colors editable - 4 pt
 * Submission list view/Related to multiple roles - 
 
 #####Smaller Stories
