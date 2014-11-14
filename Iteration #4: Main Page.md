@@ -18,12 +18,17 @@ Stories for this Iteration
 ==========================
 
 - __Commenting__     - Team Sub 0
-- __Making statuses editable__     - Team 10
 - __Resubmitting/Submission history__     - Team Sub 0
 - __Adviser approval__     - Team Numeros Unos
-- __Submission list view/Related to multiple roles__     - Team 10
 - __Filter testing__     - Team Numeros Unos
 - __Transferring things from Google group to Mongo group__     - Jacob and Joe
+
+####Team 10
+* Making status editable by the admin.
+   * Drop-down options editable
+   * Associated colors editable 
+* Multiple submission list views "My Submissions", "My Reviews", "My Advise-es", etc.
+* Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer)
 
 Smaller Stories
 ==========================
