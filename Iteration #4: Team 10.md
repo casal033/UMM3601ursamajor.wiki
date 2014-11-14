@@ -30,5 +30,7 @@
 #####Out of Scope
 
 #####Done so Far
+* Added tabs in the submission list to filter the submissions depending on what tab is selected.
+   * This is will only show for the admin.
 
 #####Notes and Resources
