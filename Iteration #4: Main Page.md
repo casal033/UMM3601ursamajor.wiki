@@ -28,7 +28,8 @@ Stories for this Iteration
 ####Team 10
 * Making status editable by the admin.
    * Drop-down options editable
-   * Associated colors editable 
+   * Associated colors editable
+   * Email template editable 
 * Multiple submission list views "My Submissions", "My Reviews", "My Advise-es", etc.
 * Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer)
 
