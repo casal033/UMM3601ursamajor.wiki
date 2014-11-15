@@ -36,7 +36,5 @@
 ### Notes and Resources
 
 ### Potential Complications/Difficulties
-* We don't all know the codebase very well, so it'll be interesting for us to implement a bar on the subList page to show if someone has multiple roles
-* Having to go through file by file looking for when we use incorrect user role naming so that we can edit them, sort of intense refactoring happening there
 
 ### Out of Scope
