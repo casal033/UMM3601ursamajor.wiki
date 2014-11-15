@@ -2,8 +2,8 @@
 
 - __User Roles__
   * Roles are: reviewer, presenter, admin, co-chair, adviser (with these exact names, user means anyone)
-  * Add co-chair role and solidify the privileges the co-chairs have
-  * Tabs on submission list for separate roles
+  * ~~Add co-chair role and solidify the privileges the co-chairs have~~
+  * ~~Tabs on submission list for separate roles~~
     * Have checks seeing if someone's name appears on any presenter, copresenter, or adviser spots to see if people can see specific submissions and which tab to put them in
 
 - __Adviser approval__
