@@ -32,6 +32,7 @@
 * Made it so that for each submission, you can only see what part you play if you play it.... doesn't show that you're not an admin if you're not an admin (11/15/14) - Emma
 * Got rid of all member references, made sure all user references do indeed mean user (11/15/14) - Emma
 * Added a co-chair role completely! (11/15/14) - Emma
+* Added an account information page which displays who is logged in, what email account is being used, and what role they have (11/15/14) - Emma
 
 ### Notes and Resources
 
