@@ -29,6 +29,7 @@
 
 ### Done so Far
 * Finished with all the filter testing that we're going to be doing for now, although we know that Joe is doing some more for filters he wrote (11/14/14) - Dalton, Otto, Hongya
+* Made it so that for each submission, you can only see what part you play if you play it.... doesn't show that you're not an admin if you're not an admin (11/15/14) - Emma
 
 ### Notes and Resources
 
