@@ -53,3 +53,4 @@ Smaller Stories
 
 Notes for inter-group communication
 ===================================
+Where do we want to put redesigning the search bar and sorting for the submission lists?
