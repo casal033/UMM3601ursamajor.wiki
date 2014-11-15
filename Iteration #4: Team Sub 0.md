@@ -28,18 +28,19 @@
 ### Stories for this Iteration (only Team Sub 0)
 
 - __Story__: Implement the commenting system for submissions.
-  * Estimate:  
+  * Estimate:  N/A
   * Team Sub0 is working on it.
 
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
-  * Estimate: 
+  * Estimate:  N/A
   * Team Sub0 is working on it.
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
   * Jacob and Joe (Team Sub0)
+  * Completed as of 11/14.
 
-- __Total Weights of Stories for Sub0__: To Be Determined
+- __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
 
 ###Additional Goals / Baby Stories:
@@ -80,6 +81,9 @@
 ##Pair Programming
 - Here are a few of the various examples of pair programming:
   * Jacob and Joe on transferring stuff from the Google codebase.
+  * Peter and Joe on styling the web page.
+  * Jacob and Joe on Tests.
+  * Mitch, Joe, and Jacob on the commenting system.
 
 
 
@@ -102,3 +106,7 @@
 ####11-15
 - Figured out teams and stories. 
 - Brought over useful code from Google project.
+  * This includes search bar and reviewer drop down.
+- Heavily modified the web page's style.
+- Edited the view for the submission list.
+- Made the front page and admin page look more like real web pages!
