@@ -50,6 +50,7 @@ Smaller Stories
 * Automatically sending emails to co-presenters* for feedback. 
 * Automatically sending emails (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
+* Redoing the search bar to be more user friendly
 
 Notes for inter-group communication
 ===================================
