@@ -25,6 +25,7 @@ Stories for this Iteration
 * Separate user roles
   * co-chair, separate tabs for different roles
 * Adviser approval
+  * Generating an email to adviser when an abstract is submitted with a link to the approval page
 * ~~Filter testing~~
 
 ####Team 10
@@ -37,7 +38,7 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advise-e's submissions
+* Warning when reviewers are assigned their advisee's submissions
 * Google+ log out/log in (link available)
   * Clean up error message when someone who isn't morris logs in
 * ~~4 Reviewer groups~~
@@ -49,7 +50,6 @@ Smaller Stories
 * Automatically sending emails to co-presenters* for feedback. 
 * Automatically sending emails (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
-* Generating an email to adviser when an abstract is submitted with a link to the approval page.
 
 Notes for inter-group communication
 ===================================
