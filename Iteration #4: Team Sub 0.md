@@ -34,6 +34,7 @@
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
   * Estimate:  N/A
   * Team Sub0 is working on it.
+  * Bulk of it is done as of 11/16. Still need to "work out the details."
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
@@ -84,6 +85,7 @@
   * Peter and Joe on styling the web page.
   * Jacob and Joe on Tests.
   * Mitch, Joe, and Jacob on the commenting system.
+  * Jacob and Joe on the resubmission tools.
 
 
 
@@ -110,3 +112,13 @@
 - Heavily modified the web page's style.
 - Edited the view for the submission list.
 - Made the front page and admin page look more like real web pages!
+- Planned out the resubmission tool.
+  * Began implementing as well.
+
+####11-17
+- Implemented the bulk of the resubmission system.
+  * Bug with parent submission of resubmission not storing all correct resubmission data.
+    * Doesn't break anything, so pushed it.
+  * Still need to work out other details.
+- Continued tweaking the submission list.
+- Continued improving the look of the page.
