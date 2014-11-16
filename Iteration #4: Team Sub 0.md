@@ -114,6 +114,7 @@
 - Made the front page and admin page look more like real web pages!
 - Planned out the resubmission tool.
   * Began implementing as well.
+- Debugged a failing test caught by Travis-CI.
 
 ####11-17
 - Implemented the bulk of the resubmission system.
