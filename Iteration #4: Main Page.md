@@ -49,7 +49,7 @@ Smaller Stories
     * Button to upload submissions
 * Improve/check usability of the website.
 * List of sponsors being editable as a admin.
-* Automatically sending emails to co-presenters* for feedback. 
+* ~~Automatically sending emails to co-presenters* for feedback.~~
 * Automatically sending emails (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
 * Redoing the search bar to be more user friendly
