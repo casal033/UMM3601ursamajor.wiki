@@ -42,7 +42,7 @@
 * Finished with all the filter testing that we're going to be doing for now, although we know that Joe is doing some more for filters he wrote (11/14/14) - Dalton, Otto, Hongya
 * Made it so that for each submission, you can only see what part you play if you play it.... doesn't show that you're not an admin if you're not an admin (11/15/14) - Emma
 * Got rid of all member references, made sure all user references do indeed mean user (11/15/14) - Emma
-* Added a co-chair role completely! (11/15/14) - Emma
+* Added a chair role completely! (11/15/14) - Emma 
 * Added an account information page which displays who is logged in, what email account is being used, and what role they have, working on adding a space for t-shirt size (11/15/14) - Emma
 
 ### Notes and Resources
