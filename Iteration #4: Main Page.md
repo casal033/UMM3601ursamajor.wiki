@@ -23,8 +23,8 @@ Stories for this Iteration
 
 ####Team Numeros Unos
 * Separate user roles
-  * ~~co-chair~~
-  * separate tabs for different roles, checking if someone can see certain tabs
+  * ~~chair~~
+  * ~~separate tabs for different roles, checking if someone can see certain tabs~~
 * Adviser approval
   * Automatically send email to adviser telling them to login to see abstracts and approve them
   * Create adviser view with a button for approval (like the changing of statuses)
@@ -53,6 +53,8 @@ Smaller Stories
 * Automatically sending emails (Currently brings up email template, not automatically sending)
 * Generating room assignments for presentations.
 * Redoing the search bar to be more user friendly
+* Multiple advisers per submission
+* Generating abstract book
 
 Notes for inter-group communication
 ===================================
