@@ -2,19 +2,19 @@
 
 - __User Roles__
   * Roles are: reviewer, presenter, admin, chair, adviser (with these exact names, user means anyone)
-  * ~~Add co-chair role and solidify the privileges the co-chairs have~~
+  * ~~Add chair role and solidify the privileges the chairs have~~
   * ~~Tabs on submission list for separate roles~~
     * ~~Have checks seeing if someone's name appears on any presenter, copresenter, or adviser spots to see if people can see specific submissions and which tab to put them in~~
 
 - __Adviser approval__
-  * Automatically send email to adviser telling them to login to see abstracts and approve them
+  * Automatically generate email to adviser telling them to login to see abstracts and approve them
   * Create adviser view with a button for approval (like the changing of statuses)
 
 - ~~__Testing for current angular filters__~~
 
 - __Baby stories__
   * Warning when reviewers are assigned their advisee's submissions
-  * Google+ log out/log in (link available)
+  * ~~Google+ log out/log in (link available)~~
     * Clean up error message when someone who isn't morris logs in
   * ~~4 Reviewer groups~~
   * ~~'Member' -> 'Reviewer'~~
