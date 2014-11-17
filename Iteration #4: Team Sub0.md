@@ -155,3 +155,4 @@
 - Made it so resubmissions appear in the details view for a submission in the submission list.
 - Made it so only appropriate people can flag submissions for resubmission or resubmit submissions.
 - Worked on commenting and testing CSS that has been implemented throughout all iterations.
+- Fixed various issues. Both with our own code and others.
