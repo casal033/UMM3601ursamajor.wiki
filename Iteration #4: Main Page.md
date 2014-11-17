@@ -40,7 +40,8 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advisee's submissions
+* Warning when reviewers are assigned their advise-es' submissions
+* Warning if reviewers are assigned their (presenters/co-presenters) submissions
 * ~~Google+ log out/log in (link available)~~
   * Clean up error message when someone who isn't morris logs in
 * ~~4 Reviewer groups~~
