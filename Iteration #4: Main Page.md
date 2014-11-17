@@ -29,7 +29,7 @@ Stories for this Iteration
   * ~~chair~~
   * ~~separate tabs for different roles, checking if someone can see certain tabs~~
 * Adviser approval
-  * Automatically send email to adviser telling them to login to see abstracts and approve them
+  * ~~Automatically send email to adviser telling them to login to see abstracts and approve them~~
   * Create adviser view with a button for approval (like the changing of statuses)
 * ~~Filter testing~~
 
