@@ -54,6 +54,7 @@
   * Estimate:  2 units
   * Jacob and Joe (Team Sub0)
   * Completed as of 11/14.
+    * Brought over search for submission list and dropdown for review groups. Don't believe anything else is directly transferable.
 
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
