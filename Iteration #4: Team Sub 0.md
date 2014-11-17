@@ -86,6 +86,7 @@
   * Jacob and Joe on Tests.
   * Mitch, Joe, and Jacob on the commenting system.
   * Jacob and Joe on the resubmission tools.
+  * Peter and Jacob on Styling.
 
 
 
@@ -120,6 +121,9 @@
 - Implemented the bulk of the resubmission system.
   * Bug with parent submission of resubmission not storing all correct resubmission data.
     * Doesn't break anything, so pushed it.
+    * Fixed the same day.
   * Still need to work out other details.
 - Continued tweaking the submission list.
 - Continued improving the look of the page.
+- Made it so only appropriate people can flag submissions for resubmission or resubmit submissions.
+- Worked on commenting for and testing CSS that has been implemented throughout all iterations.
