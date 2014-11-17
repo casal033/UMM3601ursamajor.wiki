@@ -34,7 +34,20 @@
 
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
   * Estimate:  N/A
+  * (Some) Sub-Stories:
+    * Add new JSON object to model for submissions. 3 fields: parent id, comment, isFlagged.
+      * Done. 11-15.
+    * Make a button for presenter to resubmit.
+      * Done. 11-17.
+    * Make a button for admin to flag for resubmission.
+      * Done. 11-17.
+    * Make submission form pull old information so it can be edited and resubmitted.
+      * Need to figured out something for the sponsors. All others are working. 11-16.
+    * Show only original submission in submission list.
+      * This is done. 11-16. Want to show resubmission after approved.
+    * Allow admin to be able to approve resubmission.
   * Team Sub0 is working on it.
+  * Planned out implementation on 11/15. See board for details if not erased.
   * Bulk of it is done as of 11/16. Still need to "work out the details."
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
@@ -54,6 +67,9 @@
 
 
 ###Additional Goals / Baby Stories:
+- _See main page for iteration 4 for details._
+- _See above for some examples of additional work done outside out our main stories._
+
 - Warning when reviewers are assigned  their advisee's submissions
 - Notifications
 - Real logout (link available)
