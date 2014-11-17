@@ -18,8 +18,11 @@ Stories for this Iteration
 ==========================
 ####Team Sub 0
 * Commenting
+  * Mostly in process of investigating and experimenting. 11/17.
 * Resubmitting/Submission history
+  * Largely done with this story as of 11/17. Still have a few features to implement.
 * Transferring things from Google group to Mongo group
+  * Done transferring what we wanted from the submission list. Don't believe there was anything else directly useful. 11/14
 
 ####Team Numeros Unos
 * Separate user roles
@@ -52,8 +55,10 @@ Smaller Stories
 * List of sponsors being editable as a admin.
 * ~~Automatically sending emails to co-presenters* for feedback.~~
 * Automatically sending emails (Currently brings up email template, not automatically sending)
-* Generating room assignments for presentations.
+  * Elena has mentioned that this might not actually be wanted in her response to our proposal email.
+* Generating room assignments for presentations, export abstracts into booklet, generate statistics/numbers for T-shirts.
 * Redoing the search bar to be more user friendly
+  * Not sure what is meant by this? We made it search based on information that Elena told us to use during feedback for iteration #3. -Jacob
 * Multiple advisers per submission
 * Generating abstract book
 
