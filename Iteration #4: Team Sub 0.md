@@ -19,6 +19,7 @@
 
 #####Communication
 - Currently, we are using the wikis to communicate as well as talking in person in lab and during class. Helpful commit messages are also used for communication.
+  * It is worth noting that the communication both within groups and between different groups has been strong. There have been few version control issues, and people have been good about staying off of each other's toes.
 
 
 
@@ -43,6 +44,14 @@
 
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
+- __Additional Work Done__: 
+  * Our group has done a lot of heavy modifying to the application to make it look less like "Software Desgin made it."
+  * We have simplified the submission list back to how it was originally envisioned; it is now just to show that there are submissions and who is important to a submission. Must see details to get additional information.
+  * Made the Admin page look more like a "hub" for the application.
+    * Added a page to put various pieces of information for the administrator.
+  * Made the home page look less... well.. less boring.
+
+
 
 ###Additional Goals / Baby Stories:
 - Warning when reviewers are assigned  their advisee's submissions
@@ -55,10 +64,6 @@
   * button to save to another collection?
 - Usability
 - Ask Maggie or Jacob if more baby stories are needed!
-
-
-### Notes and Resources
-
 
 ### Out of Scope
 
@@ -93,7 +98,10 @@
 <a name="testing" />
 ##Testing / Manual Tests to Run
 - Maggie has the Travis-CI account set up.
+  * We have been consistently monitoring the tests from here throughout the iteration and working to fix issues with them as they appear.
+    * Our group (Sub0) specifically has been dealing with them frequently. Other groups may have as well.
 - Emma has figured out how to make automated tests for filters.
+  * May not actually have them fully figured out. She more tests some simple functions on the page as opposed to the filters.
 - It would be nice to figure out other automated tests to run.
   * Testing the DBs shouldn't be too difficult. See previous Yeo lab for an example.
 
@@ -118,6 +126,8 @@
 - Debugged a failing test caught by Travis-CI.
 
 ####11-17
+- Got Heroku up and working minus the seed data. 
+  * Everything else seems to be working fine from what we can see without the seed data.
 - Implemented the bulk of the resubmission system.
   * Bug with parent submission of resubmission not storing all correct resubmission data.
     * Doesn't break anything, so pushed it.
@@ -125,5 +135,6 @@
   * Still need to work out other details.
 - Continued tweaking the submission list.
 - Continued improving the look of the page.
+- Made it so resubmissions appear in the details view for a submission in the submission list.
 - Made it so only appropriate people can flag submissions for resubmission or resubmit submissions.
-- Worked on commenting for and testing CSS that has been implemented throughout all iterations.
+- Worked on commenting and testing CSS that has been implemented throughout all iterations.
