@@ -1,3 +1,10 @@
+### Upcoming meetings
+* Monday afternoon (2-4:30)
+* Tuesday afternoon (2-5)
+* Wednesday afternoon (11:45-4)
+* Possibly Friday afternoon
+* Sunday afternoon (12-5)
+
 ### Stories for this Iteration (only Numeros Unos)
 
 - __User Roles__
@@ -14,6 +21,8 @@
 
 - __Baby stories__
   * Warning when reviewers are assigned their advisee's submissions
+  * Warning when reviewers are assigned their advise-es' submissions
+  * Warning if reviewers are assigned their (presenters/co-presenters) submissions
   * ~~Google+ log out/log in (link available)~~
     * Clean up error message when someone who isn't morris logs in
   * ~~4 Reviewer groups~~
@@ -22,10 +31,12 @@
       * Button to upload submissions
   * Improve/check usability of the website.
   * List of sponsors being editable as a admin.
-  * Automatically sending emails to co-presenters* for feedback. 
+  * ~~Automatically sending emails to co-presenters* for feedback.~~
   * Automatically sending emails (Currently brings up email template, not automatically sending)
   * Generating room assignments for presentations.
-  * Generating an email to adviser when an abstract is submitted with a link to the approval page.
+  * Redoing the search bar to be more user friendly
+  * Multiple advisers per submission
+  * Generating abstract book
 
 ### Done so Far
 * Finished with all the filter testing that we're going to be doing for now, although we know that Joe is doing some more for filters he wrote (11/14/14) - Dalton, Otto, Hongya
