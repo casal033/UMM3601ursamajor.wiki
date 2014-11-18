@@ -54,7 +54,7 @@ Smaller Stories
     * Get seed info up
     * Button to upload collections
 * List of sponsors being editable as a admin.
-* ~~Sending emails to co-presenters* when submission status is changed~~
+* Sending emails to co-presenters* when submission status is changed. (Currently adds as many subject titles as there are presenters.)
 * Generating room assignments for presentations.
 * Exporting abstracts into booklet.
 * Generate numbers for T-shirt order.
