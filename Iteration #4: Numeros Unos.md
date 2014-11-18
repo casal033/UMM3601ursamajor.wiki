@@ -15,7 +15,7 @@
 
 - __Adviser approval__
   * ~~Automatically generate email to adviser telling them to login to see abstracts and approve them~~
-  * Create adviser view with a button for approval (like the changing of statuses)
+  * ~~Create adviser view with a button for approval (like the changing of statuses)~~
 
 - ~~__Testing for current angular filters__~~
 
@@ -48,6 +48,7 @@
 * Added a chair role completely! (11/15/14) - Emma 
 * Added an account information page which displays who is logged in, what email account is being used, and what role they have, working on adding a space for t-shirt size (11/15/14) - Emma
 * Added an email to be generated to advisers upon submission sending, generated alert telling submitter to send email (11/17/14) - Emma and Dalton
+* Added button for adviser approval and an email notification for the presenter of the submission that has been approved (11/18/14) - Otto, Emma, and Dalton
 
 ### Notes and Resources
 
