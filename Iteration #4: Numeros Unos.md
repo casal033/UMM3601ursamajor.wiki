@@ -19,9 +19,10 @@
 
 - ~~__Testing for current angular filters__~~
 
+- __Continuation of Testing for angular filters__
+
 - __Baby stories__
-  * Warning when reviewers are assigned their advisee's submissions
-  * Warning when reviewers are assigned their advise-es' submissions
+  * Warning when reviewers are assigned their advisee's/own submissions (for reviewers who are also presenters/copresenters/advisers)
   * Warning if reviewers are assigned their (presenters/co-presenters) submissions
   * ~~Google+ log out/log in (link available)~~
     * Clean up error message when someone who isn't morris logs in (perhaps make this a redirect/link back 
@@ -30,11 +31,12 @@
   * ~~'Member' -> 'Reviewer'~~
   * Heroku database
       * Button to upload submissions
-  * Improve/check usability of the website.
-  * List of sponsors being editable as a admin.
-  * ~~Automatically sending emails to co-presenters* for feedback.~~
+  * Improve/check usability of the website
+  * List of sponsors being editable as a admin
+  * ~~Automatically sending emails to co-presenters for feedback.~~
   * Automatically sending emails (Currently brings up email template, not automatically sending)
-  * Generating room assignments for presentations.
+    * Elena mentioned this might not actually be desirable
+  * Generating room assignments for presentations
   * Redoing the search bar to be more user friendly
   * Multiple advisers per submission
   * Generating abstract book
