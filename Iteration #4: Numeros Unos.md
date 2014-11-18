@@ -8,7 +8,7 @@
 ### Stories for this Iteration (only Numeros Unos)
 
 - __User Roles__
-  * Roles are: reviewer, presenter, admin, chair, adviser (with these exact names, user means anyone)
+  * Roles are: reviewer, presenter, admin, chair, adviser
   * ~~Add chair role and solidify the privileges the chairs have~~
   * ~~Tabs on submission list for separate roles~~
     * ~~Have checks seeing if someone's name appears on any presenter, copresenter, or adviser spots to see if people can see specific submissions and which tab to put them in~~
