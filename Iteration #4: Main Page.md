@@ -30,7 +30,7 @@ Stories for this Iteration
   * ~~separate tabs for different roles, checking if someone can see certain tabs~~
 * Adviser approval
   * ~~Automatically send email to adviser telling them to login to see abstracts and approve them~~
-  * Create adviser view with a button for approval (like the changing of statuses)
+  * ~~Create adviser view with a button for approval (like the changing of statuses)~~
 * ~~Testing for currently existing Angular filters~~
 * Continuation of testing for new Angular filters
 
