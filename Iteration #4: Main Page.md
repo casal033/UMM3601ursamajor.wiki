@@ -31,7 +31,8 @@ Stories for this Iteration
 * Adviser approval
   * ~~Automatically send email to adviser telling them to login to see abstracts and approve them~~
   * Create adviser view with a button for approval (like the changing of statuses)
-* ~~Filter testing~~
+* ~~Testing for currently existing Angular filters~~
+* Continuation of testing for new Angular filters
 
 ####Team 10
 * Making status editable by the admin.
@@ -43,14 +44,14 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advise-es' submissions
+* Warning when reviewers are assigned their advisees'/own submissions
 * Warning if reviewers are assigned their (presenters/co-presenters) submissions
 * ~~Google+ log out/log in (link available)~~
   * Clean up error message when someone who isn't morris logs in
 * ~~4 Reviewer groups~~
 * ~~'Member' -> 'Reviewer'~~
 * Heroku database
-    * Button to upload submissions
+    * Button to upload submissions?
 * Improve/check usability of the website.
 * List of sponsors being editable as a admin.
 * ~~Automatically sending emails to co-presenters* for feedback.~~
