@@ -68,7 +68,6 @@ Smaller Stories
 
 Notes for Emailing Customers
 ===================================
-* Ask if an adviser should be able to un-approve a submission
 
 
 Notes for inter-group communication
@@ -83,3 +82,8 @@ All groups should shoot for having their stories ready for final deployment by a
 
 Emma is mentioning:
 Maybe we should make more logic that will not show tabs if the user only has one role
+
+Mags: Talked with Elena,
+* Ask if an adviser should be able to un-approve a submission
+* Elena said no. If a adviser wants to un-approve the admin should be able to delete the submission and it's then the presenter's job to resubmit.
+* However what if a presenter submits with the wrong adviser OR if the adviser's name or email is spelled incorrectly.
