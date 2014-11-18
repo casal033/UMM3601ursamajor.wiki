@@ -65,6 +65,7 @@ Smaller Stories
 * Handling multiple advisers per submission
 * Generating abstract book.
 * Notifications
+* Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly.
 
 Notes for Emailing Customers
 ===================================
