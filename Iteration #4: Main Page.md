@@ -44,25 +44,32 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advisees'/own submissions
-* Warning if reviewers are assigned their (presenters/co-presenters) submissions
+* Warning when reviewers are assigned their advisees'
+* Warning if reviewers are assigned their own submissions (as presenters/co-presenters) 
 * ~~Google+ log out/log in (link available)~~
-  * Clean up error message when someone who isn't morris logs in
+  * Clean up error message when someone logs in with not UMM email
 * ~~4 Reviewer groups~~
 * ~~'Member' -> 'Reviewer'~~
 * Heroku database
-    * Button to upload submissions?
-* Improve/check usability of the website.
+    * Get seed info up
+    * Button to upload collections
 * List of sponsors being editable as a admin.
-* ~~Automatically sending emails to co-presenters* for feedback.~~
-* Automatically sending emails (Currently brings up email template, not automatically sending)
-  * Elena has mentioned that this might not actually be wanted in her response to our proposal email.
-* Generating room assignments for presentations, export abstracts into booklet, generate statistics/numbers for T-shirts.
+* ~~Sending emails to co-presenters* when submission status is changed~~
+* Generating room assignments for presentations.
+* Exporting abstracts into booklet.
+* Generate numbers for T-shirt order.
+* Improve/check usability of the website.
 * Redoing the search bar to be more user friendly
   * Not sure what is meant by this? We made it search based on information that Elena told us to use during feedback for iteration #3. -Jacob
-* Multiple advisers per submission
-* Generating abstract book
-* Ask if an adviser could unapprove a submission
+  * Is this related to the one above? - Mags
+* Handling multiple advisers per submission
+* Generating abstract book.
+* Notifications
+
+Notes for Emailing Customers
+===================================
+* Ask if an adviser should be able to un-approve a submission
+
 
 Notes for inter-group communication
 ===================================
