@@ -73,3 +73,6 @@ Earlier there was a failing travis test, and I went through and found which test
 
 Jacob is mentioning:
 All groups should shoot for having their stories ready for final deployment by afternoon next Monday (11/24). That way, we can deploy the application all at once to Heroku, manually test it like never before (even though plenty of testing should be done before this point!), and prepare/practice a presentation. All this stuff takes time and should be accounted for appropriately. If anyone foresees delays, they should inform everyone else as soon as possible.
+
+Emma is mentioning:
+Maybe we should make more logic that will not show tabs if the user only has one role
