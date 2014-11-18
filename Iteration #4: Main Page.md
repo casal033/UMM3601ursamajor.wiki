@@ -62,6 +62,7 @@ Smaller Stories
   * Not sure what is meant by this? We made it search based on information that Elena told us to use during feedback for iteration #3. -Jacob
 * Multiple advisers per submission
 * Generating abstract book
+* Ask if an adviser could unapprove a submission
 
 Notes for inter-group communication
 ===================================
