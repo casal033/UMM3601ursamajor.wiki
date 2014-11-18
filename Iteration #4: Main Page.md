@@ -63,9 +63,9 @@ Smaller Stories
   * Not sure what is meant by this? We made it search based on information that Elena told us to use during feedback for iteration #3. -Jacob
   * Is this related to the one above? - Mags
 * Handling multiple advisers per submission
-* Generating abstract book.
-* Notifications
-* Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly.
+* Generating abstract book
+* Pop Notifications
+* Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly
 
 Notes for Emailing Customers
 ===================================
