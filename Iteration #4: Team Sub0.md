@@ -56,15 +56,19 @@
   * Completed as of 11/14.
     * Brought over search for submission list and dropdown for review groups. Don't believe anything else is directly transferable.
 
+- __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
+
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
 - __Additional Work Done__: 
   * Our group has done a lot of heavy modifying to the application to make it look less like "Software Desgin made it."
   * We have simplified the submission list back to how it was originally envisioned; it is now just to show that there are submissions and who is important to a submission. Must see details to get additional information.
+    * Made it show what Elena mentioned in her response email.
   * Made the Admin page look more like a "hub" for the application.
     * Added a page to put various pieces of information for the administrator.
   * Made the home page look less... well.. less boring.
-
+  * We have put significant amounts of time into debugging issues for all teams that do not particularly belong to any group. 
+    * A lot of the times when Travis-CI goes wrong, we have been the ones to look into it.
 
 
 ###Additional Goals / Baby Stories:
@@ -91,7 +95,8 @@
 - Obviously, there is potential for version control issues.
   * If there are issues, it is better to share them and work them out than try to figure it out yourself to avoid upsetting people.
 - Testing things other than filters.
-
+  * Additionally, it runs out that Emma didn't know how to test Filters as well as she made it sound.
+  * There is an issue with SocketIO for testing. See raised issue.
 
 
 
@@ -109,6 +114,8 @@
   * Mitch, Joe, and Jacob on the commenting system.
   * Jacob and Joe on the resubmission tools.
   * Peter and Jacob on Styling.
+  * Joe and Savannah working on Sponsors field with regards to resubmitting a submission.
+  * Jacob and Mitch working on the commenting system and figuring out a way to work with changing indices.
 
 
 
@@ -156,3 +163,10 @@
 - Made it so only appropriate people can flag submissions for resubmission or resubmit submissions.
 - Worked on commenting and testing CSS that has been implemented throughout all iterations.
 - Fixed various issues. Both with our own code and others.
+
+####11-20
+- Redeployed to Heroku with Maggie.
+  * Helps with making sure our manual tests work in "real" deployment.
+  * Need to manually add seed data.
+- Tried making progress on a function for keeping track of indices for a comment system.
+- Began working on making the Sponsors field data bind properly when resubmitting a submission.
