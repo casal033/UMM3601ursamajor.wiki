@@ -34,7 +34,7 @@ Stories for this Iteration
 * ~~Testing for currently existing Angular filters~~
 * Continuation of testing for new Angular filters
 
-####Team 10
+####Team 00111100 00110011
 * Making status editable by the admin.
    * Drop-down options editable
    * Associated colors editable
