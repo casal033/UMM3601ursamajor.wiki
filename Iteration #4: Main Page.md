@@ -44,8 +44,7 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advisees'
-* Warning if reviewers are assigned their own submissions (as presenters/co-presenters) 
+* Warning when reviewers are assigned their advisees'/own submissions (for people who are reviewers and presenters/copresenters/advisers)
 * ~~Google+ log out/log in (link available)~~
   * Clean up error message when someone logs in with not UMM email
 * ~~4 Reviewer groups~~
@@ -54,16 +53,12 @@ Smaller Stories
     * Get seed info up
     * Button to upload collections
 * List of sponsors being editable as a admin.
-* Sending emails to co-presenters* when submission status is changed. (Currently adds 3 subject titles)
 * Generating room assignments for presentations.
-* Exporting abstracts into booklet.
+* Exporting abstracts into booklet
 * Generate numbers for T-shirt order.
 * Improve/check usability of the website.
-* Redoing the search bar to be more user friendly
-  * Not sure what is meant by this? We made it search based on information that Elena told us to use during feedback for iteration #3. -Jacob
-  * Is this related to the one above? - Mags
+* ~~Redoing the search bar to be more user friendly~~
 * Handling multiple advisers per submission
-* Generating abstract book
 * Pop Notifications
 * Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly
 
