@@ -37,6 +37,8 @@
   * ~~Redoing the search bar to be more user friendly~~
   * Multiple advisers per submission
   * Generating abstract book
+  * Generating numbers of a t-shirt order
+  * Handling if presenter submits with incorrect adviser/spelled wrong
 
 ### Done so Far
 * Finished with all the filter testing that we're going to be doing for now, although we know that Joe is doing some more for filters he wrote (11/14/14) - Dalton, Otto, Hongya
