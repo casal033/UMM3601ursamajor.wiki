@@ -55,3 +55,7 @@
 ### Potential Complications/Difficulties
 
 ### Out of Scope
+
+### Questions
+* Emailing (subject specifically)
+* Ask about angular filters and what to test
