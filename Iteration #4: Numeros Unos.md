@@ -33,10 +33,8 @@
   * Improve/check usability of the website
   * List of sponsors being editable as a admin
   * ~~Automatically sending emails to co-presenters for feedback.~~
-  * Automatically sending emails (Currently brings up email template, not automatically sending)
-    * Elena mentioned this might not actually be desirable
   * Generating room assignments for presentations
-  * Redoing the search bar to be more user friendly
+  * ~~Redoing the search bar to be more user friendly~~
   * Multiple advisers per submission
   * Generating abstract book
 
