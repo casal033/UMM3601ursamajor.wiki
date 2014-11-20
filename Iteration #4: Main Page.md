@@ -30,10 +30,10 @@ Stories for this Iteration
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * chair
   * separate tabs for different roles, checking if someone can see certain tabs
-* Adviser approval
-  * ~~Automatically send email to adviser telling them to login to see abstracts and approve them~~
-  * ~~Create adviser view with a button for approval (like the changing of statuses)~~
-* ~~Testing for currently existing Angular filters~~
+* Adviser approval (Otto, Dalton) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * Automatically send email to adviser telling them to login to see abstracts and approve them
+  * Create adviser view with a button for approval (like the changing of statuses)
+* Testing for currently existing Angular filters
 * Continuation of testing for new Angular filters
 
 ####Team 00111100 00110011
