@@ -52,10 +52,10 @@ Stories for this Iteration
 Smaller Stories
 ==========================
 * Warning when reviewers are assigned their advisees'/own submissions (for people who are reviewers and presenters/copresenters/advisers)
-* ~~Google+ log out/log in (link available)~~
+* Google+ log out/log in (link available) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Clean up error message when someone logs in with not UMM email
-* ~~4 Reviewer groups~~
-* ~~'Member' -> 'Reviewer'~~
+* 4 Reviewer groups ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+* 'Member' -> 'Reviewer' ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Heroku database
     * Get seed info up
     * Button to upload collections
@@ -64,7 +64,7 @@ Smaller Stories
 * Exporting abstracts into booklet
 * Generate numbers for T-shirt order.
 * Improve/check usability of the website.
-* ~~Redoing the search bar to be more user friendly~~
+* Redoing the search bar to be more user friendly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling multiple advisers per submission
 * Pop Notifications
 * Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly
