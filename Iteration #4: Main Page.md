@@ -8,7 +8,7 @@ Each group has its own wiki page for communication within teams.
 
 Groups for Iteration 4
 ======================
-* Team Sub 0 - Joe, Jacob, Mitch, Savannah, & Peter
+* Team Sub0 - Joe, Jacob, Mitch, Savannah, & Peter
 
 * Team Numeros Unos - Otto, Dalton, Emma, & Hongya
 
@@ -16,17 +16,19 @@ Groups for Iteration 4
 
 Stories for this Iteration
 ==========================
-####Team Sub 0
+####Team Sub0
+* See wiki for greater detail on all.
 * Commenting (Mitch, Jacob, Joseph) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Mostly in process of investigating and experimenting. 11/17
-  * Code is working but functionality is not there yet. 11/20
+  * Comment system is working. Currently just putting it in the details view until we ask customer where they want it. Adding some extra features still. 11/20
 * Resubmitting/Submission history (Joseph, Jacob) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Largely done with this story as of 11/17. Still have a few features to implement.
-  * Mostly done just waiting to finish. 11/20
+  * Done with this story. Working on a minor bug with data-binding related to Sponsors[]. 11/20
 * Transferring things from Google group to Mongo group (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Done transferring what we wanted from the submission list. 11/14
 * Styling website (Peter) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
- * Up to date. 11/20
+  * As of 11/17, the website is looking less like "Software Desgin made it" and more like a regular web page.
+  * Styled many of the new components added during this iteration. 11/20
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
