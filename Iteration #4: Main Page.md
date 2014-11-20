@@ -67,8 +67,9 @@ Smaller Stories
 * 4 Reviewer groups ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * 'Member' -> 'Reviewer' ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Heroku database
-    * Get seed info up
+    * Get seed info up ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
     * Button to upload collections
+      * Is this completely necessary?
 * List of sponsors being editable as a admin.
 * Generating room assignments for presentations.
 * Exporting abstracts into booklet
