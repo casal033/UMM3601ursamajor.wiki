@@ -22,23 +22,25 @@
 - __Continuation of Testing for angular filters__
 
 - __Baby stories__
-  * Warning when reviewers are assigned their advisee's/own submissions (for reviewers who are also presenters/copresenters/advisers)
+
+  * ~~Handling if presenter submits with non morris emails~~
   * ~~Google+ log out/log in (link available)~~
     * Clean up error message when someone who isn't morris logs in (perhaps make this a redirect/link back 
     to login page instead of just an error message)
+  * ~~Redoing the search bar to be more user friendly~~
   * ~~4 Reviewer groups~~
   * ~~'Member' -> 'Reviewer'~~
-  * Heroku database
+  * ~~Automatically sending emails to co-presenters for feedback.~~
+  * ~~Heroku database~~
       * Button to upload submissions
+        * Is this necessary?
   * Improve/check usability of the website
   * List of sponsors being editable as a admin
-  * ~~Automatically sending emails to co-presenters for feedback.~~
   * Generating room assignments for presentations
-  * ~~Redoing the search bar to be more user friendly~~
   * Multiple advisers per submission
   * Generating abstract book
   * Generating numbers of a t-shirt order
-  * ~~Handling if presenter submits with non morris emails~~
+  * Warning when reviewers are assigned their advisee's/own submissions (for reviewers who are also presenters/copresenters/advisers)
 
 ### Done so Far
 * Finished with all the filter testing that we're going to be doing for now, although we know that Joe is doing some more for filters he wrote (11/14/14) - Dalton, Otto, Hongya
