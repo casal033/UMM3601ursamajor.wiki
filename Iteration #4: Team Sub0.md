@@ -132,6 +132,9 @@
   * Peter and Jacob on Styling.
   * Joe and Savannah working on Sponsors field with regards to resubmitting a submission.
   * Jacob and Mitch working on the commenting system and figuring out a way to work with changing indices.
+  * Mitch and Joe on the revised commenting system without embedded comments.
+  * Joe and Jacob on looking into "Account Info" bug.
+  * Jacob and Mags  working on Heroku. (I'm aware Mags isn't on our team.
 
 
 
@@ -148,7 +151,7 @@
 - __Manual Tests__:
 - Manual tests are written so that testers can perform them in a step-wise manner. They are given a procedure to follow and expected results. If the expected results are not the actual results, a test has then failed and should be marked as such on a wiki. Ideally, all manual tests will be run whenever significant changes are made. At the very least, tests should be run if anything the test "touches" has been changed. When possible, should be tested on Heroku for full thoroughness.
 
-- To be updated by taking from previous wikis. May want to move this to the main wiki for the iteration.
+- Main wiki has tests from previous iteration that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
 
 
 
@@ -184,5 +187,14 @@
 - Redeployed to Heroku with Maggie.
   * Helps with making sure our manual tests work in "real" deployment.
   * Need to manually add seed data.
+    * Manually added the seed data. Started doing testing. Seems to work well.
 - Tried making progress on a function for keeping track of indices for a comment system.
 - Began working on making the Sponsors field data bind properly when resubmitting a submission.
+  * This is complete.
+- Story for resubmission should be entirely complete for this iteration.
+  * Needs to be thoroughly tested and have manual tests written.
+- Commenting system without embedded comments is working. 
+  * Still adding extra features.
+  * Currently in details view. Can be easily moved to wherever the customer wants.
+- Creative testing and fixing of various CSS elements.
+- Redeploying to Heroku again.
