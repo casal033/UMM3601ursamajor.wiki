@@ -79,7 +79,8 @@ Smaller Stories
 * Redoing the search bar to be more user friendly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling multiple advisers per submission
   * waiting on
-* Pop Notifications
+* Notifications within website about what needs attention (Ex: When a adviser needs to approve a submission, have some notification that points to where they need to go to do so.)
+  * Not sure on other examples.
 * Handling if a presenter submits with the non morris emails (currently not touching advisers) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 
 Notes for Emailing Customers
