@@ -77,8 +77,9 @@ Smaller Stories
 * Improve/check usability of the website.
 * Redoing the search bar to be more user friendly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling multiple advisers per submission
+  * waiting on
 * Pop Notifications
-* Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+* Handling if a presenter submits with the non morris emails (currently not touching advisers) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 
 Notes for Emailing Customers
 ===================================
