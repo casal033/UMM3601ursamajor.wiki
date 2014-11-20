@@ -47,6 +47,7 @@ Stories for this Iteration
    * Email template editable 
 * Multiple submission list views "My Submissions", "My Reviews",... ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+* Heroku (Mags) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
 
 Smaller Stories
 ==========================
