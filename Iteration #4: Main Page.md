@@ -33,7 +33,7 @@ Stories for this Iteration
 * Adviser approval (Otto, Dalton) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Automatically send email to adviser telling them to login to see abstracts and approve them
   * Create adviser view with a button for approval (like the changing of statuses)
-* Testing for currently existing Angular filters
+* Testing for currently existing Angular filters (Otto) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Continuation of testing for new Angular filters
 
 ####Team 00111100 00110011
