@@ -59,3 +59,6 @@
 ### Questions
 * Emailing (subject specifically)
 * Ask about angular filters and what to test
+
+### Testing
+* Emma wrote a function that checks that presenters and copresenters' emails are all Morris emails. In order to check this manually, all the user needs to do is put emails in (must include an @ sign), and then check. The user can check presenters and both copresenters, but must note that to check copresenters, the presenter email does need to be filled in. The function works correctly when copresenters emails are empty or filled in. Nothing broke this function.
