@@ -31,6 +31,12 @@
 - __Story__: Implement the commenting system for submissions.
   * Estimate:  N/A
   * Team Sub0 is working on it.
+  * Experimenting and investigating up till 11/17.
+  * Attempting to embed comments into the details view. 11/18
+    * No luck. Too many variables. Going to try not embedding.
+  * Implemented a non-embedded commenting system. Works nicely. 11/19.
+    * Want to: delete, comment on comments, and see a separate embedded view.
+  * Separate embedded view is complete. 11/20
 
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
   * Estimate:  N/A
@@ -45,10 +51,14 @@
       * Need to figured out something for the sponsors. All others are working. 11-16.
     * Show only original submission in submission list.
       * This is done. 11-16. Want to show resubmission after approved.
+        * Now show resubmission after it's approved. 11/18.
     * Allow admin to be able to approve resubmission.
+      * This is done. 11-18.
   * Team Sub0 is working on it.
   * Planned out implementation on 11/15. See board for details if not erased.
   * Bulk of it is done as of 11/16. Still need to "work out the details."
+  * All of it is done as of 11/20 except for a bug with data-binding for sponsors.
+    * Bug is being looked into and is almost taken care of.
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
