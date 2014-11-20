@@ -70,7 +70,7 @@ Smaller Stories
 * Heroku database
     * Get seed info up ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
     * Button to upload collections
-      * Is this completely necessary?
+      * Currently will push whatever seed data we have onto Heroku and will delete whatever was on Heroku previously.
 * List of sponsors being editable as a admin.
 * Generating room assignments for presentations.
 * Exporting abstracts into booklet
