@@ -51,7 +51,7 @@ Stories for this Iteration
   * Trying to get seed data on Heroku. 11/18
   * Errors on account. 11/20
 * Testing (Mark, Matt) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
-  * Check the submission list to make sure the changes stayed. tested and works. 11/18
+  * Check the submission list to make sure the changes stayed. tests work. 11/18
   * Currently breaks the submissions that had that status. 11/18
   * Currently not implemented but will be soon. 11/18
 
