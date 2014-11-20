@@ -17,10 +17,10 @@ Groups for Iteration 4
 Stories for this Iteration
 ==========================
 ####Team Sub 0
-* Commenting (Mitch)
+* Commenting (Mitch) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Mostly in process of investigating and experimenting. 11/17
   * Code is working but functionality is not there yet. 11/20
-* Resubmitting/Submission history (Joseph)
+* Resubmitting/Submission history (Joseph) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Largely done with this story as of 11/17. Still have a few features to implement.
   * Mostly done just waiting to finish. 11/20
 * Transferring things from Google group to Mongo group (Joseph) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
