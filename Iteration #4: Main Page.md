@@ -23,7 +23,7 @@ Stories for this Iteration
 * Resubmitting/Submission history (Joseph)
   * Largely done with this story as of 11/17. Still have a few features to implement.
   * Mostly done just waiting to finish. 11/20
-![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)* Transferring things from Google group to Mongo group (Joseph)
+  * ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif) Transferring things from Google group to Mongo group (Joseph)
   * Done transferring what we wanted from the submission list. 11/14
 
 ####Team Numeros Unos
