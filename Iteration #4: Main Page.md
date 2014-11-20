@@ -27,9 +27,9 @@ Stories for this Iteration
   * Done transferring what we wanted from the submission list. 11/14
 
 ####Team Numeros Unos
-* Separate user roles
-  * ~~chair~~
-  * ~~separate tabs for different roles, checking if someone can see certain tabs~~
+* Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * chair
+  * separate tabs for different roles, checking if someone can see certain tabs
 * Adviser approval
   * ~~Automatically send email to adviser telling them to login to see abstracts and approve them~~
   * ~~Create adviser view with a button for approval (like the changing of statuses)~~
