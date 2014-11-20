@@ -41,12 +41,12 @@ Stories for this Iteration
   * In progress 11/20
 
 ####Team 00111100 00110011
-* Making status editable by the admin.
+* Making status editable by the admin. ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
    * Drop-down options editable
    * Associated colors editable
    * Email template editable 
-* ~~Multiple submission list views "My Submissions", "My Reviews", "My Advise-es", etc.~~
-* Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer)
+* Multiple submission list views "My Submissions", "My Reviews", "My Advise-es", etc. ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+* Handling users with multiple roles (Admin & reviewer, student and reviewer, adviser and reviewer) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
 
 Smaller Stories
 ==========================
