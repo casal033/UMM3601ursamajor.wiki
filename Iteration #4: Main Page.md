@@ -77,7 +77,7 @@ Smaller Stories
 * Redoing the search bar to be more user friendly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling multiple advisers per submission
 * Pop Notifications
-* Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly
+* ~~Handling if a presenter submits with the wrong adviser OR if the adviser's name and/or email is spelled incorrectly~~
 
 Notes for Emailing Customers
 ===================================
