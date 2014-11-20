@@ -34,7 +34,7 @@ Stories for this Iteration
   * Automatically send email to adviser telling them to login to see abstracts and approve them
   * Create adviser view with a button for approval (like the changing of statuses)
 * Testing for currently existing Angular filters (Otto) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-* Continuation of testing for new Angular filters
+* Continuation of testing for new Angular filters (Otto) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
 
 ####Team 00111100 00110011
 * Making status editable by the admin.
