@@ -25,6 +25,8 @@ Stories for this Iteration
   * Mostly done just waiting to finish. 11/20
 * Transferring things from Google group to Mongo group (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Done transferring what we wanted from the submission list. 11/14
+* Styling website (Peter) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+ * Up to date. 11/20
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
