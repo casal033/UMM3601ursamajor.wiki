@@ -17,12 +17,14 @@ Groups for Iteration 4
 Stories for this Iteration
 ==========================
 ####Team Sub 0
-* Commenting
-  * Mostly in process of investigating and experimenting. 11/17.
-* Resubmitting/Submission history
+* Commenting (Mitch)
+  * Mostly in process of investigating and experimenting. 11/17
+  * Code is working but functionality is not there yet. 11/20
+* Resubmitting/Submission history (Joseph)
   * Largely done with this story as of 11/17. Still have a few features to implement.
-* Transferring things from Google group to Mongo group
-  * Done transferring what we wanted from the submission list. Don't believe there was anything else directly useful. 11/14
+  * Mostly done just waiting to finish. 11/20
+![](http://www.clker.com/cliparts/e/2/a/d/1206574733930851359Ryan_Taylor_Green_Tick.svg.hi.png)* Transferring things from Google group to Mongo group (Joseph)
+  * Done transferring what we wanted from the submission list. 11/14
 
 ####Team Numeros Unos
 * Separate user roles
