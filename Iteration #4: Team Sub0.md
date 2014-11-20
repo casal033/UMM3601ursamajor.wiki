@@ -59,6 +59,7 @@
   * Bulk of it is done as of 11/16. Still need to "work out the details."
   * All of it is done as of 11/20 except for a bug with data-binding for sponsors.
     * Bug is being looked into and is almost taken care of.
+      * Bug should be squashed. 11/20.
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
@@ -67,11 +68,14 @@
     * Brought over search for submission list and dropdown for review groups. Don't believe anything else is directly transferable.
 
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
+  * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
+  * We also need to get manual tests written for any new functionality we add.
 
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
 - __Additional Work Done__: 
   * Our group has done a lot of heavy modifying to the application to make it look less like "Software Desgin made it."
+    * Peter specifically did a lot of that.
   * We have simplified the submission list back to how it was originally envisioned; it is now just to show that there are submissions and who is important to a submission. Must see details to get additional information.
     * Made it show what Elena mentioned in her response email.
   * Made the Admin page look more like a "hub" for the application.
@@ -79,6 +83,8 @@
   * Made the home page look less... well.. less boring.
   * We have put significant amounts of time into debugging issues for all teams that do not particularly belong to any group. 
     * A lot of the times when Travis-CI goes wrong, we have been the ones to look into it.
+    * This also includes looking into the infamous "SocketIO" bug.
+  * Jacob and Mags have been working on a lot of the Heroku stuff together.
 
 
 ###Additional Goals / Baby Stories:
@@ -105,7 +111,7 @@
 - Obviously, there is potential for version control issues.
   * If there are issues, it is better to share them and work them out than try to figure it out yourself to avoid upsetting people.
 - Testing things other than filters.
-  * Additionally, it runs out that Emma didn't know how to test Filters as well as she made it sound.
+  * Additionally, it turns out that Emma didn't know how to test Filters as well as she made it sound.
   * There is an issue with SocketIO for testing. See raised issue.
 
 
