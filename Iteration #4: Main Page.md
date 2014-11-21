@@ -21,9 +21,10 @@ Stories for this Iteration
 * Commenting (Mitch, Jacob, Joseph) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Mostly in process of investigating and experimenting. 11/17
   * Comment system is working. Currently just putting it in the details view until we ask customer where they want it. Adding some extra features still. 11/20
-* Resubmitting/Submission history (Joseph, Jacob) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+* Resubmitting/Submission history (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Largely done with this story as of 11/17. Still have a few features to implement.
-  * Done with this story. Working on a minor bug with data-binding related to Sponsors[]. 11/20
+  * Done with this story. 11/20
+  * Working on a minor bug with data-binding related to Sponsors[]. 11/20 ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
 * Transferring things from Google group to Mongo group (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Done transferring what we wanted from the submission list. 11/14
 * Styling website (Peter) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
