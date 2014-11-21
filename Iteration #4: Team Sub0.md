@@ -203,3 +203,8 @@
   * Currently in details view. Can be easily moved to wherever the customer wants.
 - Creative testing and fixing of various CSS elements.
 - Redeploying to Heroku again.
+- Fixed "Account Info" bug.
+- Made comments look nicer in the details.
+- Implemented a prototype notification system.
+
+####11-20
