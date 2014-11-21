@@ -158,6 +158,12 @@
 
 - Main wiki has tests from previous iteration that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
 
+- __Manual Tests__:
+
+- _Admin Privilege Accounts can Flag/Unflag for Resubmission_:  Log into an account with admin privileges. Go to the admin page. Look at System Information and note the number of submissions flagged for resubmit and the number of unapproved resubmissions. Go to submission list. Go to the details view for a submission. Click the "FLag for Resubmission" button; the button should change to a "Remove Resubmit Flag" button. GO back to System Information. There should now be one more submission flagged for resubmit. Return to the deatils for the submission you flagged and click "Remove Resubmit Flag." Return to System Info once more and verify the number of flagged submissions is back to what it started at.
+Find another submission that you can log into with the appropriate presenter. Flag the submission for resubmission. Then, log into that presenter's account. View the submission that was flagged in the details view, there should not be a button for resubmitting the submission. Go the the make a new submission page; you should see a message at the top informing you that you have a submission flagged for resubmission. Return to the admin account and unflag the submission. Go back to the presenter and look at the submission in the details view. There should now be a button saying something like "Resubmit this submission."
+  * This test is for thoroughly checking that the flags for resubmission are working everywhere.
+
 
 
 <a name="progressReports" />
@@ -207,4 +213,6 @@
 - Made comments look nicer in the details.
 - Implemented a prototype notification system.
 
-####11-20
+####11-22
+- Extra features of the commenting system should be working.
+  * Need to figure out why the patch to the database isn't working.
