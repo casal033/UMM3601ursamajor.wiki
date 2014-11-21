@@ -46,11 +46,11 @@ Stories for this Iteration
   * In progress 11/20
 
 ####Team 00111100 00110011
-* Making status editable by the admin. 
-   * Drop-down options editable ![] (http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-   * Associated colors editable ![] (http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-   * Email template editable ![] (http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-   * Not able to add statuses yet. ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+* Making status editable by the admin. (Mags) ![] (http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+   * Drop-down options editable 
+   * Associated colors editable 
+   * Email template editable 
+   * Not able to add statuses yet. ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
 * Multiple submission list views "My Submissions", "My Reviews",... ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling users with multiple roles (Admin & reviewer, student & rev., adviser & rev.) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
 * Heroku (Mags) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
