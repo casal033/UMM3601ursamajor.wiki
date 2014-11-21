@@ -24,6 +24,7 @@ Stories for this Iteration
 * Resubmitting/Submission history (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Largely done with this story as of 11/17. Still have a few features to implement.
   * Working on a minor bug with data-binding related to Sponsors[]. 11/20 ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
+  * "Completely done." Needs to be tested thoroughly. Also, need to ensure it works well with the rest of the system.
 * Transferring things from Google group to Mongo group (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Done transferring what we wanted from the submission list. 11/14
 * Styling website (Peter) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
