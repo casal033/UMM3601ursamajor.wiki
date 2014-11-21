@@ -53,8 +53,8 @@ Stories for this Iteration
    * Not able to add statuses yet. ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
 * Multiple submission list views "My Submissions", "My Reviews",... ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling users with multiple roles (Admin & reviewer, student & rev., adviser & rev.) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
-* Heroku (Mags) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
-  * Trying to get seed data on Heroku. ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+* Heroku (Mags) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * Trying to get seed data on Heroku. 
 * Testing (Mark, Matt) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Check the submission list to make sure the changes stayed. tests work. 11/18
   * Currently breaks the submissions that had that status. 11/18
