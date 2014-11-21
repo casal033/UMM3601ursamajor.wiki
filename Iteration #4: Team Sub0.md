@@ -85,6 +85,8 @@
     * A lot of the times when Travis-CI goes wrong, we have been the ones to look into it.
     * This also includes looking into the infamous "SocketIO" bug.
   * Jacob and Mags have been working on a lot of the Heroku stuff together.
+  * Implemented a "prototype" notification system.
+  * Solved the "Account Info" bug.
 
 
 ###Additional Goals / Baby Stories:
@@ -135,6 +137,9 @@
   * Mitch and Joe on the revised commenting system without embedded comments.
   * Joe and Jacob on looking into "Account Info" bug.
   * Jacob and Mags  working on Heroku. (I'm aware Mags isn't on our team.
+  * Joe and Savannah on a prototype notification system.
+  * Joe and Jacob on fixing up the details view with regards to comments.
+- It seems we have spent around 80-90% of the time pair programming.
 
 
 
