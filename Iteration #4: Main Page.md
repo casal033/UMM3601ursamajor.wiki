@@ -77,6 +77,7 @@ Smaller Stories
 * Generating room assignments for presentations.
 * Exporting abstracts into booklet
 * Generate numbers for T-shirt order.
+  * Take t-shirt off of submission form and put it on account information as an editable field
 * Improve/check usability of the website.
 * Redoing the search bar to be more user friendly ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling multiple advisers per submission
