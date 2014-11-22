@@ -177,6 +177,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Planned out the resubmission tool.
   * Began implementing as well.
 - Debugged a failing test caught by Travis-CI.
+- Changed seed for submission to all have classmates real umn e-mails and names.
 
 ####11-17
 - Got Heroku up and working minus the seed data. 
