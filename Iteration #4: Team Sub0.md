@@ -217,3 +217,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 ####11-22
 - Extra features of the commenting system should be working.
   * Need to figure out why the patch to the database isn't working.
+- Added manual tests.
+- Added confirmation for deleting users, made it so you can't delete yourself or make yourself not an admin.
+- Started throughly commenting sublist controller for anyone who will work on this in the future.
+- Declared the current resubmission process complete (up to testing).
