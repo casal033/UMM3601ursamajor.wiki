@@ -31,6 +31,8 @@ Stories for this Iteration
   * As of 11/17, the website is looking less like "Software Desgin made it" and more like a regular web page.
   * Styled many of the new components added during this iteration. 11/20
 * Automated testing ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+* Ability to assign a submission to a review group. (Joseph, SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * 11/20
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
