@@ -234,4 +234,6 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Started throughly commenting sublist controller for anyone who will work on this in the future.
 - Declared the current resubmission process complete (up to testing).
 - Made it so we can add submissions to review groups.
-- Ran manual tests.
+- Ran manual tests for resubmission.
+  * Issue with something causing the submission form to not allow for a resubmission to submit.
+- Started implementing warnings for if a submission is assigned to a review group that has the person that submitted the submission.
