@@ -86,7 +86,7 @@ Smaller Stories
   * (Ex: When a adviser needs to approve a submission, have some notification that points to where they need to go to do so.)
   * Notification showing how many unapproved submissions user has. (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Handling if a presenter submits with the non morris emails (currently not touching advisers) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-* Make status changing area clickable versus small button. 
+* Make status changing area clickable versus small button. (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 
 Notes for Emailing Customers
 ===================================
