@@ -211,6 +211,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Fixed "Account Info" bug.
 - Made comments look nicer in the details.
 - Implemented a prototype notification system.
+- Working on making the entire status change button clickable.
 
 ####11-22
 - Extra features of the commenting system should be working.
