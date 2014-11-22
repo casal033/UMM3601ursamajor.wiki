@@ -113,7 +113,8 @@ Mags: Talked with Elena,
 
 
 ##Testing / Manual Tests to Run
-- We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times. Absent of a specific date stating when it was tested does NOT mean it wasn't tested. On 10/29, went through and tested everything and communicated results as we worked together.
+- We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times. Absent of a specific date stating when it was tested does NOT mean it wasn't tested. 
+- These tests were written for iteration 2 for the Mongo team. They should still be relevant and ran frequently. Might need some updating in places. ALL TEAMS SHOULD BE TESTING THESE! (As well as writing new manual tests relevant to their own new stories.)
 
 - To test the submission form storing data in the database, fill in ALL fields/options and submit. Check the database either through WebStorm or the browser to confirm all data was stored. Be very sure to verify each field in the schema is present and has appropriate value
  * Currently works in that it creates the submission and stores all relevent things in the database. It should be noted that the presenters account is the one it is visable on. You can create a submission that is not listed under your email address and so is not visable.
