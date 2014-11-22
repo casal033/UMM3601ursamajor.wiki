@@ -42,7 +42,7 @@ Stories for this Iteration
   * Automatically send email to adviser telling them to login to see abstracts and approve them
   * Create adviser view with a button for approval (like the changing of statuses)
 * Testing for currently existing Angular filters (Otto) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-  * Testing for older filters done. 11/20
+  * Testing for older filters done. 11/20![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Continuation of testing for new Angular filters (Otto) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
   * Looking into how to do newer Angular tests. 11/20
 * Smaller stories ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
@@ -65,7 +65,9 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advisees'/own submissions (for people who are reviewers and presenters/copresenters/advisers) (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+* Warnings (Joseph, SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * Warning when trying to change reviewer to a review group where they are either a presenter, copresenter, or advisor of any of the submissions assigned to that review group.
+  * Warning when trying to change review group for a submission where there is a reviewer in that review group who is either a presenter, copresenter, or advisor for that submission.
 * Sending emails to co-presenters* when submission status is changed ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Google+ log out/log in (link available) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Clean up error message when someone logs in with not UMM email
