@@ -233,3 +233,5 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Added confirmation for deleting users, made it so you can't delete yourself or make yourself not an admin.
 - Started throughly commenting sublist controller for anyone who will work on this in the future.
 - Declared the current resubmission process complete (up to testing).
+- Made it so we can add submissions to review groups.
+- Ran manual tests.
