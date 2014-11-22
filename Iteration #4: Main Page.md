@@ -63,7 +63,7 @@ Stories for this Iteration
 
 Smaller Stories
 ==========================
-* Warning when reviewers are assigned their advisees'/own submissions (for people who are reviewers and presenters/copresenters/advisers)
+* Warning when reviewers are assigned their advisees'/own submissions (for people who are reviewers and presenters/copresenters/advisers) (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Sending emails to co-presenters* when submission status is changed ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Google+ log out/log in (link available) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Clean up error message when someone logs in with not UMM email
