@@ -183,13 +183,16 @@
 Find another submission that you can log into with the appropriate presenter. Flag the submission for resubmission. Then, log into that presenter's account. View the submission that was flagged in the details view, there should not be a button for resubmitting the submission. Go to the make a new submission page; you should see a message at the top informing you that you have a submission flagged for resubmission. Return to the admin account and unflag the submission. Go back to the presenter and look at the submission in the details view. There should now be a button saying something like "Resubmit this submission."
   * This test is for thoroughly checking that the flags for resubmission are working everywhere.
   * Tested on Heroku on 11/21. No Issues.
+  * Passes after debugging. 11/23
 
 - _A Presenter can Resubmit the Submission_:  Sign in as any user role that does NOT have admin privileges. If there is no current submission that the account is a presenter of, make a new submission. Once done, go to the details view of that submission. If one already existed, go to its details view. There should be a button towards the top right that say "Resubmit this Submission." Click it. Upon clicking, your submission will automatically be flagged for resubmission and you should be redirected to the submission form page. At the top, there will now be a message indicating that you have a submission flagged for resubmitting and it will be listed. Click it, and the information for it should all show up on the submission form. Additionally, there will be a new required field at the bottom for a comment on why you are resubmitting. Make some changes and add the comment. It will submit like a normal submission. Verify in the submissions DB that it shows up as a new submission with its comment, the id of the submission that it is a resubmission of, the boolean isPrimary is false, and resubmitFlag is false; make sure the original submission's resubmissionFlag is also false now. In the submission list, the submission will now have an indicator by the title signalling that it has a pending resubmission. GO into the details view; scroll down to see the resubmission that you just submitted. It will need to be approved by an admin before it becomes the new displayed submission. Go back to the submission list view, make sure only the original submission shows up. 
   * It's a good idea to follow up this test with the one directly below it.
   * Tested on localhost on 11/22. No issues. Need to test on Heroku.
+  * Passes after debugging. 11/23
 
 - _An Admin can Approve a Resubmission_:  Have a non-admin user account create a submission, and make a resubmission for it; see previous test for how to do this. Go to the submission list on an admin account. Find the submission that had a resubmission done in the list, make sure the indicator by the title is present showing that the original submission has a resubmission. (The symbol looks like a triangle with an exclamation mark in it.) Go into details. Under the original submission you can see a resubmission with the comment of why it was resubmitted. Go to the details view for the presenter; the user should not be able to make another resubmission while there is a pending resubmission. Click on the trash can to delete it; hit cnacel; verify the resubmission is there. Repeat but actually delete the resubmission; make sure it is deleted in the database and the indicator in the submission list goes away. Have the user do another resubmission. Go into its details page and hit approve; cancel it; the submission is not made the new primary submission. Actually approve it this time; verify that the resubmitted submission is now the submission showing in the submission list and the original submission doesn't show up; verify there is no indicator saying that the submission has a pending resubmission in the submission list; verify the submission can be flagged for resubmission again. Now, go into the database for the submissions and make sure the the original submission has isPrimary set to false in the resubmissionData and the new submission has isPrimary set to true.
   * Tested on localhost on 11/22. Would not allow me to submit the resubmission after the first resubmission has been deleted.
+  * Fixed issue and tested again on 11/23 on localhost. No issues.
 
 - _Test that only primary submissions show in sublist_: Make sure there is at least one non=primary submission; this can be done by making a resubmission and approving it. Go to System information for the admin; make sure the total number of submissions and number of non-primary submissions are correct. Go to the submission list; the number of submissions in there should be equal to the total number of submissions minus the number of non-primary submissions.
   * Tested on localhost on 11/23, no issues.
@@ -257,3 +260,15 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Ran manual tests for resubmission.
   * Issue with something causing the submission form to not allow for a resubmission to submit.
 - Started implementing warnings for if a submission is assigned to a review group that has the person that submitted the submission.
+- Done adding extra features in the comment system.
+  * Still cannot store comments in the database.
+
+####11-24
+- Lots of debugging for the resubmission process.
+  * Found bugs from manual testing and led to many fixes. All manual tests now pass.
+- Fixed it so comments can now be stored in the database.
+- Did some styling across the website again. Primarily on the main page and in the submission list.
+- Made it so the new submission and resubmission process works with the new status system.
+  * Collaborated with Matt, Nic, and Mark on it.
+- Made it so an email isn't sent to the adviser for resubmissions since they already approved submissions.
+- Various helping others and little tasks that can't all possibly be remembered.
