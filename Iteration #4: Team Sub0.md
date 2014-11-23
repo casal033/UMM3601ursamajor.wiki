@@ -76,6 +76,7 @@
 
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
   * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
+    * No luck. Would take WAY too much time to figure out while taking on all the stories we are. KK is looking into now.
   * We also need to get manual tests written for any new functionality we add.
     * Tests written for resubmission, not yet for comments. 11/23
 
@@ -152,6 +153,9 @@
   * Jacob and Mags  working on Heroku. (I'm aware Mags isn't on our team.
   * Joe and Savannah on a prototype notification system.
   * Joe and Jacob on fixing up the details view with regards to comments.
+  * Joe and Jacob on debugging the resubmission system.
+  * Mitch and his brother on the comment system.
+  * Jacob, Peter, and Joe on debugging the login.
 - It seems we have spent around 80-90% of the time pair programming.
 
 
