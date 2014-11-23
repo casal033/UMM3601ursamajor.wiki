@@ -37,6 +37,10 @@
   * Implemented a non-embedded commenting system. Works nicely. 11/19.
     * Want to: delete, comment on comments, and see a separate embedded view.
   * Separate embedded view is complete. 11/20
+  * Delete and comment on comments are both done. 11/22
+  * Issue with not being able to store comments in the database is resolved. 11/23
+  * Story is entirely complete. 11/23
+    * Need to write manual tests and test it.
 
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
   * Estimate:  N/A
@@ -60,6 +64,9 @@
   * All of it is done as of 11/20 except for a bug with data-binding for sponsors.
     * Bug is being looked into and is almost taken care of.
       * Bug should be squashed. 11/20.
+  * Wrote manual tests. 11/22
+    * Led to finding several bugs. 11/22
+      * Squashed the bugs. It is now tested. 11/23
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
@@ -70,6 +77,7 @@
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
   * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
   * We also need to get manual tests written for any new functionality we add.
+    * Tests written for resubmission, not yet for comments. 11/23
 
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
@@ -87,6 +95,11 @@
   * Jacob and Mags have been working on a lot of the Heroku stuff together.
   * Implemented a "prototype" notification system.
   * Solved the "Account Info" bug.
+  * Allowed to assign submissions to review group.
+  * Made warning messages for reviewing a submission with the review groups member.
+  * Prototyped a notification system.
+  * It's getting to be more than I can remember...
+
 
 
 ###Additional Goals / Baby Stories:
