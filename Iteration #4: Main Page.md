@@ -80,6 +80,7 @@ Smaller Stories
 * List of sponsors being editable as a admin.
 * Generating room assignments for presentations.
 * Exporting abstracts into booklet
+  * Began making pieces of this, but haven't solidified what we want that to look like
 * Generate numbers for T-shirt order
   * Put t-shirt information on account information as an editable field
     * In progress, needs a little more fixing
