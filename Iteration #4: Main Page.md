@@ -36,11 +36,11 @@ Stories for this Iteration
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-  * chair
-  * separate tabs for different roles, checking if someone can see certain tabs
+  * chair![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * separate tabs for different roles, checking if someone can see certain tabs![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Adviser approval (Otto, Dalton) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-  * Automatically send email to adviser telling them to login to see abstracts and approve them
-  * Create adviser view with a button for approval (like the changing of statuses)
+  * Automatically send email to adviser telling them to login to see abstracts and approve them![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * Create adviser view with a button for approval (like the changing of statuses)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Testing for currently existing Angular filters (Otto) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Testing for older filters done. 11/20![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Continuation of testing for new Angular filters (Otto) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
