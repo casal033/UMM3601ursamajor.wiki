@@ -34,7 +34,7 @@
   * ~~Heroku database~~
       * Button to upload submissions
         * Is this necessary?
-  * Make edit status a whole button instead of little thing on side ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * ~~Make edit status a whole button instead of little thing on side~~
   * Improve/check usability of the website
   * List of sponsors being editable as a admin
   * Generating room assignments for presentations
