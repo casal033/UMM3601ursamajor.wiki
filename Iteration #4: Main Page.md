@@ -18,21 +18,26 @@ Stories for this Iteration
 ==========================
 ####Team Sub0
 * See wiki for greater detail on all.
-* Commenting (Mitch, Jacob, Joseph) ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+* Commenting (Mitch, Jacob, Joseph) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Mostly in process of investigating and experimenting. 11/17
   * Comment system is working. Currently just putting it in the details view until we ask customer where they want it. Adding some extra features still. 11/20
+
 * Resubmitting/Submission history (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Largely done with this story as of 11/17. Still have a few features to implement.
   * Working on a minor bug with data-binding related to Sponsors[]. 11/20 ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
   * "Completely done." Needs to be tested thoroughly. Also, need to ensure it works well with the rest of the system.
+
 * Transferring things from Google group to Mongo group (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Done transferring what we wanted from the submission list. 11/14
+
 * Styling website (Peter) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * As of 11/17, the website is looking less like "Software Desgin made it" and more like a regular web page.
-  * Styled many of the new components added during this iteration. 11/20
+  * Styled many of the new components added during this iteration. 11/20 & 11/23
 * Automated testing ![](http://img4.wikia.nocookie.net/__cb20130106012648/civilization/images/c/c3/13px-Red_x.svg.png)
+  * It's too ridiculous!
+
 * Ability to assign a submission to a review group. (Joseph, SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-  * 11/20
+  * 11/22
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
