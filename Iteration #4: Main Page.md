@@ -115,7 +115,11 @@ Mags: Talked with Elena,
 * Elena said no. If a adviser wants to un-approve the admin should be able to delete the submission and it's then the presenter's job to resubmit.
 * However what if a presenter submits with the wrong adviser OR if the adviser's name or email is spelled incorrectly.
 
-
+Emma talked with Elena:
+Elena said that chairs:
+*  shouldn't be able to change the admin or make someone a chair. 
+*  don't need access to "housekeeping" stuff: printing the program, keeping track of T-shirt sizes, etc. 
+*  do have access to the rooms list, though. 
 
 ##Testing / Manual Tests to Run
 - We write these as if they were instructions for future users to have reference for how we tested. We performed the relevant tests whenever a feature was modified/added and deemed ready for testing. In this way, all the tests below were likely performed multiple times. Absent of a specific date stating when it was tested does NOT mean it wasn't tested. 
