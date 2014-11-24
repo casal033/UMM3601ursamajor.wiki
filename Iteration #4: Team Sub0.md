@@ -197,6 +197,19 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - _Test that only primary submissions show in sublist_: Make sure there is at least one non=primary submission; this can be done by making a resubmission and approving it. Go to System information for the admin; make sure the total number of submissions and number of non-primary submissions are correct. Go to the submission list; the number of submissions in there should be equal to the total number of submissions minus the number of non-primary submissions.
   * Tested on localhost on 11/23, no issues.
 
+- __Tests for Commenting System__:
+  * For now, all tests for the commenting system require going to the details view of an abstract, so I will not keep specifying that in individual tests.
+
+- _Comment Section Appears_:  Go to the details view for any submission. Once there, underneath the abstract, there should be a section that says "Comments", gives instructions on how to comment, and a way to add comments.
+  * For the time being, this should show up for all users and there is no filtering for comments.
+  * Tested 11/24 on localhost, worked fine.
+
+- _Create a Comment with selected text_:  Highlight text in the abstract area. Select the add comment button; a promt should appear asking you to enter a comment. First, hit cancel and ensure no new comment appears in the Comments section. Then, without highlighting any text, select the comment button, and hit comment without entering any text; no new comment should appear. Again, select the comment button, enter text this time, and hit OK; a new comment shouild appear showing "No Associated Quotation", the comment, who it was made by and the timestamp, a way to see comments on the comment, and buttons with extra features. Now, highlight text in the abstract, hit comment, enter text, and hit OK. The same style of comment should appear under the previous, but this time, it has the quoted. Now, go into the database for the submission; check that the comments array is populated with the comments made.
+  * Tested on 11/24. Cancel button was broken.
+    * Fixed immediately and tested again. No issues.
+
+
+
 
 
 
