@@ -25,7 +25,7 @@ Stories for this Iteration
 
 * Resubmitting/Submission history (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Largely done with this story as of 11/17. Still have a few features to implement.
-  * Working on a minor bug with data-binding related to Sponsors[]. 11/20 ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
+  * Working on a minor bug with data-binding related to Sponsors[]. 
   * "Completely done." Needs to be tested thoroughly. Also, need to ensure it works well with the rest of the system.
   * Found some bugs while testing but squashed them, has now been tested again and is working swell! 11/23
   * We have manual tests written for this process. 11/23
