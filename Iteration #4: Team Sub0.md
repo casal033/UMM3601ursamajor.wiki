@@ -208,7 +208,11 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * Tested on 11/24. Cancel button was broken.
     * Fixed immediately and tested again. No issues.
 
+- _Deleting a comment_:  First, log into an account without admin privileges. If there are no submissions for the account viewable, make a new one. View a submission and make a comment on it (process is outlined above if you need a tutorial). For the new comment, ensure that no "Delete Comment" button has appeared. THen, log into an account with admin privileges. View a submission and make a comment if there isn't one yet. On that comment, there should be a button to "Delete Comment." Click delete comment, hit cancel, make sure it's still there. Click it again, hit OK, make sure the comment disappears. THen, check the database to also ensure it's fully gone.
+  * Tested on 11/24 on localhost, no issues.
 
+- _View comment in context_:  Any type of user will work. Go into a submission, and make a comment with a selected quote. For the new comment, a "Show Comment in Context" button will appear. Click the button, a new window will pop-up; in the new window, you can see who made the comment, the comment itself, and the abstract with the quoted text bolded; make sure the correct quoted text is bolded. Exit the new window; you should still see the same details view without anything different from before hitting it. This will also work if no text was highlighted for the comment, it just will not have any bolded text.
+  * Tested on 11/24 on localhost, no issues.
 
 
 
