@@ -64,4 +64,5 @@
 * Ask about angular filters and what to test
 
 ### Testing
-- To test that a presenter can only submit with Morris emails, sing into any account and begin to generate a submission. Feel free to enter any emails (although must be real emails with an @ sign) into the presenter and copresenter email slots. Upon pressing submit, an alert will show up if any emails weren't Morris emails. If all were valid Morris emails, the submission will submit. Nothing broke this function.
+- To test that a presenter can only submit with Morris emails, sign into any account and begin to generate a submission. Feel free to enter any emails (although must be real emails with an @ sign) into the presenter and copresenter email slots. Upon pressing submit, an alert will show up if any emails weren't Morris emails. If all were valid Morris emails, the submission will submit. Nothing broke this function.
+- For testing the email generation for alerting advisers, go to the mainpage and click the Creat a submission button and then enter in info for submission and an email for the adviser. It needs to be a valid email format, or you will be unable to submit. 
