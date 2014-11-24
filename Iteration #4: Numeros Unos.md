@@ -53,6 +53,8 @@
 * Added button for adviser approval and an email notification for the presenter of the submission that has been approved (11/18/14) - Otto, Emma, and Dalton
 * Handling that emails submitted are morris (11/20/14) - Emma
 * Started to implement a view for changing t-shirt size (11/23/14) - Emma and Dalton
+* Began looking into making an abstract book page for admins and chairs (11/23/14) - Emma and Dalton
+* Tried to transfer t-shirt sizes to be part of user schema and be editable on account information page, and take off of submission form; couldn't quite figure out Auth stuff, was going to ask Mitch for advice on what he did about the role change Auth functions (11/23/14) - Emma and Dalton
 
 ### Notes and Resources
 
