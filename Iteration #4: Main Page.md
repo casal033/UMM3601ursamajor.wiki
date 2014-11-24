@@ -99,7 +99,7 @@ Smaller Stories
   * waiting on
 * Notifications within website about what needs attention 
   * (Ex: When a adviser needs to approve a submission, have some notification that points to where they need to go to do so.)
-  * Notification showing how many unapproved submissions user has. (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
+  * Notification showing how many unapproved submissions user has. (SF) ![](http://ll-media.tmz.com/2007/01/06/question_mark-1.gif)
 * Handling if a presenter submits with the non morris emails (currently not touching advisers) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 * Make status changing area clickable versus small button. (SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 
