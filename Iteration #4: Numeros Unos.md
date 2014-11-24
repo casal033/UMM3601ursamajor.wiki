@@ -65,4 +65,3 @@
 
 ### Testing
 - To test that a presenter can only submit with Morris emails, sing into any account and begin to generate a submission. Feel free to enter any emails (although must be real emails with an @ sign) into the presenter and copresenter email slots. Upon pressing submit, an alert will show up if any emails weren't Morris emails. If all were valid Morris emails, the submission will submit. Nothing broke this function.
-- 
