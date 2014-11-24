@@ -22,6 +22,7 @@ Stories for this Iteration
   * Mostly in process of investigating and experimenting. 11/17
   * Comment system is working. Currently just putting it in the details view until we ask customer where they want it. Adding some extra features still. 11/20
   * Commenting System is completely done and storing in the database as expected. It also has the "extra features" done. -11/23
+  * Manual Tests written and run. -11/24
 
 * Resubmitting/Submission history (Joseph, Jacob) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
   * Largely done with this story as of 11/17. Still have a few features to implement.
@@ -41,7 +42,7 @@ Stories for this Iteration
   * It's too ridiculous!
 
 * Ability to assign a submission to a review group. (Joseph, SF) ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
-  * 11/22
+  * Completed: 11/22
 
 ####Team Numeros Unos
 * Separate user roles (Emma, Otto)![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
