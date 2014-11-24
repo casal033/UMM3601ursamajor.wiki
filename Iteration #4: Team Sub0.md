@@ -41,6 +41,7 @@
   * Issue with not being able to store comments in the database is resolved. 11/23
   * Story is entirely complete. 11/23
     * Need to write manual tests and test it.
+  * Manual tests written and run on localhost. Bugs were found but squashed. -11/24
 
 - __Story__:  Create a system so users can resubmit submissions, resubmissions have to be approved, and keep track of old submissions ("Linked List of submissions").
   * Estimate:  N/A
@@ -67,18 +68,21 @@
   * Wrote manual tests. 11/22
     * Led to finding several bugs. 11/22
       * Squashed the bugs. It is now tested. 11/23
+  * While implementing carrying over comments to resubmissions and review groups, ran into issues with patching the database. Trying to fix before we need to deploy to Heroku. 11/24
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
   * Jacob and Joe (Team Sub0)
   * Completed as of 11/14.
     * Brought over search for submission list and dropdown for review groups. Don't believe anything else is directly transferable.
+      * Search was updated based on feedback from Elena at the end of iteration 3.
 
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
   * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
     * No luck. Would take WAY too much time to figure out while taking on all the stories we are. KK is looking into now.
   * We also need to get manual tests written for any new functionality we add.
     * Tests written for resubmission, not yet for comments. 11/23
+    * Tests now also written for comments. 11/24
 
 - __Total Weights of Stories for Sub0__: Not relevant for this iteration.
 
@@ -93,12 +97,14 @@
   * We have put significant amounts of time into debugging issues for all teams that do not particularly belong to any group. 
     * A lot of the times when Travis-CI goes wrong, we have been the ones to look into it.
     * This also includes looking into the infamous "SocketIO" bug.
+      * Unfortunately, this has been looked into to no avail. 
   * Jacob and Mags have been working on a lot of the Heroku stuff together.
-  * Implemented a "prototype" notification system.
+    * When Mags left the weekend before the iteration ended, Jacob and Nic took over managing this.
   * Solved the "Account Info" bug.
   * Allowed to assign submissions to review group.
   * Made warning messages for reviewing a submission with the review groups member.
   * Prototyped a notification system.
+    * It has bugs. Since it was not a main story, we are going to comment it out for the demo and leave it to work on for later.
   * It's getting to be more than I can remember...
 
 
@@ -119,6 +125,10 @@
 - Ask Maggie or Jacob if more baby stories are needed!
 
 ### Out of Scope
+- Finishing the notification system.
+- The story for having the ability to filter who sees a comment.
+- Making an individual page for commenting.
+  * This is more waiting on hearing what the customer wants for this.
 
 
 
@@ -129,6 +139,7 @@
 - Testing things other than filters.
   * Additionally, it turns out that Emma didn't know how to test Filters as well as she made it sound.
   * There is an issue with SocketIO for testing. See raised issue.
+- Various issues with patching the database.
 
 
 
@@ -156,6 +167,9 @@
   * Joe and Jacob on debugging the resubmission system.
   * Mitch and his brother on the comment system.
   * Jacob, Peter, and Joe on debugging the login.
+  * Mitch and Jacob on writing manual tests for comments.
+  * Jacob and Peter on writing manual tests for resubmission.
+  * Savannah and Joe on making resubmissions carry over comments and review group.
 - It seems we have spent around 80-90% of the time pair programming.
 
 
@@ -166,15 +180,16 @@
   * We have been consistently monitoring the tests from here throughout the iteration and working to fix issues with them as they appear.
     * Our group (Sub0) specifically has been dealing with them frequently. Other groups may have as well.
 - Emma has figured out how to make automated tests for filters.
-  * May not actually have them fully figured out. She more tests some simple functions on the page as opposed to the filters.
+  * May not actually have them fully figured out. She more tests some simple functions on the page as opposed to the filters. Also, doesn't do much for dependency injection with testing, which is essential for larger tests.
 - It would be nice to figure out other automated tests to run.
   * Testing the DBs shouldn't be too difficult. See previous Yeo lab for an example.
     * Saying it shouldn't be too difficult is based on very limited knowledge.
+  * Automated testing progress halted severely by SocketIO issues.
 
 - __Manual Tests__:
-- Manual tests are written so that testers can perform them in a step-wise manner. They are given a procedure to follow and expected results. If the expected results are not the actual results, a test has then failed and should be marked as such on a wiki. Ideally, all manual tests will be run whenever significant changes are made. At the very least, tests should be run if anything the test "touches" has been changed. When possible, should be tested on Heroku for full thoroughness.
+- Manual tests are written so that testers can perform them in a step-wise manner. They are given a procedure to follow and expected results. If the expected results are not the actual results, a test has then failed and should be marked as such on a wiki. Ideally, all manual tests will be run whenever significant changes are made. At the very least, tests should be run if anything the test "touches" has been changed. When possible, should be tested on Heroku for full thoroughness. Additionally, previous results should not ever be erased from the wiki. This helps to show when tests were ran and what prior issues may have existed.
 
-- Main wiki has tests from previous iteration that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
+- Main wiki has tests from previous iteration (iteration 2, not sure if the Mongo team for iteration 3 wrote any manual tests) that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
 
 - __Tests for Resubmission Process__:
   * The next three tests thoroughly test all new aspects introduced by the resubmission process. If any gaps are found in the testing, document what they are and make more tests to cover them.
@@ -291,3 +306,8 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * Collaborated with Matt, Nic, and Mark on it.
 - Made it so an email isn't sent to the adviser for resubmissions since they already approved submissions.
 - Various helping others and little tasks that can't all possibly be remembered.
+- Wrote and ran manual tests for the commenting system.
+  * Found a few bugs while testing and squished them.
+- Working on making it so comments and review groups carry over to a resubmission when it is made.
+  * Experiencing issues with patching that we can hopefully get figured out by the time we need to deploy to Heroku.
+- Styled the comment system so it has better mapping for extra functionality.
