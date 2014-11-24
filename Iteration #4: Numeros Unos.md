@@ -57,7 +57,9 @@
 
 ### Potential Complications/Difficulties
 
-### Out of Scope
+### Out of Scope (stuff to work on for future iterations)
+- Fix the email subject repetition for the submission status update email.
+- T-shirt size selection in account info (started).
 
 ### Questions
 * Emailing (subject specifically)
@@ -65,4 +67,5 @@
 
 ### Testing
 - To test that a presenter can only submit with Morris emails, sign into any account and begin to generate a submission. Feel free to enter any emails (although must be real emails with an @ sign) into the presenter and copresenter email slots. Upon pressing submit, an alert will show up if any emails weren't Morris emails. If all were valid Morris emails, the submission will submit. Nothing broke this function.
-- For testing the email generation for alerting advisers, go to the mainpage and click the Creat a submission button and then enter in info for submission and an email for the adviser. It needs to be a valid email format, or you will be unable to submit. 
+- For testing the email generation for alerting advisers: go to the mainpage and click the Creat a submission button and then enter in info for submission and an email for the adviser. It needs to be a valid email format, or you will be unable to submit. 
+- For testing the adviser approve button: sign into an account that can access the submission status view, click on the status, change the status and the message however you desire, then click submit and email will pop up that will include the message you entered in the submission 
