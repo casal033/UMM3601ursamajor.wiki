@@ -69,6 +69,7 @@
     * Led to finding several bugs. 11/22
       * Squashed the bugs. It is now tested. 11/23
   * While implementing carrying over comments to resubmissions and review groups, ran into issues with patching the database. Trying to fix before we need to deploy to Heroku. 11/24
+    * Fixed before deploying to Heroku. 11/24
 
 - __Story__:  Transfer submission list and other pieces from the Google Group's code.
   * Estimate:  2 units
@@ -170,6 +171,7 @@
   * Mitch and Jacob on writing manual tests for comments.
   * Jacob and Peter on writing manual tests for resubmission.
   * Savannah and Joe on making resubmissions carry over comments and review group.
+  * Mitch, Joe, Jacob on resubmitting keeping comments.
 - It seems we have spent around 80-90% of the time pair programming.
 
 
@@ -231,6 +233,8 @@ Find another submission that you can log into with the appropriate presenter. Fl
 
 - _Responding to Comments_:  Any type of user will work for this. Go into a submission without and comments, make a comment. For the new comment, a respond to comment button should appear. Click the button, then click cancel. Open the drop down that says show comments, there should not be any comments for the comment. Now, click respond to comment, don't add any text, and click OK; again, no new comment should appear for the comment. Click respond to comment, add text this time, hit OK; a new response to the comment should now appear. If you hit hide responses again, you shouldn't be able to see the comment. The response will have the comment, a delete button if you have admin privileges and who it was made by and when it was made; make sure to check privileges on the delete response button. As an admin, hit delete and then cancel, make sure it stays. Then, hit delete and OK, make sure it disappears. Add a new response for the comment with text. Go into the database. By now, there should only be the newly created response. Make sure that response is in the database and the deleted response isn't.
   * Tested on 11/24 on localhost, no issues.
+
+- ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
 
 
 
@@ -310,4 +314,6 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * Found a few bugs while testing and squished them.
 - Working on making it so comments and review groups carry over to a resubmission when it is made.
   * Experiencing issues with patching that we can hopefully get figured out by the time we need to deploy to Heroku.
+  * Fixed. 11/24
 - Styled the comment system so it has better mapping for extra functionality.
+- Deployed to Heroku, practiced presentation, and tested.
