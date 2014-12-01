@@ -42,3 +42,4 @@ General stories
 * allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions
 * abstract book/exporting submission/comments?
 * timeline history (pretty useless, but difficulter to implement)
+* Ability to assign review groups to multiple submissions at once.
