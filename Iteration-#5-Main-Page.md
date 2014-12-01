@@ -26,8 +26,8 @@ Team Sub0 stories
 
 Team 10 stories
 ===============
-*reviewers voting on status changes - 6 jbs
-*
+* reviewers voting on status changes - 6 jbs
+* other stories to be listed
 
 General stories
 ===============
