@@ -3,11 +3,9 @@ Numeros Unos stories
 * auto-send to adviser upon submission
 * reject button in addition to approve button for adviser approval
 * check in submission form should be umn.edu instead of morris.umn.edu
-* 3 advisers instead of just one
 * warning if there isn't a morris email but let person continue
 * warning for presenter to submit email or else the adviser won't get a notification to approve the submission
-* t-shirt sizes
-* abstract book
+* t-shirt sizes (if not implemented by end, put back into submission form)
 
 Team Sub0 stories
 =================
@@ -27,6 +25,8 @@ Team Sub0 stories
 
 Team 10 stories
 ===============
+*reviewers voting on status changes - 6 jbs
+*
 
 General stories
 ===============
