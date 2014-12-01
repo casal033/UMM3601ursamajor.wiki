@@ -1,11 +1,12 @@
 Numeros Unos stories
 ====================
-* auto-send to adviser upon submission
-* reject button in addition to approve button for adviser approval
-* check in submission form should be umn.edu instead of morris.umn.edu
-* warning if there isn't a morris email but let person continue
-* warning for presenter to submit email or else the adviser won't get a notification to approve the submission
-* t-shirt sizes (if not implemented by end, put back into submission form)
+* auto-send to adviser upon submission - 4 jbs?
+* reject button in addition to approve button for adviser approval - 2 jbs
+* add new status for rejected approvals - 2 jbs
+* check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs
+* warning if there isn't a morris email but let person continue - 1.5 jbs
+* warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs
+* t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
 
 Team Sub0 stories
 =================
