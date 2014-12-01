@@ -1,4 +1,4 @@
-Numeros Unos stories
+Stories de Numeros Unos
 ====================
 * auto-send to adviser upon submission - 4 jbs?
 * reject button in addition to approve button for adviser approval - 2 jbs
