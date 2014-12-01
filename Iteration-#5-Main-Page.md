@@ -24,7 +24,7 @@ Team Sub0 stories
 * ability for a presenter to continue to edit an unapproved resubmission
 * hover over comments?
 
-Team 10 stories
+Team 00111100 00110011 Stories
 ===============
 * Reviewers being able to vote on status change - 6 jelly beans
 * Filter submissions based on votes
