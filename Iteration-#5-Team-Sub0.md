@@ -65,6 +65,7 @@
 ##Initial Goals / Plans / Stories
 
 ### Stories for this Iteration (only Team Sub 0)
+- We talked with Elena on 12/02 to confirm the stories for this iteration. At that time, she also agreed with the idea of making the code readable and ready for anyone who inherits it as being a "Story."
 
 - __Story__: 
   * Estimate: 
