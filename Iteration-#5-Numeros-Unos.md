@@ -18,13 +18,13 @@ Numeros Unos stories
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
-* have to finish function that pressing reject button will do - 2 jbs
-  * put in chairs emails to sendGmails
-  * put in changing of status (or status-like thing)
-* auto-send to adviser upon submission - 4 jbs?
-* t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
-* Fix error with logging in (unable to logout with non-morris email) - ? jbs
-* Add two more advisers (might not be our story) - 5 jbs
+* finish functionality of rejectSubmission button
+  * adding chairs' emails to the email sending - 2 jbs
+  * adding in the changing of the status (or status-like thing) - 2jbs
+* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
+* adding a space for 2 additional advisers (might not be our story) - 5 jbs
+* look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
+* fix error with logging in (unable to logout with non-morris email) - ? jbs
 
 Done so Far
 ===========
@@ -40,16 +40,7 @@ Done so Far
 ###December 2, 3-5
 * continued playing with getting the t-shirt sizes to update, still needs more playing to work - Emma, Dalton, Hongya
 
-What's up next?
-===============
-* finish functionality of rejectSubmission button
-  * adding chairs' emails to the email sending
-  * adding in the changing of the status (or status-like thing)
-* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab
-* adding a space for 2 additional advisers (might not be our story)
-* look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem)
-
-Instances of Pair Programming
+Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
 * Emma and Hongya worked on making an adviser rejection button, and began putting in functionality for the function. Decided that it would be necessary to make some type of status (possibly doesn't have to be a status as long as it would look like a status change or would be very obvious that the submission was rejected) (12/2/14)
