@@ -65,7 +65,7 @@
 ##Initial Goals / Plans / Stories
 
 ### Stories for this Iteration (only Team Sub 0)
-- We talked with Elena on 12/02 to confirm the stories for this iteration. At that time, she also agreed with the idea of making the code readable and ready for anyone who inherits it as being a "Story."
+- We talked with Elena on 12/02 to confirm the stories for this iteration. At that time, she also agreed with the idea of making the code readable and ready for anyone who inherits it as being a "Story." We do not weight or put estimates on the clean-up process and refactoring. The way we factor that into our story estimates is by lowering the number of units we take on as to have appropriate time for the clean-up itself.
 
 - __Story__: 
   * Estimate: 
@@ -89,6 +89,8 @@
 - __Additional Work Done__: 
   * At the start of the iteration, we got Socket-IO working for automated testing purposes.
   * Wrote some automated tests as a proof of concept.
+    * Tested filter function in sublist controller.
+    * Tested function for converting sponsors array during resubmission in the subform controller.
 
 
 ### Out of Scope
