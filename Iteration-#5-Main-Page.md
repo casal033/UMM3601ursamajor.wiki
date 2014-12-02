@@ -32,7 +32,7 @@ Team 00111100 00110011 Stories
 * Give option (& Notification/Instruction?) for adviser to be cc'd in emails
 * Limit color change options
 * Change 'status title' label
-* Change statuses to include major and minor revisions needs versus just revisions needed
+* Add sub-statuses to include major and minor revisions needs versus just revisions needed
 
 General stories
 ===============
