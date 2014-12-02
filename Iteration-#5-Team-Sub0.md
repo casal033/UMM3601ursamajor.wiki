@@ -103,6 +103,8 @@
 - __Total Weights of Stories for Sub0__:  11 units
   * Due to the inherent necessity of some of the stories, we are okay with going over our desired limit of 10 units. Initial luck with automated testing also helps us to be optimistic since we opened the door for everyone to test.
 
+### Other Work to be Done
+
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
   * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
     * We got it fixed at the start of iteration 5. 12/01.
