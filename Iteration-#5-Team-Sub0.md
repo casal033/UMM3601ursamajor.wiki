@@ -30,6 +30,7 @@
   * Estimate: 2.5 units
 
 - __Ask Customers__:
+- Both questions are part of stories we did not consider to be prioritized. If the customer changes her mind and wants anything involving these questions done, they will be asked.
 - How they want comments all to be viewable.
   * Options:  Comments on side, Embed all the comments simultaneously, one at a time ok?
 - Can't resubmit based on status,  switch to turn off flag ability, open or closed for resubmission?
@@ -103,17 +104,28 @@
   * Wrote automated test for converting sponsors array during resubmission in the subform controller.
   * Travis-CI is working again. 12/01
 
+- __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
+  * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
 
+- __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
+  * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
+    * _Elena stressed this as being as important as a story!!!_
+  * Getting rid of our picture on the site!
+  * Make the website look good throughout. Lots of stylizing here. Fixing little issues.
+    * May want to have an "outsider" test for this.
+    * We are experimenting with how it looks on various mobile platforms since that is a possibility for what students may use. 12/02
 
 - __Additional Work Done__: 
   * At the start of the iteration, we got Socket-IO working for automated testing purposes.
   * Wrote some automated tests as a proof of concept.
-    * Tested filter function in sublist controller.
-    * Tested function for converting sponsors array during resubmission in the subform controller.
+    * See testing above.
+  * Experimenting with mobile for styling.
 
 
 ### Out of Scope
 - Finishing the notification system.
+- Several of the new features the customers talked about at the end of iteration 4 for the comment and resubmission system.
+  * Elena was made aware that clean-up means we don't have a lot of time for new features and functionality.
 
 
 
@@ -123,8 +135,10 @@
   * If there are issues, it is better to share them and work them out than try to figure it out yourself to avoid upsetting people.
 - Time for testing:
   * We should be able to write automated tests with Sock-IO fixed, but we are so behind it would take large amounts of time anyways.
+  * We'll try to get tests implemented on some of the more "complex" systems.
 - Scope:
   * The number of stories we got from feedback from the customers is far more than we can accomplish this iteration. Even if we don't focus on clean-up at all, there is likely more than we can do (without giving up on our other classes). We also need time for clean-up too.
+  * After talking with Elena, she seemed understanding about wanting to make the code ready for others to work with.
 
 
 
@@ -136,7 +150,13 @@
 <a name="teamwork" />
 ##Pair Programming
 - Here are a few of the various examples of pair programming:
-  * Jacob, Peter, Mitch on planning out and estimating stories.
+  * Joe and Jacob on refresh after resubmission approval.
+  * Jacob and Joe on prototyping a new view for comments.
+  * Mitch and Jacob on patch comments bug.
+
+- Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
+  * Jacob, Peter, Mitch, Joe on planning out and estimating stories.
+  * Jacob and Joe meeting with Elena to confirm stories.
 
 
 
@@ -197,3 +217,12 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Fixed issue with SocketIO finally!
   * Wrote some automated tests for the submission list component.
 - Carried over the wiki.
+- Confirmed stories with our customer, Elena. Did not consult Stephanie since she is still gone.
+- Wrote automated test for sponsor array conversion function used during resubmission.
+- Completed story of refreshing page when a resubmission is approved.
+- Fixed the issue with patching always getting rid of a submission's comments.
+  * Still need to remove manually updating comments from the patches.
+- Prototyped new view for comments.
+  * No luck on a good idea yet.
+- Started experimenting with seeing how our website works on mobile.
+  * Part of styling.
