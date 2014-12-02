@@ -19,26 +19,30 @@ Numeros Unos stories
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
 * t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
 * Fix error with logging in (unable to logout with non-morris email) - ? jbs
+* Add two more advisers (might not be our story) - 5 jbs
 
 Done so Far
 ===========
 
 ###December 2, Lab Time
-* warning for presenter to submit email or else the adviser won't get a notification to approve the submission - Otto and Dalton
+* warning for presenter to submit email or else the adviser won't get a notification to approve the submission, did some research on automatically sending emails - Otto and Dalton
 * warning if there isn't a morris email but let person continue - Hongya and Emma
 * check in submission form should be umn.edu instead of morris.umn.edu - Hongya and Emma
 * visited with customer (see above section on communications with customer) - Emma, Dalton, Hongya
 * reject button in addition to approve button for adviser approval - Emma and Hongya
 * began adding functionality to the rejectSubmission button (mainly so far only sending of emails) - Emma and Hongya
 
+###December 2, 3-5
+* continued playing with getting the t-shirt sizes to update, still needs more playing to work - Emma, Dalton, Hongya
+
 What's up next?
 ===============
 * finish functionality of rejectSubmission button
   * adding chairs' emails to the email sending
   * adding in the changing of the status (or status-like thing)
-* adding a space for 2 additional advisers
+* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab
+* adding a space for 2 additional advisers?
 * look into auto-sending of emails
-* fix the error about logging out after logging in incorrectly
 
 Instances of Pair Programming
 =============================
