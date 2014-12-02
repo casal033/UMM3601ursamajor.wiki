@@ -57,7 +57,8 @@
 
 #####Communication
 - Currently, we are using the wikis to communicate as well as talking in person in lab and during class. Helpful commit messages are also used for communication.
-  * It is worth noting that the communication both within groups and between different groups has been strong. There have been few version control issues, and people have been good about staying off of each other's toes.
+  * We also use texts to inform absent members of when we will be working so that no one is left out of "the loop."
+  * Communication between groups seems to be starting of strong again. Hopefully we can maintain this momentum.
 
 
 
@@ -65,25 +66,43 @@
 ##Initial Goals / Plans / Stories
 
 ### Stories for this Iteration (only Team Sub 0)
-- We talked with Elena on 12/02 to confirm the stories for this iteration. At that time, she also agreed with the idea of making the code readable and ready for anyone who inherits it as being a "Story." We do not weight or put estimates on the clean-up process and refactoring. The way we factor that into our story estimates is by lowering the number of units we take on as to have appropriate time for the clean-up itself.
 
-- __Story__: 
-  * Estimate: 
+- __Process for Estimating/Confirmation with the Customer__:  We talked with Elena on 12/02 to confirm the stories for this iteration. At that time, she also agreed with the idea of making the code readable and ready for anyone who inherits it as being a "Story." We do not weight or put estimates on the clean-up process and refactoring. The way we factor that into our story estimates is by lowering the number of units we take on as to have appropriate time for the clean-up itself. We also did the same for considering some time for writing more automated tests, helping other groups with issues, handling issues that appeared in the previous iteration, and styling. We can reasonably assume that at least a few of those tasks will be done throughout the iteration. The idea is to not take on too many stories so that clean-up can be done effectively, and as always, if we have the time, then we get more done.
 
-- __Story__:  
-  * Estimate: 
+- __Story__:  New Page for Commenting.
+  * Estimate:  4.5 units
+  * At the time of this story's inception, we are not sure if this means a new, nicer view in the details page, a new view altogether in the submission list page, or a new route altogether. We will like be doing something with a new view in the submission list page.
 
-- __Story__:  
-  * Estimate:  
+- __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
+  * Estimate:  2 units
+  * Customer said they thought this is the best way to handle comments that are carried over since location in an abstract may no longer make sense and comment may no longer be relevant to the new abstract.
+
+- __Story__:  Hide who made a comment from presenters, co-presenters and advisers.
+  * Estimate:  1 unit
+  * Might want to wait on doing this until advisers have been updated by the other group (Numero Uno).
+
+- __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
+  * Estimate:  1 unit
+  * Completed as of 12/02.
+    * Tested after completion. Will want to test again on Heroku.
+
+- __Story__:  Fix bug where comments must be replaced "manually" in a submission whenever the submission is patched.
+  * Estimate:  2.5 units
+  * Seems to be complete as of 12/02.
+    * Needs to be THOROUGHLY tested.
+    * Also, need to finish removing manual replacing of comments from patches in various locations.
+
+- __Total Weight of Stories Shooting for__:  10 units
+- __Total Weights of Stories for Sub0__:  11 units
+  * Due to the inherent necessity of some of the stories, we are okay with going over our desired limit of 10 units. Initial luck with automated testing also helps us to be optimistic since we opened the door for everyone to test.
 
 - __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
   * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
     * We got it fixed at the start of iteration 5. 12/01.
   * Some tests were written for the filter functions.
+  * Wrote automated test for converting sponsors array during resubmission in the subform controller.
   * Travis-CI is working again. 12/01
 
-- __Total Weight of Stories Shooting for__:  10 units
-- __Total Weights of Stories for Sub0__: 
 
 
 - __Additional Work Done__: 
