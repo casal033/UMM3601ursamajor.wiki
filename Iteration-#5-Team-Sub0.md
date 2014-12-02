@@ -21,7 +21,7 @@
   * Estimate:  5 units
   * Dependent upon new page and showing comments in place.
 
-- __Going to do Stories__:
+- __"Going to do Stories"__:
 - Make the names of commenters hidden to presenters/co-presenters/advisers.
   * Estimate:  1 unit
 - Make the page refresh after a resubmission is approved.
@@ -33,3 +33,145 @@
 - How they want comments all to be viewable.
   * Options:  Comments on side, Embed all the comments simultaneously, one at a time ok?
 - Can't resubmit based on status,  switch to turn off flag ability, open or closed for resubmission?
+
+- __Above this point was planning out and estimating potential stories based on feedback. Left in so the planning could be seen and referenced.__
+
+[Initial Goals](#goals) <br>
+[Predicted Complications](#complications) <br>
+[Pair Programming](#teamwork) <br>
+[Testing](#testing) <br>
+[Progress Reports](#progressReports) 
+
+
+
+##Sub-Group
+#####Sub0
+- Jacob
+- Joe
+- Mitch
+- Peter
+- Savannah
+
+#####Schedule
+- See the white board.
+
+#####Communication
+- Currently, we are using the wikis to communicate as well as talking in person in lab and during class. Helpful commit messages are also used for communication.
+  * It is worth noting that the communication both within groups and between different groups has been strong. There have been few version control issues, and people have been good about staying off of each other's toes.
+
+
+
+<a name="goals" />
+##Initial Goals / Plans / Stories
+
+### Stories for this Iteration (only Team Sub 0)
+
+- __Story__: 
+  * Estimate: 
+
+- __Story__:  
+  * Estimate: 
+
+- __Story__:  
+  * Estimate:  
+
+- __Test__:  We (our subgroup specifically) need to get some sort of automated testing done. Either testing with the database or filters are our most reasonable options.
+  * Joe has been looking into the big issue with SocktIO so we can make progress here. 11/20.
+    * We got it fixed at the start of iteration 5. 12/01.
+  * Some tests were written for the filter functions.
+  * Travis-CI is working again. 12/01
+
+- __Total Weight of Stories Shooting for__:  10 units
+- __Total Weights of Stories for Sub0__: 
+
+
+- __Additional Work Done__: 
+  * At the start of the iteration, we got Socket-IO working for automated testing purposes.
+  * Wrote some automated tests as a proof of concept.
+
+
+### Out of Scope
+- Finishing the notification system.
+
+
+
+<a name="complications" />
+##Predicted Complications
+- Obviously, there is potential for version control issues.
+  * If there are issues, it is better to share them and work them out than try to figure it out yourself to avoid upsetting people.
+- Time for testing:
+  * We should be able to write automated tests with Sock-IO fixed, but we are so behind it would take large amounts of time anyways.
+- Scope:
+  * The number of stories we got from feedback from the customers is far more than we can accomplish this iteration. Even if we don't focus on clean-up at all, there is likely more than we can do (without giving up on our other classes). We also need time for clean-up too.
+
+
+
+#### Notes from Previous Iterations:
+- See notes from anyone who took them, talk to KK, see various wikis or look in shared class folder.
+
+
+
+<a name="teamwork" />
+##Pair Programming
+- Here are a few of the various examples of pair programming:
+  * Jacob, Peter, Mitch on planning out and estimating stories.
+
+
+
+<a name="testing" />
+##Testing / Manual Tests to Run
+- Maggie has the Travis-CI account set up.
+  * We have been consistently monitoring the tests from here throughout the iteration and working to fix issues with them as they appear.
+    * Our group (Sub0) specifically has been dealing with them frequently. Other groups may have as well.
+- Joseph fixed the issue with Socket-IO!!!!!!!! (12/01)
+  * Wrote some tests for functions in the sublist controller.
+
+- __Manual Tests__:
+- Manual tests are written so that testers can perform them in a step-wise manner. They are given a procedure to follow and expected results. If the expected results are not the actual results, a test has then failed and should be marked as such on a wiki. Ideally, all manual tests will be run whenever significant changes are made. At the very least, tests should be run if anything the test "touches" has been changed. When possible, should be tested on Heroku for full thoroughness. Additionally, previous results should not ever be erased from the wiki. This helps to show when tests were ran and what prior issues may have existed.
+
+- Main wiki has tests from previous iteration (iteration 2, not sure if the Mongo team for iteration 3 wrote any manual tests) that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
+
+- __Tests for Resubmission Process__:
+  * The next three tests thoroughly test all new aspects introduced by the resubmission process. If any gaps are found in the testing, document what they are and make more tests to cover them.
+  * These tests shouldn't change much for last iteration, but new ones may be needed.
+
+- _Admin Privilege Accounts can Flag/Unflag for Resubmission_:  Log into an account with admin privileges. Go to the admin page. Look at System Information and note the number of submissions flagged for resubmit and the number of unapproved resubmissions. Go to submission list. Go to the details view for a submission. Click the "Flag for Resubmission" button; the button should change to a "Remove Resubmit Flag" button. GO back to System Information. There should now be one more submission flagged for resubmit. Return to the deatils for the submission you flagged and click "Remove Resubmit Flag." Return to System Info once more and verify the number of flagged submissions is back to what it started at.
+Find another submission that you can log into with the appropriate presenter. Flag the submission for resubmission. Then, log into that presenter's account. View the submission that was flagged in the details view, there should not be a button for resubmitting the submission. Go to the make a new submission page; you should see a message at the top informing you that you have a submission flagged for resubmission. Return to the admin account and unflag the submission. Go back to the presenter and look at the submission in the details view. There should now be a button saying something like "Resubmit this submission."
+  * This test is for thoroughly checking that the flags for resubmission are working everywhere.
+
+- _A Presenter can Resubmit the Submission_:  Sign in as any user role that does NOT have admin privileges. If there is no current submission that the account is a presenter of, make a new submission. Once done, go to the details view of that submission. If one already existed, go to its details view. There should be a button towards the top right that say "Resubmit this Submission." Click it. Upon clicking, your submission will automatically be flagged for resubmission and you should be redirected to the submission form page. At the top, there will now be a message indicating that you have a submission flagged for resubmitting and it will be listed. Click it, and the information for it should all show up on the submission form. Additionally, there will be a new required field at the bottom for a comment on why you are resubmitting. Make some changes and add the comment. It will submit like a normal submission. Verify in the submissions DB that it shows up as a new submission with its comment, the id of the submission that it is a resubmission of, the boolean isPrimary is false, and resubmitFlag is false; make sure the original submission's resubmissionFlag is also false now. In the submission list, the submission will now have an indicator by the title signalling that it has a pending resubmission. GO into the details view; scroll down to see the resubmission that you just submitted. It will need to be approved by an admin before it becomes the new displayed submission. Go back to the submission list view, make sure only the original submission shows up. 
+  * It's a good idea to follow up this test with the one directly below it.
+
+- _An Admin can Approve a Resubmission_:  Have a non-admin user account create a submission, and make a resubmission for it; see previous test for how to do this. Go to the submission list on an admin account. Find the submission that had a resubmission done in the list, make sure the indicator by the title is present showing that the original submission has a resubmission. (The symbol looks like a triangle with an exclamation mark in it.) Go into details. Under the original submission you can see a resubmission with the comment of why it was resubmitted. Go to the details view for the presenter; the user should not be able to make another resubmission while there is a pending resubmission. Click on the trash can to delete it; hit cnacel; verify the resubmission is there. Repeat but actually delete the resubmission; make sure it is deleted in the database and the indicator in the submission list goes away. Have the user do another resubmission. Go into its details page and hit approve; cancel it; the submission is not made the new primary submission. Actually approve it this time; verify that the resubmitted submission is now the submission showing in the submission list and the original submission doesn't show up; verify there is no indicator saying that the submission has a pending resubmission in the submission list; verify the submission can be flagged for resubmission again. Now, go into the database for the submissions and make sure the the original submission has isPrimary set to false in the resubmissionData and the new submission has isPrimary set to true.
+
+- _Test that only primary submissions show in sublist_: Make sure there is at least one non=primary submission; this can be done by making a resubmission and approving it. Go to System information for the admin; make sure the total number of submissions and number of non-primary submissions are correct. Go to the submission list; the number of submissions in there should be equal to the total number of submissions minus the number of non-primary submissions.
+
+- __Tests for Commenting System__:
+  * These will need to be modified as functionality is added and the page is changed.
+
+- _Comment Section Appears_:  Go to the details view for any submission. Once there, underneath the abstract, there should be a section that says "Comments", gives instructions on how to comment, and a way to add comments.
+  * For the time being, this should show up for all users and there is no filtering for comments.
+
+- _Create a Comment with selected text_:  Highlight text in the abstract area. Select the add comment button; a promt should appear asking you to enter a comment. First, hit cancel and ensure no new comment appears in the Comments section. Then, without highlighting any text, select the comment button, and hit comment without entering any text; no new comment should appear. Again, select the comment button, enter text this time, and hit OK; a new comment shouild appear showing "No Associated Quotation", the comment, who it was made by and the timestamp, a way to see comments on the comment, and buttons with extra features. Now, highlight text in the abstract, hit comment, enter text, and hit OK. The same style of comment should appear under the previous, but this time, it has the quoted. Now, go into the database for the submission; check that the comments array is populated with the comments made.
+
+- _Deleting a comment_:  First, log into an account without admin privileges. If there are no submissions for the account viewable, make a new one. View a submission and make a comment on it (process is outlined above if you need a tutorial). For the new comment, ensure that no "Delete Comment" button has appeared. THen, log into an account with admin privileges. View a submission and make a comment if there isn't one yet. On that comment, there should be a button to "Delete Comment." Click delete comment, hit cancel, make sure it's still there. Click it again, hit OK, make sure the comment disappears. THen, check the database to also ensure it's fully gone.
+
+- _View comment in context_:  Any type of user will work. Go into a submission, and make a comment with a selected quote. For the new comment, a "Show Comment in Context" button will appear. Click the button, a new window will pop-up; in the new window, you can see who made the comment, the comment itself, and the abstract with the quoted text bolded; make sure the correct quoted text is bolded. Exit the new window; you should still see the same details view without anything different from before hitting it. This will also work if no text was highlighted for the comment, it just will not have any bolded text.
+
+- _Responding to Comments_:  Any type of user will work for this. Go into a submission without and comments, make a comment. For the new comment, a respond to comment button should appear. Click the button, then click cancel. Open the drop down that says show comments, there should not be any comments for the comment. Now, click respond to comment, don't add any text, and click OK; again, no new comment should appear for the comment. Click respond to comment, add text this time, hit OK; a new response to the comment should now appear. If you hit hide responses again, you shouldn't be able to see the comment. The response will have the comment, a delete button if you have admin privileges and who it was made by and when it was made; make sure to check privileges on the delete response button. As an admin, hit delete and then cancel, make sure it stays. Then, hit delete and OK, make sure it disappears. Add a new response for the comment with text. Go into the database. By now, there should only be the newly created response. Make sure that response is in the database and the deleted response isn't.
+
+- ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
+  * This message is from iteration 4.
+
+
+
+<a name="progressReports" />
+## Progress Reports for Sub0
+####12-2
+- Created stories based on customer feedback from iteration 4.
+- Gave estimates to the stories.
+- Planned the work load that our group could handle.
+- Chose stories we thought should be prioritized.
+- Fixed issue with SocketIO finally!
+  * Wrote some automated tests for the submission list component.
+- Carried over the wiki.
