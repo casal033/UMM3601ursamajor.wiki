@@ -36,6 +36,7 @@
 - Comment on anything.
   * Estimate:  1.5 unit
   * Dependency - The 1 unit is dependent upon having the new page done.
+  * Edit 12/02: After talking with Elena, she felt the existing functionality is plenty. (Highlight in abstract or highlight nothing for a general view.)
 - Make permission system for comments (ie - users set what type of role can see a given comment.)
   * Estimate:  2.5 units
   * Ask is they always want Admin/Co-Chair to see comments.
