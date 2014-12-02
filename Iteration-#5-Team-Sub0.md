@@ -2,7 +2,31 @@
 [Predicted Complications](#complications) <br>
 [Pair Programming](#teamwork) <br>
 [Testing](#testing) <br>
-[Progress Reports](#progressReports) 
+[Progress Reports](#progressReports) <br>
+[Planning and Estimating](#planning)
+
+
+
+##Sub-Group
+#####Sub0
+- Jacob
+- Joe
+- Mitch
+- Peter
+- Savannah
+
+#####Schedule
+- See the white board.
+
+#####Communication
+- Currently, we are using the wikis to communicate as well as talking in person in lab and during class. Helpful commit messages are also used for communication.
+  * We also use texts to inform absent members of when we will be working so that no one is left out of "the loop."
+  * Communication between groups seems to be starting of strong again. Hopefully we can maintain this momentum.
+
+
+
+<a name="planning" />
+##Planning & Estimating
 
 - __We are shooting for ~10 units.__
 
@@ -45,28 +69,8 @@
 
 
 
-
-
-##Sub-Group
-#####Sub0
-- Jacob
-- Joe
-- Mitch
-- Peter
-- Savannah
-
-#####Schedule
-- See the white board.
-
-#####Communication
-- Currently, we are using the wikis to communicate as well as talking in person in lab and during class. Helpful commit messages are also used for communication.
-  * We also use texts to inform absent members of when we will be working so that no one is left out of "the loop."
-  * Communication between groups seems to be starting of strong again. Hopefully we can maintain this momentum.
-
-
-
 <a name="goals" />
-##Initial Goals / Plans / Stories
+##Initial Goals / Stories / Work Done
 
 ### Stories for this Iteration (only Team Sub 0)
 
