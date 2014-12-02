@@ -2,21 +2,26 @@ NOTICE: I've gone through and edited the wiki more formally, ready for us to do 
 
 Meeting Times
 ====================
-- Tuesday: lab time, 3-5
-- Wednesday: 2-4
-- Thursday: lab time
-- Friday: lab time
+- Tuesday (12/2/14): lab time, 3-5
+- Wednesday (12/3/14): 2-4
+- Thursday (12/4/14): lab time
+- Friday (12/5/14): lab time
+- Saturday (12/6/14):
+- Sunday (12/7/14):
+- Monday (12/8/14): lab time
+- Tuesday (12/9/14): lab time
+- Wednesday (12/10/14):
 
 Numeros Unos stories
 ====================
-* auto-send to adviser upon submission - 4 jbs?
+* ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
+* ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
+* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
 * have to finish function that pressing reject button will do - 2 jbs
   * put in chairs emails to sendGmails
   * put in changing of status (or status-like thing)
-* ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
-* ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
-* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
+* auto-send to adviser upon submission - 4 jbs?
 * t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
 * Fix error with logging in (unable to logout with non-morris email) - ? jbs
 * Add two more advisers (might not be our story) - 5 jbs
@@ -41,13 +46,14 @@ What's up next?
   * adding chairs' emails to the email sending
   * adding in the changing of the status (or status-like thing)
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab
-* adding a space for 2 additional advisers?
-* look into auto-sending of emails
+* adding a space for 2 additional advisers (might not be our story)
+* look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem)
 
 Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
 * Emma and Hongya worked on making an adviser rejection button, and began putting in functionality for the function. Decided that it would be necessary to make some type of status (possibly doesn't have to be a status as long as it would look like a status change or would be very obvious that the submission was rejected) (12/2/14)
+* Dalton, Hongya, and Emma worked on playing with t-shirt functions; kept getting a 404 error, and agreed that perhaps Mitch might be able to give us some insight into what we're missing in the function (12/2/14)
 
 Communications with Customer
 ============================
@@ -75,7 +81,8 @@ This iteration, we've decided to estimate the size of stories on a jelly bean sc
 * Next, we have to write a check that emails can be umn.edu, not morris.umn.edu. We decided this story would be about 1.5 jbs, which I think became more like 3 jbs when you add in the warning when someone submits a university of Minnesota email instead of just a Morris email (but lets them continue).
 * Adding in a warning for submitter of submission so that they know to send the email to adviser (at least until we get automatic sending) was initially viewed as 1 jb. This proved accurate, as Otto, Dalton, and Emma finished it on the first day.
 * One of the last, and most difficult stories is implementing t-shirt sizes and making them editable based on stuff on account information page. We think this story could be aroudn 5-7 jbs. If it isn't fully implemented by end of the iteration, we will put it back into the main submission form.
-* And the last story we have an estimate for is when someone logs in with a non-morris email, the program logs them in, but still gives them an error page. This makes it unable for them to log out without closing the browser or holding down the back button to find another link to go to. We're currently unsure how many jbs to designate to this story, but in theory maybe the ending result would be a button to log them out on the error page so that htey can log back in correctly.
+* Another story to estimate was the adding of 2 additional advisers, for a total of 3. Although this isn't too difficult, advisers are implemented in a lot of places, and so it would be a lot of refactoring to correctly make 3 advisers. Therefore, we have decided this is about 5 jbs worth.
+* And the last story we have an estimate for is when someone logs in with a non-morris email, the program logs them in, but still gives them an error page. This makes it unable for them to log out without closing the browser or holding down the back button to find another link to go to. We're currently unsure how many jbs to designate to this story, but in theory maybe the ending result would be a button to log them out on the error page so that they can log back in correctly.
 
 Things to Show Off at Presentation
 ==================================
