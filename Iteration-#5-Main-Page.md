@@ -34,12 +34,12 @@ Team 00111100 00110011 Stories
 * ~~Change 'status title' label - 1 jelly bean~~
 * ~~Sorted statuses based on priority - 2 jelly beans~~
 
-General stories
-===============
-* asking customers about separate tabs for review groups instead of drop down searching
-* new drop downs based on feature presentation, re-submission flagged, pending re-submissions
+General stories (typed in order of priority to customers)
+=========================================================
 * new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
 * allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions
 * abstract book/exporting submission/comments?
-* timeline history (pretty useless, but more difficult to implement)
+* asking customers about separate tabs for review groups instead of drop down searching
+* new drop downs based on feature presentation, re-submission flagged, pending re-submissions
 * Ability to assign review groups to multiple submissions at once.
+* timeline history (pretty useless, but more difficult to implement)
