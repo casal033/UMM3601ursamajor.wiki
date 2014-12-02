@@ -15,3 +15,8 @@ Numeros Unos stories
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
 * t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
 * Fix error with logging in (unable to logout with non-morris email) - ? jbs
+
+Pairings
+=================
+-Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form.
+-Emma and Hongya
