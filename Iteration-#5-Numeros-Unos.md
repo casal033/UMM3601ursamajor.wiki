@@ -1,3 +1,8 @@
+Meeting Times
+====================
+-Tuesday: 3-5
+-Wednesday:
+
 Numeros Unos stories
 ====================
 * auto-send to adviser upon submission - 4 jbs?
