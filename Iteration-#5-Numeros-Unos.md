@@ -18,5 +18,5 @@ Numeros Unos stories
 
 Pairings
 =================
-* -Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form.
-* -Emma and Hongya
+* Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form.
+* Emma and Hongya
