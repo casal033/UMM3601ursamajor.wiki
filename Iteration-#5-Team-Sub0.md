@@ -1,9 +1,9 @@
+[Planning and Estimating](#planning) <br>
 [Initial Goals](#goals) <br>
 [Predicted Complications](#complications) <br>
 [Pair Programming](#teamwork) <br>
 [Testing](#testing) <br>
-[Progress Reports](#progressReports) <br>
-[Planning and Estimating](#planning)
+[Progress Reports](#progressReports)
 
 
 
@@ -174,7 +174,13 @@
   * We have been consistently monitoring the tests from here throughout the iteration and working to fix issues with them as they appear.
     * Our group (Sub0) specifically has been dealing with them frequently. Other groups may have as well.
 - Joseph fixed the issue with Socket-IO!!!!!!!! (12/01)
-  * Wrote some tests for functions in the sublist controller.
+
+- __Automated Tests Written__:
+- _Note_: We will likely forget to update this with all the automatic tests we write.
+
+- Tests for filter functions in sublist controller.
+- Test for sponsor array modifier function used during resubmission in the subfrom controller.
+
 
 - __Manual Tests__:
 - Manual tests are written so that testers can perform them in a step-wise manner. They are given a procedure to follow and expected results. If the expected results are not the actual results, a test has then failed and should be marked as such on a wiki. Ideally, all manual tests will be run whenever significant changes are made. At the very least, tests should be run if anything the test "touches" has been changed. When possible, should be tested on Heroku for full thoroughness. Additionally, previous results should not ever be erased from the wiki. This helps to show when tests were ran and what prior issues may have existed.
@@ -195,6 +201,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - _An Admin can Approve a Resubmission_:  Have a non-admin user account create a submission, and make a resubmission for it; see previous test for how to do this. Go to the submission list on an admin account. Find the submission that had a resubmission done in the list, make sure the indicator by the title is present showing that the original submission has a resubmission. (The symbol looks like a triangle with an exclamation mark in it.) Go into details. Under the original submission you can see a resubmission with the comment of why it was resubmitted. Go to the details view for the presenter; the user should not be able to make another resubmission while there is a pending resubmission. Click on the trash can to delete it; hit cnacel; verify the resubmission is there. Repeat but actually delete the resubmission; make sure it is deleted in the database and the indicator in the submission list goes away. Have the user do another resubmission. Go into its details page and hit approve; cancel it; the submission is not made the new primary submission. Actually approve it this time; verify that the resubmitted submission is now the submission showing in the submission list and the original submission doesn't show up; verify there is no indicator saying that the submission has a pending resubmission in the submission list; verify the submission can be flagged for resubmission again. Now, go into the database for the submissions and make sure the the original submission has isPrimary set to false in the resubmissionData and the new submission has isPrimary set to true.
 
 - _Test that only primary submissions show in sublist_: Make sure there is at least one non=primary submission; this can be done by making a resubmission and approving it. Go to System information for the admin; make sure the total number of submissions and number of non-primary submissions are correct. Go to the submission list; the number of submissions in there should be equal to the total number of submissions minus the number of non-primary submissions.
+
 
 - __Tests for Commenting System__:
   * These will need to be modified as functionality is added and the page is changed.
