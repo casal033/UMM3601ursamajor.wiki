@@ -21,25 +21,25 @@ Team Sub0 stories
 * look into assigning multiple review groups at once
 * resubmit based on certain statuses
 * new switch to turn on or off ability to flag a submission
-* ability for a presenter to continue to edit an unapproved resubmission
+* ability for a presenter to continue to edit an unapproved re-submission
 * hover over comments?
 
 Team 00111100 00110011 Stories
 ===============
 * Reviewers being able to vote on status change - 6 jelly beans
-* Filter submissions based on votes
-* Link to details page included in email to presenter(s) upon status change
-* Give option (& Notification/Instruction?) for adviser to be cc'd in emails
-* Limit color change options
-* Change 'status title' label
-* Add sub-statuses to include major and minor revisions needs versus just revisions needed
+* Filter submissions based on votes - 4 jelly beans
+* Link to details page included in email to presenter(s) upon status change - 2 jelly beans
+* Give option (& Notification/Instruction?) for adviser to be cc'd in emails - 3 jelly beans
+* Limit color change options - 3 jelly beans
+* ~~Change 'status title' label - 1 jelly bean~~
+* ~~Sorted statuses based on priority - 2 jelly beans~~
 
 General stories
 ===============
-* asking customers about separate tabs for review groups instead of dropdown searching
-* new dropdowns based on feature presentation, resubmission flagged, pending resubmissions
+* asking customers about separate tabs for review groups instead of drop down searching
+* new drop downs based on feature presentation, re-submission flagged, pending re-submissions
 * new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
 * allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions
 * abstract book/exporting submission/comments?
-* timeline history (pretty useless, but difficulter to implement)
+* timeline history (pretty useless, but more difficult to implement)
 * Ability to assign review groups to multiple submissions at once.
