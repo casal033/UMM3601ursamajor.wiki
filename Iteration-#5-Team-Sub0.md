@@ -1,3 +1,9 @@
+[Initial Goals](#goals) <br>
+[Predicted Complications](#complications) <br>
+[Pair Programming](#teamwork) <br>
+[Testing](#testing) <br>
+[Progress Reports](#progressReports) 
+
 - __We are shooting for ~10 units.__
 
 - __Potential Stories__:
@@ -37,11 +43,7 @@
 
 - __Above this point was planning out and estimating potential stories based on feedback. Left in so the planning could be seen and referenced.__
 
-[Initial Goals](#goals) <br>
-[Predicted Complications](#complications) <br>
-[Pair Programming](#teamwork) <br>
-[Testing](#testing) <br>
-[Progress Reports](#progressReports) 
+
 
 
 
