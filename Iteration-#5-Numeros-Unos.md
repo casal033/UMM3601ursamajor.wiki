@@ -50,6 +50,7 @@ Specific Instances of Pair Programming
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
 * Emma and Hongya worked on making an adviser rejection button, and began putting in functionality for the function. Decided that it would be necessary to make some type of status (possibly doesn't have to be a status as long as it would look like a status change or would be very obvious that the submission was rejected) (12/2/14)
 * Dalton, Hongya, and Emma worked on playing with t-shirt functions; kept getting a 404 error, and agreed that perhaps Mitch might be able to give us some insight into what we're missing in the function (12/2/14)
+* Dalton, Emma, Otto, Hongya worked on finishing the rejectSubmission button and added the withdrawn status (12/3/14)
 
 Communications with Customer
 ============================
