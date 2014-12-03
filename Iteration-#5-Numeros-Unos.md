@@ -19,8 +19,7 @@ Numeros Unos stories
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
 * finish functionality of rejectSubmission button
-  * adding chairs' emails to the email sending - 2 jbs
-  * ~~add withdrawn status~~ - 3 jbs
+  * ~~add withdrawn status~~ - 3 jbs Dalton, Otto, Emma (not actually 3 jbs, more like 1.5)
 * edit functionality of approve submission
   * change rejection from true to false and change accepted from false to true - 1 jb
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
