@@ -1,16 +1,20 @@
 Done ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 Las historias de los Numeros Unos
 =================================
-* auto-send to adviser upon submission - 4 jbs?
-* ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
-* have to finish function that pressing reject button will do - 2 jbs
-  * put in chairs emails to sendGmails
-  * put in changing of status (or status-like thing)
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
-* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
-* t-shirt sizes (if not implemented by end, put back into submission form) - 5-7 jbs
-* Fix error with logging in (unable to logout with non-morris email) - ? jbs
+* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton (12/2/14)
+* ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
+* ~~finish functionality of rejectSubmission button~~ Dalton and Emma and Otto and Hongya (12/3/14)
+  * ~~add withdrawn status~~ - 3 jbs Dalton, Otto, Emma (not actually 3 jbs, more like 1.5)
+* ~~edit functionality of approve submission~~
+  * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
+* ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
+  * add in adviser spaces for subform editor
+* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
+  *  get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb
+* look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
+* fix error with logging in ? (unable to logout with non-morris email) - ? jbs
 
 Team Sub0 stories
 =================
@@ -41,7 +45,7 @@ Team 00111100 00110011 Stories
 General stories (typed in order of priority to customers)
 =========================================================
 * new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
-* allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions
+* ~~allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions~~
 * abstract book/exporting submission/comments?
 * asking customers about separate tabs for review groups instead of drop down searching
 * new drop downs based on feature presentation, re-submission flagged, pending re-submissions
