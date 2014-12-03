@@ -251,3 +251,8 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Finished up patch bug story by removing manual adding of comments from patch's.
 
 ####12-4
+- Plan for displaying comments.
+  * Comments bubbles beside abstract.
+  * Main buttons.
+    * When comment bubble is selected, then can choose which action to use.
+
