@@ -16,12 +16,12 @@ Numeros Unos storiesfix error with logging in (unable to logout with non-morris 
 ====================
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
-* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton 12/2/14
+* ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton (12/2/14)
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
-* ~~finish functionality of rejectSubmission button~~ Dalton and Emma and Otto and Hongya
+* ~~finish functionality of rejectSubmission button~~ Dalton and Emma and Otto and Hongya (12/3/14)
   * ~~add withdrawn status~~ - 3 jbs Dalton, Otto, Emma (not actually 3 jbs, more like 1.5)
-* edit functionality of approve submission
-  * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton and Emma and Otto and Hongya
+* ~~edit functionality of approve submission~~
+  * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton and Emma and Otto and Hongya (12/3/14)
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
 * adding a space for 2 additional advisers (might not be our story) - 5 jbs
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
@@ -40,6 +40,10 @@ Done so Far
 
 ###December 2, 3-5
 * continued playing with getting the t-shirt sizes to update, still needs more playing to work - Emma, Dalton, Hongya
+
+###December 3, 2-4
+* added status (withdrawn) which is activated when someone rejects a submission (or if a presenter pulls out). It's gray color scheme.
+* finished the rejectSubmission button with full functionality for a adviser/admin to reject a submission
 
 Specific Instances of Pair Programming
 =============================
@@ -81,3 +85,5 @@ Things to Show Off at Presentation
 * notice telling presenter to send the email that is about to be generated
 * new check that allows presenter to submit a submission even if someone is using a umn email (instead of morris.umn.edu), including warning the presenter that there is a non-morris but UofM email address
 * reject submission button that currently sends emails to presenters (upon asking) and admins
+* reject button also activates local array to change status automatically
+* new status! Withdrawn
