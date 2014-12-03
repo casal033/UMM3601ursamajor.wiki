@@ -4,15 +4,15 @@ Meeting Times
 ====================
 - Tuesday (12/2/14): lab time, 3-5 (Hongya, Dalton, Emma, Otto was unavailable)
 - Wednesday (12/3/14): 2-4 (Dalton, Emma, Otto, Hongya coming at 3)
-- Thursday (12/4/14): lab time
+- Thursday (12/4/14): lab time, 12:30-2
 - Friday (12/5/14): lab time
-- Saturday (12/6/14):
+- Saturday (12/6/14): 11:30-2
 - Sunday (12/7/14):
 - Monday (12/8/14): lab time
 - Tuesday (12/9/14): lab time
 - Wednesday (12/10/14):
 
-Numeros Unos storiesfix error with logging in (unable to logout with non-morris email) - ? jbs
+Numeros Unos stories
 ====================
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
@@ -22,8 +22,10 @@ Numeros Unos storiesfix error with logging in (unable to logout with non-morris 
   * ~~add withdrawn status~~ - 3 jbs Dalton, Otto, Emma (not actually 3 jbs, more like 1.5)
 * ~~edit functionality of approve submission~~
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton and Emma and Otto and Hongya (12/3/14)
+* ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
+  * add in adviser spaces for subform editor
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
-* adding a space for 2 additional advisers (might not be our story) - 5 jbs
+  *  get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
 * fix error with logging in ? (unable to logout with non-morris email) - ? jbs
 
@@ -44,6 +46,7 @@ Done so Far
 ###December 3, 2-4
 * added status (withdrawn) which is activated when someone rejects a submission (or if a presenter pulls out). It's gray color scheme.
 * finished the rejectSubmission button with full functionality for a adviser/admin to reject a submission
+* added two more advisers spaces in the subform, submissions / seed, schemas, sublist, and fixed filters and other functions in sublist.controller.js
 
 Specific Instances of Pair Programming
 =============================
@@ -51,6 +54,7 @@ Specific Instances of Pair Programming
 * Emma and Hongya worked on making an adviser rejection button, and began putting in functionality for the function. Decided that it would be necessary to make some type of status (possibly doesn't have to be a status as long as it would look like a status change or would be very obvious that the submission was rejected) (12/2/14)
 * Dalton, Hongya, and Emma worked on playing with t-shirt functions; kept getting a 404 error, and agreed that perhaps Mitch might be able to give us some insight into what we're missing in the function (12/2/14)
 * Dalton, Emma, Otto, Hongya worked on finishing the rejectSubmission button and added the withdrawn status (12/3/14)
+* Dalton and Emma worked on adding two more adviser spots in the subform and then correspondingly edited it to take them in on sublist (12/3/14)
 
 Communications with Customer
 ============================
@@ -64,6 +68,9 @@ Communications with Customer
     * The option to choose to approve instead (in case adviser changes mind or it was an accident)
   * Auto-send should be necessary when a presenter submits a presentation
   * Prioritizing of other baby stories for when we finish main stories (now typed in priority order on the main iteration page)
+* Dalton, Otto, Emma emailed Elena and Stephanie with a question (12/3/14)
+  * Asked if any adviser should be able to approve a submission or what dealing with that should be.
+  * Answered that only the first adviser listed (primary adviser) should be able to approve/reject submissions
 
 Testing
 =======
@@ -88,3 +95,5 @@ Things to Show Off at Presentation
 * reject submission button that currently sends emails to presenters (upon asking) and admins
 * reject button also activates local array to change status automatically
 * new status! Withdrawn
+* 2 coAdviser spots on subform and recognizes them on sublist
+* only primary adviser can reject/approve submissions
