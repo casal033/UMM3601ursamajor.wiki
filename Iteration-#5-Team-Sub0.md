@@ -84,6 +84,8 @@
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
   * Customer said they thought this is the best way to handle comments that are carried over since location in an abstract may no longer make sense and comment may no longer be relevant to the new abstract.
+  * Finished on 12/02. Did some testing, but needs to be done more. Tests should be written up for it.
+    * There can be an issue if the browser blocks pop-ups.
 
 - __Story__:  Hide who made a comment from presenters, co-presenters and advisers.
   * Estimate:  1 unit
@@ -99,6 +101,7 @@
   * Seems to be complete as of 12/02.
     * Needs to be THOROUGHLY tested.
     * Also, need to finish removing manual replacing of comments from patches in various locations.
+  * Finished removing manual replacing of comments from the rest of the patch locations. 12/02. Comments are no longer being erased as desired.
 
 - __Total Weight of Stories Shooting for__:  10 units
 - __Total Weights of Stories for Sub0__:  11 units
@@ -162,10 +165,12 @@
   * Joe and Jacob on refresh after resubmission approval.
   * Jacob and Joe on prototyping a new view for comments.
   * Mitch and Jacob on patch comments bug.
+  * Mitch, Jacob and Joe on bug with pop-ups as well as finishing up patch bug story.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
   * Jacob, Peter, Mitch, Joe on planning out and estimating stories.
   * Jacob and Joe meeting with Elena to confirm stories.
+  * Everyone planning out the new commenting view!
 
 
 
@@ -242,3 +247,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * No luck on a good idea yet.
 - Started experimenting with seeing how our website works on mobile.
   * Part of styling.
+- Did the story where old comments display on their original submissions when shown in context.
+- Finished up patch bug story by removing manual adding of comments from patch's.
+
+####12-4
