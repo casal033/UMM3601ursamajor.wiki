@@ -25,7 +25,7 @@ Numeros Unos storiesfix error with logging in (unable to logout with non-morris 
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
 * adding a space for 2 additional advisers (might not be our story) - 5 jbs
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
-* fix error with logging in (unable to logout with non-morris email) - ? jbs
+* fix error with logging in ? (unable to logout with non-morris email) - ? jbs
 
 Done so Far
 ===========
