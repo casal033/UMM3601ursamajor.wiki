@@ -5,7 +5,7 @@ Las historias de los Numeros Unos
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton (12/2/14)
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
-* ~~finish functionality of rejectSubmission button~~ Dalton and Emma and Otto and Hongya (12/3/14)
+* ~~finish functionality of rejectSubmission button~~ Dalton, Emma, Otto, and Hongya (12/3/14)
   * ~~add withdrawn status~~ - 3 jbs Dalton, Otto, Emma (not actually 3 jbs, more like 1.5)
 * ~~edit functionality of approve submission~~
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
