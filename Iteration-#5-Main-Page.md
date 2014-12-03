@@ -17,15 +17,11 @@ Team Sub0 stories
 * __These stories are out of date. See our personal wiki for our actual stories and progress. 12/03.__
 * Commenting
   * new page for commenting entirely (new route) / do we want comments on sides?
-    * Decided we're going to make div instead of full page. 12/03
   * embed comments or show all at once
-    * Decided all at once, not embeded. 12/03
   * permissions on comments, private v. more public
   * anonymous to presenters, copresenters, advisers, etc/ability to decide who sees them
   * ability to resolve comments or declare as handled
-    * Request Mitch to update schema to add this ability. 12/03
   * hover over comments?
-    * No embedded so no hover. 12/03
 * resubmission is approved, auto-refresh
 * look into assigning multiple review groups at once
 * resubmit based on certain statuses
