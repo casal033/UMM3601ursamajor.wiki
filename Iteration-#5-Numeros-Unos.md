@@ -12,7 +12,7 @@ Meeting Times
 - Tuesday (12/9/14): lab time
 - Wednesday (12/10/14):
 
-Numeros Unos stories
+Numeros Unos storiesfix error with logging in (unable to logout with non-morris email) - ? jbs
 ====================
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
