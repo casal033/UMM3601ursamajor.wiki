@@ -15,10 +15,9 @@ Las historias de los Numeros Unos
 Team Sub0 stories
 =================
 * Commenting
-  * new page for commenting entirely (new route)
+  * new page for commenting entirely (new route) / do we want comments on sides?
     * Decided we're going to make div instead of full page. 12/03
   * embed comments or show all at once
-  * do we want comments on sides?
   * permissions on comments, private v. more public
   * anonymous to presenters, copresenters, advisers, etc/ability to decide who sees them
   * ability to resolve comments or declare as handled
