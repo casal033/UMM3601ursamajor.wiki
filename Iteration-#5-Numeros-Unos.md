@@ -3,7 +3,7 @@ NOTICE: I've gone through and edited the wiki more formally, ready for us to do 
 Meeting Times
 ====================
 - Tuesday (12/2/14): lab time, 3-5 (Hongya, Dalton, Emma, Otto was unavailable)
-- Wednesday (12/3/14): 2-4 (Dalton, Emma, Hongya coming at 3)
+- Wednesday (12/3/14): 2-4 (Dalton, Emma, Otto, Hongya coming at 3)
 - Thursday (12/4/14): lab time
 - Friday (12/5/14): lab time
 - Saturday (12/6/14):
