@@ -14,6 +14,7 @@ Las historias de los Numeros Unos
 
 Team Sub0 stories
 =================
+* __These stories are out of date. See our personal wiki for our actual stories and progress. 12/03.__
 * Commenting
   * new page for commenting entirely (new route) / do we want comments on sides?
     * Decided we're going to make div instead of full page. 12/03
