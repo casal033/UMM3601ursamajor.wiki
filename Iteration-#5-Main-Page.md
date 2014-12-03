@@ -14,20 +14,21 @@ Las historias de los Numeros Unos
 
 Team Sub0 stories
 =================
-* new page for commenting entirely (new route)
-  * Decided we're going to make div instead of full page. 12/03
-* embed comments or show all at once
-* do we want comments on sides?
-* permissions on comments, private v. more public
-* anonymous to presenters, copresenters, advisers, etc/ability to decide who sees them
-* ability to comment on anything
+* Commenting
+  * new page for commenting entirely (new route)
+    * Decided we're going to make div instead of full page. 12/03
+  * embed comments or show all at once
+  * do we want comments on sides?
+  * permissions on comments, private v. more public
+  * anonymous to presenters, copresenters, advisers, etc/ability to decide who sees them
+  * ability to resolve comments or declare as handled
+  * ability to comment on anything
+  * hover over comments?
 * resubmission is approved, auto-refresh
-* ability to resolve comments or declare as handled
 * look into assigning multiple review groups at once
 * resubmit based on certain statuses
 * new switch to turn on or off ability to flag a submission
 * ability for a presenter to continue to edit an unapproved re-submission
-* hover over comments?
 
 Team 00111100 00110011 Stories
 ===============
