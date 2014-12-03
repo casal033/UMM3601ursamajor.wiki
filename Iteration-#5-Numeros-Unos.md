@@ -1,5 +1,3 @@
-NOTICE: I've gone through and edited the wiki more formally, ready for us to do the best job at communication, preparation, and tracking this iteration as possible! Please do not completely get rid of sections or pieces, but feel free to edit and add!
-
 Meeting Times
 ====================
 - Tuesday (12/2/14): lab time, 3-5 (Hongya, Dalton, Emma, Otto was unavailable)
