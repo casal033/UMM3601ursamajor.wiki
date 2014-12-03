@@ -22,6 +22,7 @@ Team Sub0 stories
   * permissions on comments, private v. more public
   * anonymous to presenters, copresenters, advisers, etc/ability to decide who sees them
   * ability to resolve comments or declare as handled
+    * Request Mitch to update schema to add this ability.
   * ability to comment on anything
   * hover over comments?
 * resubmission is approved, auto-refresh
