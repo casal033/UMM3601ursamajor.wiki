@@ -15,6 +15,7 @@ Las historias de los Numeros Unos
 Team Sub0 stories
 =================
 * new page for commenting entirely (new route)
+  * Decided we're going to make div inside of submission page instead of full page. 12/03
 * embed comments or show all at once
 * do we want comments on sides?
 * permissions on comments, private v. more public
