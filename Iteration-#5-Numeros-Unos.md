@@ -20,7 +20,9 @@ Numeros Unos stories
 * ~~reject button in addition to approve button for adviser approval - 1 jbs~~ Emma && Hongya (12/2/14)
 * finish functionality of rejectSubmission button
   * adding chairs' emails to the email sending - 2 jbs
-  * adding in the changing of the status (or status-like thing) - 2jbs
+  * add withdrawn status - 3 jbs
+* edit functionality of approve submission
+  * change rejection from true to false and change accepted from false to true - 1 jb
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
 * adding a space for 2 additional advisers (might not be our story) - 5 jbs
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
