@@ -22,6 +22,7 @@ Numeros Unos stories
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
 * ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
   * add in adviser spaces for subform editor
+  * bug in resubmission for advisers
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
   *  get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
