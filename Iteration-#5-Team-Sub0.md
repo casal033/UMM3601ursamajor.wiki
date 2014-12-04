@@ -80,6 +80,8 @@
 - __Story__:  New Page for Commenting.
   * Estimate:  4.5 units
   * At the time of this story's inception, we are not sure if this means a new, nicer view in the details page, a new view altogether in the submission list page, or a new route altogether. We will like be doing something with a new view in the submission list page.
+  * On 12/03, we planned out the new view. We decided to keep the comments on the details page since it already shows any information that would need to be commented on. The new view is going to involve having the commenting system on the side of the page so that it is more in-line with Google Docs Comments as the customer originally desired.
+  * We will want to update one submission in the seed to have a bunch of comments for the demo. Also, have resubmissions with comments on the old versions.
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
@@ -115,6 +117,11 @@
   * Some tests were written for the filter functions.
   * Wrote automated test for converting sponsors array during resubmission in the subform controller.
   * Travis-CI is working again. 12/01
+  * Wrote a test template for team 10.
+    * Status editor stuff.
+  * Wrote mock authentication service so you can simulate being a user in tests.
+  * Wrote tests for SEVERAL more functions in the sublist controller.
+  * Wrote tests for resubmission functions in sublist.
 
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
@@ -122,7 +129,9 @@
 - __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
     * _Elena stressed this as being as important as a story!!!_
+    * Commented and organized code on subform. 12/03.
   * Getting rid of our picture on the site!
+    * Removed on 12/04.
   * Make the website look good throughout. Lots of stylizing here. Fixing little issues.
     * May want to have an "outsider" test for this.
     * We are experimenting with how it looks on various mobile platforms since that is a possibility for what students may use. 12/02
@@ -132,6 +141,9 @@
   * Wrote some automated tests as a proof of concept.
     * See testing above.
   * Experimenting with mobile for styling.
+  * Wrote test framwork/example for team 10.
+  * Fixed bugs from pushes from both other teams.
+  * Answered other team's questions for most of a class.
 
 
 ### Out of Scope
@@ -252,7 +264,17 @@ Find another submission that you can log into with the appropriate presenter. Fl
 
 ####12-4
 - Plan for displaying comments.
-  * Comments bubbles beside abstract.
+  * Comments "bubbles" beside abstract.
   * Main buttons.
     * When comment bubble is selected, then can choose which action to use.
-
+  * More like Google Comments.
+- Wrote template test for team 10.
+  * Status editor stuff.
+- Wrote mock authentication service so you can simulate being a user in tests.
+- Wrote tests for SEVERAL more functions in the sublist controller.
+- Wrote tests for resubmission functions in sublist.
+- Commented and organized code on subform controller.
+- Fixed pushed bugs from other groups.
+- Added glyphicons to various buttons so they are more intuitive.
+- Started implementing the new comment view.
+- Styled some stuff on status editor.
