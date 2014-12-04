@@ -178,11 +178,20 @@
   * Jacob and Joe on prototyping a new view for comments.
   * Mitch and Jacob on patch comments bug.
   * Mitch, Jacob and Joe on bug with pop-ups as well as finishing up patch bug story.
+  * Jacob and Joe on cleaning up code for subform.
+  * Joe and Mitch on the new commenting view.
+  * Peter and Joe on fixing other groups bugs that were pushed.
+- Currently, we are probably sitting at right around 90% pair programming.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
   * Jacob, Peter, Mitch, Joe on planning out and estimating stories.
   * Jacob and Joe meeting with Elena to confirm stories.
   * Everyone planning out the new commenting view!
+  * Jacob and Emma on the adding of co-advisers.
+  * Savannah, Joe and Jacob of modifying and cleaning code.
+  * Peter and Jacob on styling.
+  * Peter and both other groups on styling.
+  * Joe and team 10 on testing.
 
 
 
@@ -278,3 +287,4 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Added glyphicons to various buttons so they are more intuitive.
 - Started implementing the new comment view.
 - Styled some stuff on status editor.
+- Cleaned code in role change.
