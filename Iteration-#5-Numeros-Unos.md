@@ -21,7 +21,7 @@ Numeros Unos stories
 * ~~edit functionality of approve submission~~
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
 * ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
-  * add in adviser spaces for subform editor
+  * ~~add in adviser spaces for subform editor~~ Otto and Emma (12/4/14)
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
   *  get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
@@ -72,6 +72,11 @@ Communications with Customer
 
 Testing
 =======
+* To test that the check in the submission form is for umn.edu, go to the homepage, login, and create a submission. Attempt to create submission with non umn.edu emails or without valid emails, will not let you submit the submission. Now try with all the emails as umn.edu and it will work. (12/4/14)
+* This test is very similar to the above, just enter an email that has umn.edu, but not the morris part and the warning will pop up. The email will pop up and the submission will still be sent, but the person with the non-morris email will not be able login to URSA-Major.
+* To test the reject button, login as an admin. This will allow you to change the status of any given submission to the status "Awaiting Adviser Approval" then click on the submission and hit the reject button
+
+
 
 Estimates
 =========
