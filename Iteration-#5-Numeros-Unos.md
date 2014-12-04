@@ -46,6 +46,9 @@ Done so Far
 * finished the rejectSubmission button with full functionality for a adviser/admin to reject a submission
 * added two more advisers spaces in the subform, submissions / seed, schemas, sublist, and fixed filters and other functions in sublist.controller.js
 
+###December 4, Lab Time
+* Added manual tests for everything implemented up to this point (Dalton and Hongya)
+
 Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
