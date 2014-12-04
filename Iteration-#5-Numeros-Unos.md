@@ -110,3 +110,4 @@ Things to Show Off at Presentation
 * new status! Withdrawn
 * 2 coAdviser spots on subform and recognizes them on sublist
 * only primary adviser can reject/approve submissions
+* you can edit the titles of the subform in the subform editor
