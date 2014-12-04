@@ -22,8 +22,8 @@ Numeros Unos stories
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
 * ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
   * ~~add in adviser spaces for subform editor~~ Otto and Emma (12/4/14)
-* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab - 5-7 jbs
-  *  get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb
+* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab, but still needs more pondering and time; can't figure out routing issue/what's going on - 5-7 jbs
+  *  ~~get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb~~ Emma (12/4/14)
 * look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
 * fix error with logging in ? (unable to logout with non-morris email) - ? jbs
 
@@ -53,6 +53,7 @@ Done so Far
 * Fixed piece in sublist controller so that when someone rejects and accepts with the button, it will automatically update the comment, instead of keeping it the same (Otto and Emma)
 * Wrote a manual test for the coadvisers in the subform editor (Emma)
 * Started writing some automated unit tests, YAY! (Dalton and Hongya)
+* Took t-shirt out of submission schema (Emma)
 
 Specific Instances of Pair Programming
 =============================
