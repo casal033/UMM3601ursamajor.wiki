@@ -122,6 +122,7 @@
   * Wrote mock authentication service so you can simulate being a user in tests.
   * Wrote tests for SEVERAL more functions in the sublist controller.
   * Wrote tests for resubmission functions in sublist.
+  * Wrote tests for the check email functions in subform.
 
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
@@ -181,6 +182,7 @@
   * Jacob and Joe on cleaning up code for subform.
   * Joe and Mitch on the new commenting view.
   * Peter and Joe on fixing other groups bugs that were pushed.
+  * Jacob and Peter on writing tests.
 - Currently, we are probably sitting at right around 90% pair programming.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
@@ -192,6 +194,7 @@
   * Peter and Jacob on styling.
   * Peter and both other groups on styling.
   * Joe and team 10 on testing.
+    * Also on issues with buttons.
 
 
 
@@ -288,3 +291,4 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Started implementing the new comment view.
 - Styled some stuff on status editor.
 - Cleaned code in role change.
+- Wrote tests for the check email functions in subform.
