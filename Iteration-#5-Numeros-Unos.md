@@ -52,6 +52,7 @@ Done so Far
 * Commented out t-shirt information in the subform editor (Otto and Emma)
 * Fixed piece in sublist controller so that when someone rejects and accepts with the button, it will automatically update the comment, instead of keeping it the same (Otto and Emma)
 * Wrote a manual test for the coadvisers in the subform editor (Emma)
+* Started writing some automated unit tests, YAY! (Dalton and Hongya)
 
 Specific Instances of Pair Programming
 =============================
@@ -60,7 +61,7 @@ Specific Instances of Pair Programming
 * Dalton, Hongya, and Emma worked on playing with t-shirt functions; kept getting a 404 error, and agreed that perhaps Mitch might be able to give us some insight into what we're missing in the function (12/2/14)
 * Dalton, Emma, Otto, Hongya worked on finishing the rejectSubmission button and added the withdrawn status (12/3/14)
 * Dalton and Emma worked on adding two more adviser spots in the subform and then correspondingly edited it to take them in on sublist (12/3/14)
-* Hongya and Dalton updated the manual testing on the wiki. (12/4/14)
+* Hongya and Dalton updated the manual testing on the wiki and then started writing automated unit tests (12/4/14)
 * Otto and Emma worked on finishing up the reject button bugs and the coadviser bugs (12/4/14)
 
 Communications with Customer
