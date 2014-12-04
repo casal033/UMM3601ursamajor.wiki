@@ -292,3 +292,4 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Styled some stuff on status editor.
 - Cleaned code in role change.
 - Wrote tests for the check email functions in subform.
+- Deal with Numero Unos issue with T-shirt and database.
