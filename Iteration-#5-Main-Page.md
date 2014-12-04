@@ -38,9 +38,10 @@ Team 00111100 00110011 Stories
 * Filter submissions based on votes - 4 jelly beans
 * Link to details page included in email to presenter(s) upon status change - 2 jelly beans
 * Give option (& Notification/Instruction?) for adviser to be cc'd in emails - 3 jelly beans
-* Limit color change options - 3 jelly beans
+* ~~Limit color change options - 3 jelly beans~~
 * ~~Change 'status title' label - 1 jelly bean~~
 * ~~Sorted statuses based on priority - 2 jelly beans~~
+* ~~Added title to subject in emails upon status change - 1.5 jelly beans~~
 
 General stories (typed in order of priority to customers)
 =========================================================
