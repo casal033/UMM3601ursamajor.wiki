@@ -70,6 +70,8 @@ Specific Instances of Pair Programming
 * Dalton and Emma worked on adding two more adviser spots in the subform and then correspondingly edited it to take them in on sublist (12/3/14)
 * Hongya and Dalton updated the manual testing on the wiki and then started writing automated unit tests (12/4/14)
 * Otto and Emma worked on finishing up the reject button bugs and the coadviser bugs (12/4/14)
+* Hongya, Dalton, Emma worked on making the feature presentation filter and showing the feature presentation on the details view (12/4/14)
+* Otto and Emma worked on a test that we eventually gave up :( (12/5/14)
 
 Communications with Customer
 ============================
