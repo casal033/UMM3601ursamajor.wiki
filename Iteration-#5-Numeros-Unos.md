@@ -24,8 +24,6 @@ Numeros Unos stories
   * ~~add in adviser spaces for subform editor~~ Otto and Emma (12/4/14)
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab, but still needs more pondering and time; can't figure out routing issue/what's going on - 5-7 jbs
   *  ~~get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb~~ Emma (12/4/14)
-* look into auto-sending of emails (Otto has been doing some initial research into this and thinks it might not actually be as simple as it may seem) - 4 jbs ?
-* fix error with logging in ? (unable to logout with non-morris email) - ? jbs
 
 Done so Far
 ===========
@@ -54,6 +52,14 @@ Done so Far
 * Wrote a manual test for the coadvisers in the subform editor (Emma)
 * Started writing some automated unit tests, YAY! (Dalton and Hongya)
 * Took t-shirt out of submission schema (Emma)
+
+###December 4, 1-2
+* Worked on adding a search for feature presentations (Emma, Dalton, Hongya)
+* Added function that will show on the details page whether a submission is interested in being a feature presentation or not (Emma, Dalton, Hongya)
+
+###December 5, Lab Time
+* Worked a little more on a test before realizing the test was more elaborate than we thought (we eventually thought it wasn't worth our time) (Otto, Emma)
+* Worked on end-to-end testing (Dalton)
 
 Specific Instances of Pair Programming
 =============================
