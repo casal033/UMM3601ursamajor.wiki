@@ -82,12 +82,16 @@
   * At the time of this story's inception, we are not sure if this means a new, nicer view in the details page, a new view altogether in the submission list page, or a new route altogether. We will like be doing something with a new view in the submission list page.
   * On 12/03, we planned out the new view. We decided to keep the comments on the details page since it already shows any information that would need to be commented on. The new view is going to involve having the commenting system on the side of the page so that it is more in-line with Google Docs Comments as the customer originally desired.
   * We will want to update one submission in the seed to have a bunch of comments for the demo. Also, have resubmissions with comments on the old versions.
+  * The bulk of it has been completed as of 12-04.
+    * Need to update context button to details.
+    * Style it more and test it. (Re-word the existing manual tests).
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
   * Customer said they thought this is the best way to handle comments that are carried over since location in an abstract may no longer make sense and comment may no longer be relevant to the new abstract.
   * Finished on 12/02. Did some testing, but needs to be done more. Tests should be written up for it.
     * There can be an issue if the browser blocks pop-ups.
+      * Doing some work with modals to prevent this issue from occurring.
 
 - __Story__:  Hide who made a comment from presenters, co-presenters and advisers.
   * Estimate:  1 unit
@@ -117,12 +121,7 @@
   * Some tests were written for the filter functions.
   * Wrote automated test for converting sponsors array during resubmission in the subform controller.
   * Travis-CI is working again. 12/01
-  * Wrote a test template for team 10.
-    * Status editor stuff.
-  * Wrote mock authentication service so you can simulate being a user in tests.
-  * Wrote tests for SEVERAL more functions in the sublist controller.
-  * Wrote tests for resubmission functions in sublist.
-  * Wrote tests for the check email functions in subform.
+  * See Testing for other automated tests and manual tests.
 
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
@@ -136,6 +135,7 @@
   * Make the website look good throughout. Lots of stylizing here. Fixing little issues.
     * May want to have an "outsider" test for this.
     * We are experimenting with how it looks on various mobile platforms since that is a possibility for what students may use. 12/02
+    * Working with Team 10 on replacing confirmation pop-ups with modals. Helps avoid issues with pop-up blockers. -12/04
 
 - __Additional Work Done__: 
   * At the start of the iteration, we got Socket-IO working for automated testing purposes.
@@ -145,6 +145,7 @@
   * Wrote test framwork/example for team 10.
   * Fixed bugs from pushes from both other teams.
   * Answered other team's questions for most of a class.
+  * Worked on Modals with Team 10 to replace confirmation windows.
 
 
 ### Out of Scope
@@ -207,9 +208,14 @@
 
 - __Automated Tests Written__:
 - _Note_: We will likely forget to update this with all the automatic tests we write.
-
 - Tests for filter functions in sublist controller.
 - Test for sponsor array modifier function used during resubmission in the subfrom controller.
+- Wrote a test template for team 10.
+  * Status editor stuff.
+- Wrote mock authentication service so you can simulate being a user in tests.
+- Wrote tests for SEVERAL more functions in the sublist controller.
+- Wrote tests for resubmission functions in sublist.
+- Wrote tests for the check email functions in subform.
 
 
 - __Manual Tests__:
@@ -289,7 +295,16 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Fixed pushed bugs from other groups.
 - Added glyphicons to various buttons so they are more intuitive.
 - Started implementing the new comment view.
+  * Bulk of it is implemented. Need to change the details/show in context view.
+  * Need to make it look nicer.
 - Styled some stuff on status editor.
 - Cleaned code in role change.
 - Wrote tests for the check email functions in subform.
 - Deal with Numero Unos issue with T-shirt and database.
+- Wrote a bunch more tests. See tests for details.
+- Worked with team 10 on implementing modals for confirmations instead of confirmation windows.
+- Heroku was deployed to today.
+
+####12-7
+- Re-working the resubmission buttons and how they appear.
+- Continuing on the view for comments.
