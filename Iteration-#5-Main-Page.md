@@ -50,8 +50,8 @@ General stories (typed in order of priority to customers)
 * ~~allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions~~
 * abstract book/exporting submission/comments?
 * asking customers about separate tabs for review groups instead of drop down searching
-* new drop downs based on 
-  * feature presentation
+* new drop downs based on:
+  * ~~feature presentation~~
   * re-submission flagged
   * pending re-submissions
 * Ability to assign review groups to multiple submissions at once.
