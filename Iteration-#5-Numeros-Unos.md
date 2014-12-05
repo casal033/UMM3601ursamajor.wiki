@@ -59,7 +59,7 @@ Done so Far
 
 ###December 5, Lab Time
 * Worked a little more on a test before realizing the test was more elaborate than we thought (we eventually thought it wasn't worth our time) (Otto, Emma)
-* Worked on end-to-end testing (Dalton)
+* Worked on end-to-end testing, mainly research (Dalton)
 
 Specific Instances of Pair Programming
 =============================
