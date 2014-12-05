@@ -1,6 +1,7 @@
 Done ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 Las historias de los Numeros Unos
 =================================
+* __These stories are out of date. See our personal wiki for our actual stories and progress.__
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning if there isn't a morris email but let person continue - 1.5 jbs~~ Emma && Hongya (12/2/14)
 * ~~warning for presenter to submit email or else the adviser won't get a notification to approve the submission - 1 jbs~~ Otto && Dalton (12/2/14)
