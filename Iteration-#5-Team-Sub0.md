@@ -85,6 +85,8 @@
   * The bulk of it has been completed as of 12-04.
     * Need to update context button to details.
     * Style it more and test it. (Re-word the existing manual tests).
+  * Context button updated and styled. 12/05.
+    * Just needs manual tests and work from the other stories.
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
@@ -96,11 +98,13 @@
 - __Story__:  Hide who made a comment from presenters, co-presenters and advisers.
   * Estimate:  1 unit
   * Might want to wait on doing this until advisers have been updated by the other group (Numero Uno).
+  * In a position where we can do this now. 12/05.
 
 - __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
   * Estimate:  1 unit
   * Completed as of 12/02.
     * Tested after completion. Will want to test again on Heroku.
+  * Tested on Heroku on 12/05. Works well.
 
 - __Story__:  Fix bug where comments must be replaced "manually" in a submission whenever the submission is patched.
   * Estimate:  2.5 units
@@ -121,10 +125,11 @@
   * Some tests were written for the filter functions.
   * Wrote automated test for converting sponsors array during resubmission in the subform controller.
   * Travis-CI is working again. 12/01
-  * See Testing for other automated tests and manual tests.
+  * See Testing for other automated tests and manual tests. Our group has written _several_.
 
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
+  * Main issue is how to handle advisers if change on resubmission.
 
 - __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
@@ -134,7 +139,9 @@
     * Removed on 12/04.
   * Make the website look good throughout. Lots of stylizing here. Fixing little issues.
     * May want to have an "outsider" test for this.
+      * Feedback from Jeremy: Thought it looked nice and intuitive. 12/05.
     * We are experimenting with how it looks on various mobile platforms since that is a possibility for what students may use. 12/02
+      * As of 12/05, it should be looking good for all views that aren't limited to admins.
     * Working with Team 10 on replacing confirmation pop-ups with modals. Helps avoid issues with pop-up blockers. -12/04
 
 - __Additional Work Done__: 
@@ -146,6 +153,8 @@
   * Fixed bugs from pushes from both other teams.
   * Answered other team's questions for most of a class.
   * Worked on Modals with Team 10 to replace confirmation windows.
+  * Random submission generator for testing.
+  * Fixed issue with T-Shirt pushing to database.
 
 
 ### Out of Scope
@@ -184,7 +193,9 @@
   * Joe and Mitch on the new commenting view.
   * Peter and Joe on fixing other groups bugs that were pushed.
   * Jacob and Peter on writing tests.
-- Currently, we are probably sitting at right around 90% pair programming.
+  * Jacob and Mags on Heroku and merge conflicts.
+  * Joe and Nic on Modal stuff.
+- Currently, we are probably sitting at right around 85% pair programming.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
   * Jacob, Peter, Mitch, Joe on planning out and estimating stories.
@@ -196,6 +207,7 @@
   * Peter and both other groups on styling.
   * Joe and team 10 on testing.
     * Also on issues with buttons.
+  * Jacob, Joe and Numero Unos on dropdowns for filtering.
 
 
 
@@ -308,3 +320,12 @@ Find another submission that you can log into with the appropriate presenter. Fl
 ####12-7
 - Re-working the resubmission buttons and how they appear.
 - Continuing on the view for comments.
+- Fixed ordering in subformeditor and added a missing notes field to the subform.
+- Styled to look good for standard user in mobile.
+- Styled comment system.
+- Fixed T-Shirt 'put'ting in the DB issue.
+- Made a button to randomly generate submissions for testing purposes.
+- Adding a loading gif to the sublist for lots of submissions.
+- Had a random user test the site on Heroku.
+  * Found a bug that had already been fixed but not deployed.
+- General cleaning of code.
