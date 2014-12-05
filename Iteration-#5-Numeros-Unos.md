@@ -122,3 +122,4 @@ Things to Show Off at Presentation
 * only primary adviser can reject/approve submissions
 * you can edit the titles of the subform in the subform editor
 * you can sort on the submission list page based on whether the submission is okay with being a feature presentation
+* you can search based on whether submissions are flagged for resubmissions or not
