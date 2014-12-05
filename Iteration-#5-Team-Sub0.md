@@ -87,6 +87,7 @@
     * Style it more and test it. (Re-word the existing manual tests).
   * Context button updated and styled. 12/05.
     * Just needs manual tests and work from the other stories.
+  * We have an issue with keeping track of indices even if they aren't highlighting abstracts.
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
