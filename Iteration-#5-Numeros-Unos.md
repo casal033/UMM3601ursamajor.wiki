@@ -113,3 +113,4 @@ Things to Show Off at Presentation
 * 2 coAdviser spots on subform and recognizes them on sublist
 * only primary adviser can reject/approve submissions
 * you can edit the titles of the subform in the subform editor
+* you can sort on the submission list page based on whether the submission is okay with being a feature presentation
