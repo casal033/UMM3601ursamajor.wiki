@@ -54,5 +54,6 @@ General stories (typed in order of priority to customers)
   * ~~feature presentation~~
   * ~~re-submission flagged~~
   * pending re-submissions
+    * use getResubmission(sub) function in sublist.controller.js as the boolean
 * Ability to assign review groups to multiple submissions at once.
 * timeline history (pretty useless, but more difficult to implement)
