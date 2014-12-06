@@ -1,4 +1,3 @@
-Done ![](http://www.home-air-purifier-expert.com/images/small-green-checkmark.gif)
 Las historias de los Numeros Unos
 =================================
 * __These stories are out of date. See our personal wiki for our actual stories and progress.__
@@ -35,14 +34,29 @@ Team Sub0 stories
 
 Team 00111100 00110011 Stories
 ===============
-* Reviewers being able to vote on status change - 6 jelly beans
-* Filter submissions based on votes - 4 jelly beans
+* ~~Change 'status title' label~~ - 1 jelly bean - Nic (12/1)
+* ~~Sorted statuses based on priority~~ - 3 jelly beans - Nic & Matt & Mark (12/2)
+* ~~Added title to subject in emails upon status change~~ - 1.5 jelly beans - Nic (12/2)
+* ~~Limit color change options~~ - 3 jelly beans - Mark & Nic (12/3)
+  * ~~Added the color template for pre-chosen colors~~ - 2 jelly beans - Mark & Nic (12/3)
+  * ~~Added snazzy check mark for color pick~~ - 1 jelly bean - Nic & Mags (12/5)
+  * ~~Fixed bug with changing status - 1 jelly bean~~ - Mark & Nic (12/3)
+  * ~~Changed the default status colors to make the color picker~~ - Nic & Mags (12/5)
+* ~~Option for the Adviser being CC'd optional~~ - Nic & Mags (12/4)
+  * ~~Wrote functions for gmail functions to check booleans~~ - 2 jelly beans
+  * ~~Added helper functions to select yes or no on being CC'd~~ - 1.5 jelly beans
+  * ~~Made a modal so the option would appear at once versus two separate modals~~ - 3 jelly beans
+* Reviewers being able to vote on status change - 6 jelly beans - WORK IN PROGRESS Matt & Mark (12/4)
+  * Filter submissions based on votes - 4 jelly beans
 * Link to details page included in email to presenter(s) upon status change - 2 jelly beans
-* ~~Give option (& Notification/Instruction?) for adviser to be cc'd in emails~~ - 3 jelly beans
-* ~~Limit color change options - 3 jelly beans~~
-* ~~Change 'status title' label - 1 jelly bean~~
-* ~~Sorted statuses based on priority - 2 jelly beans~~
-* ~~Added title to subject in emails upon status change - 1.5 jelly beans~~
+  * Not sure if this is a story to continue work on.
+* Added modals for: - 6 jelly beans - Nic & Mags & Joe (12/5)
+  * ~~Adding status~~ (12/4)
+  * ~~Deleting status~~(12/4)
+  * ~~Updating statuses~~ (12/5)
+  * ~~Flagging for re-submission~~ (12/5)
+  * ~~Warning on conflict of statuses~~ (12/5)
+    * ~~Fixed warning so that it only displays if there is a conflict.~~ (12/5)
 
 General stories (typed in order of priority to customers)
 =========================================================
