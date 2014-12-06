@@ -2,9 +2,9 @@ Meeting Times
 ====================
 - Tuesday (12/2/14): lab time, 3-5 (Hongya, Dalton, Emma, Otto was unavailable)
 - Wednesday (12/3/14): 2-4 (Dalton, Emma, Otto, Hongya coming at 3)
-- Thursday (12/4/14): lab time, 12:30-2
+- Thursday (12/4/14): lab time, 12:30-2 (Emma, Hongya, Dalton)
 - Friday (12/5/14): lab time
-- Saturday (12/6/14): 11:30-2
+- Saturday (12/6/14): 11:30-2 (Dalton, Emma, Otto)
 - Sunday (12/7/14):
 - Monday (12/8/14): lab time
 - Tuesday (12/9/14): lab time
@@ -61,6 +61,9 @@ Done so Far
 * Worked a little more on a test before realizing the test was more elaborate than we thought (we eventually thought it wasn't worth our time) (Otto, Emma)
 * Worked on end-to-end testing, mainly research (Dalton)
 
+###December 6, 11:45-2:00
+* Worked on adding a place for assigning rooms, including a text area and a button (Emma, Dalton, Otto)
+
 Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
@@ -72,6 +75,7 @@ Specific Instances of Pair Programming
 * Otto and Emma worked on finishing up the reject button bugs and the coadviser bugs (12/4/14)
 * Hongya, Dalton, Emma worked on making the feature presentation filter and showing the feature presentation on the details view (12/4/14)
 * Otto and Emma worked on a test that we eventually gave up :( (12/5/14)
+* Otto, Emma, Dalton worked on adding the place for room assignments (12/6/14)
 
 Communications with Customer
 ============================
