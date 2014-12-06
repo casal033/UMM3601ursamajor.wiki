@@ -62,7 +62,7 @@ Done so Far
 * Worked on end-to-end testing, mainly research (Dalton)
 
 ###December 6, 11:45-2:00
-* Worked on adding a place for assigning rooms, including a text area and a button (Emma, Dalton, Otto)
+* Added a place for assigning rooms, including a text area and a button (Emma, Dalton, Otto)
 
 Specific Instances of Pair Programming
 =============================
@@ -127,3 +127,4 @@ Things to Show Off at Presentation
 * you can edit the titles of the subform in the subform editor
 * you can sort on the submission list page based on whether the submission is okay with being a feature presentation
 * you can search based on whether submissions are flagged for resubmissions or not
+* you can add and edit the room assignment
