@@ -55,6 +55,6 @@ General stories (typed in order of priority to customers)
   * ~~feature presentation~~
   * ~~re-submission flagged~~
   * ~~pending re-submissions~~
-    * Fixed resubmit approval button so review groups and room assignments are saved.
+    * ~~Fix resubmit approval button so review groups and room assignments are saved.~~
 * Ability to assign review groups to multiple submissions at once.
 * timeline history (pretty useless, but more difficult to implement)
