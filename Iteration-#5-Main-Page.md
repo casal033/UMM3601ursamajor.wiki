@@ -54,7 +54,7 @@ General stories (typed in order of priority to customers)
 * new drop downs based on:
   * ~~feature presentation~~
   * ~~re-submission flagged~~
-  * pending re-submissions
-    * use getResubmission(sub) function in sublist.controller.js as the boolean
+  * ~~pending re-submissions~~
+    * Fixed resubmit approval button so review groups and room assignments are saved.
 * Ability to assign review groups to multiple submissions at once.
 * timeline history (pretty useless, but more difficult to implement)
