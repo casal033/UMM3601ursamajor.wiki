@@ -38,7 +38,7 @@ Team 00111100 00110011 Stories
 * Reviewers being able to vote on status change - 6 jelly beans
 * Filter submissions based on votes - 4 jelly beans
 * Link to details page included in email to presenter(s) upon status change - 2 jelly beans
-* Give option (& Notification/Instruction?) for adviser to be cc'd in emails - 3 jelly beans
+* ~~Give option (& Notification/Instruction?) for adviser to be cc'd in emails~~ - 3 jelly beans
 * ~~Limit color change options - 3 jelly beans~~
 * ~~Change 'status title' label - 1 jelly bean~~
 * ~~Sorted statuses based on priority - 2 jelly beans~~
