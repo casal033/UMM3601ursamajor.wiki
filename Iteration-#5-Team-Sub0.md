@@ -100,6 +100,9 @@
   * Estimate:  1 unit
   * Might want to wait on doing this until advisers have been updated by the other group (Numero Uno).
   * In a position where we can do this now. 12/05.
+  * Completed as of 12/06.
+    * Tested on localhost, no issues. Should be tested more thoroughly on Heroku.
+    * Needs manual tests.
 
 - __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
   * Estimate:  1 unit
@@ -131,6 +134,8 @@
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
   * Main issue is how to handle advisers if change on resubmission.
+    * This is taken care of on 12/07.
+      * Want to give a warning if they are not in the default status, but they don't have adviser approval.
 
 - __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
@@ -156,6 +161,7 @@
   * Worked on Modals with Team 10 to replace confirmation windows.
   * Random submission generator for testing.
   * Fixed issue with T-Shirt pushing to database.
+  * Fixing other groups' broken styling.
 
 
 ### Out of Scope
@@ -229,6 +235,7 @@
 - Wrote tests for SEVERAL more functions in the sublist controller.
 - Wrote tests for resubmission functions in sublist.
 - Wrote tests for the check email functions in subform.
+- As of 12/07, all the tests (except Emma's old 2) have been written by us. There are 42 tests at the time of writing this.
 
 
 - __Manual Tests__:
@@ -330,3 +337,10 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Had a random user test the site on Heroku.
   * Found a bug that had already been fixed but not deployed.
 - General cleaning of code.
+- Did the story for hiding who made comments from users involved on a submission.
+- Fixed issue on how adviser approval is handled upon resubmission.
+- Fixed other group's issues with styling.
+
+####Heroku deployment.
+- Deployed to for testing every day since 12-04. 
+  * Mags has done most of this with some assistance from Jacob.
