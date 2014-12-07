@@ -134,8 +134,9 @@
 - __Handle Wiki Issues__: There are some issues on the wiki from the end of last ireation that we would also like to resolve this iteration.
   * One of these issues turned into a story that the customer would like done (Handling comments during resubmission).
   * Main issue is how to handle advisers if change on resubmission.
-    * This is taken care of on 12/07.
+    * This is taken care of on 12/06.
       * Want to give a warning if they are not in the default status, but they don't have adviser approval.
+        * Done. 12/07
 
 - __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
