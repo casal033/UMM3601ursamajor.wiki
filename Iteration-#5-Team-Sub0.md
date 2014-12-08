@@ -89,6 +89,7 @@
     * Just needs manual tests and work from the other stories.
   * We have an issue with keeping track of indices even if they aren't highlighting abstracts.
     * Fixed 12-07. THe story is now fully complete (unless we choose to modalize).
+  * Manual comments added for the last issue. Rest is tested through old (updated) manual tests. 12/08.
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
@@ -96,6 +97,7 @@
   * Finished on 12/02. Did some testing, but needs to be done more. Tests should be written up for it.
     * There can be an issue if the browser blocks pop-ups.
       * Doing some work with modals to prevent this issue from occurring.
+  * Manual test written for the story. 12/08
 
 - __Story__:  Hide who made a comment from presenters, co-presenters and advisers.
   * Estimate:  1 unit
@@ -104,12 +106,14 @@
   * Completed as of 12/06.
     * Tested on localhost, no issues. Should be tested more thoroughly on Heroku.
     * Needs manual tests.
+  * Manual test written. 12/08
 
 - __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
   * Estimate:  1 unit
   * Completed as of 12/02.
     * Tested after completion. Will want to test again on Heroku.
   * Tested on Heroku on 12/05. Works well.
+  * Still works on Heroku. 12/08.
 
 - __Story__:  Fix bug where comments must be replaced "manually" in a submission whenever the submission is patched.
   * Estimate:  2.5 units
@@ -139,6 +143,7 @@
     * This is taken care of on 12/06.
       * Want to give a warning if they are not in the default status, but they don't have adviser approval.
         * Done. 12/07
+    * Manual test written since this bug led to new functionality. Part of resubmission's tests.
 
 - __Clean-Up__:  This involves a variety of tasks revolving around making sure the project is ready to be taken out of our hands.
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
@@ -165,6 +170,10 @@
   * Random submission generator for testing.
   * Fixed issue with T-Shirt pushing to database.
   * Fixing other groups' broken styling.
+  * Seriously, we are fixing A LOT of other people's broken stuff.
+  * Modals for comments where applicable.
+  * Make buttons more flexible for resubmission.
+
 
 
 ### Out of Scope
@@ -205,7 +214,9 @@
   * Jacob and Peter on writing tests.
   * Jacob and Mags on Heroku and merge conflicts.
   * Joe and Nic on Modal stuff.
-- Currently, we are probably sitting at right around 85% pair programming.
+  * Mitch, Jacob, and Joe on anonymity with comments.
+  * Mitch and Jacob on writing, running, and debugging manual tests.
+- Currently, we are probably sitting at right around 80% pair programming.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
   * Jacob, Peter, Mitch, Joe on planning out and estimating stories.
@@ -218,6 +229,8 @@
   * Joe and team 10 on testing.
     * Also on issues with buttons.
   * Jacob, Joe and Numero Unos on dropdowns for filtering.
+  * Jacob, Peter, and Joe on styling.
+  * Jacob, Joe, Peter, Mitch on debugging from testing.
 
 
 
@@ -379,6 +392,11 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Fixed issue where a user could still see who made a comment by looking the details view.
 - Wrote more tests.
 - Styled more stuff.
+- Wrote up the necessary new manual tests for stuff we worked on.
+  * Ran on Heroku where possible.
+- Reimplemented the unflag button for admins.
+- Made a button for presenters to be brought to the place where they resubmit if submission is flagged.
+- Started implementing modals in comments where appropriate.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
