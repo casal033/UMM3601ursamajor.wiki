@@ -47,3 +47,31 @@ Iteration #3
 - Dalton G.
 - Mitch F.
 - Emma S.
+
+Iteration #4 and #5
+====================
+#### Group:
+"Team Sub0"
+-----------
+- Joseph
+- Jacob
+- Mitch
+- Savannah
+- Peter
+
+#### Group:
+"Team 00111100 00110011"
+------------------------
+- Matthew
+- Nic
+- Brandon
+- Mark
+- Maggie
+
+#### Group:
+"Team Numeros Unos"
+------------------------
+- Dalton
+- Emma
+- Otto
+- Hongya
