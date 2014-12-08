@@ -59,7 +59,6 @@ Iteration #4 and #5
 - Savannah
 - Peter
 
-#### Group:
 "Team 00111100 00110011"
 ------------------------
 - Matthew
@@ -68,7 +67,6 @@ Iteration #4 and #5
 - Mark
 - Maggie
 
-#### Group:
 "Team Numeros Unos"
 ------------------------
 - Dalton
