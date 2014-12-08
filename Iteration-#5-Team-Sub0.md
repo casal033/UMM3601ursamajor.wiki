@@ -88,6 +88,7 @@
   * Context button updated and styled. 12/05.
     * Just needs manual tests and work from the other stories.
   * We have an issue with keeping track of indices even if they aren't highlighting abstracts.
+    * Fixed 12-07. THe story is now fully complete (unless we choose to modalize).
 
 - __Story__:  Comments that are carried over to resubmission still show in context on submission they were made on.
   * Estimate:  2 units
@@ -116,6 +117,7 @@
     * Needs to be THOROUGHLY tested.
     * Also, need to finish removing manual replacing of comments from patches in various locations.
   * Finished removing manual replacing of comments from the rest of the patch locations. 12/02. Comments are no longer being erased as desired.
+  * Automatically manually checked through other stories.
 
 - __Total Weight of Stories Shooting for__:  10 units
 - __Total Weights of Stories for Sub0__:  11 units
@@ -263,16 +265,22 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - __Tests for Commenting System__:
   * These will need to be modified as functionality is added and the page is changed.
 
-- _Comment Section Appears_:  Go to the details view for any submission. Once there, underneath the abstract, there should be a section that says "Comments", gives instructions on how to comment, and a way to add comments.
+- _Comment Section Appears_:  Go to the details view for any submission. Once there, to the right of the abstract, there should be a button that says "New Comment", and mousing over it gives instructions.
   * For the time being, this should show up for all users and there is no filtering for comments.
+    * Filtering comments is still out of scope for iteration 5. However, we do make who made a comment anonymous as needed.
+  * Tested on Heroku on 12-08. Good.
 
-- _Create a Comment with selected text_:  Highlight text in the abstract area. Select the add comment button; a promt should appear asking you to enter a comment. First, hit cancel and ensure no new comment appears in the Comments section. Then, without highlighting any text, select the comment button, and hit comment without entering any text; no new comment should appear. Again, select the comment button, enter text this time, and hit OK; a new comment shouild appear showing "No Associated Quotation", the comment, who it was made by and the timestamp, a way to see comments on the comment, and buttons with extra features. Now, highlight text in the abstract, hit comment, enter text, and hit OK. The same style of comment should appear under the previous, but this time, it has the quoted. Now, go into the database for the submission; check that the comments array is populated with the comments made.
+- _Create a Comment with selected text_:  Highlight text in the abstract area. Select the new comment button; a prompt should appear asking you to enter a comment. First, hit cancel and ensure no new comment appears in the Comments section. Then, without highlighting any text, select the comment button, and hit comment without entering any text; no new comment should appear. Again, select the comment button, enter text this time, and hit OK; a new comment should appear showing with the comment's text and who it was made by. There will be a way to see comments on the comment (a dropdown), a respond button, and a list attached to it with extra features. Now, highlight text in the abstract, hit comment, enter text, and hit OK. The same style of comment should appear under the previous. Now, go into the database for the submission; check that the comments array is populated with the comments made.
+  * Tested on Heroku on 12-08. Good.
 
-- _Deleting a comment_:  First, log into an account without admin privileges. If there are no submissions for the account viewable, make a new one. View a submission and make a comment on it (process is outlined above if you need a tutorial). For the new comment, ensure that no "Delete Comment" button has appeared. THen, log into an account with admin privileges. View a submission and make a comment if there isn't one yet. On that comment, there should be a button to "Delete Comment." Click delete comment, hit cancel, make sure it's still there. Click it again, hit OK, make sure the comment disappears. THen, check the database to also ensure it's fully gone.
+- _Deleting a comment_:  First, log into an account without admin privileges. If there are no submissions for the account viewable, make a new one. View a submission and make a comment on it (process is outlined above if you need a tutorial). For the new comment, ensure that no "Delete Comment" button has appeared in the extra features drop-down. Then, log into an account with admin privileges. View a submission and make a comment if there isn't one yet. On that comment, there should be a button to "Delete Comment" in the drop down. Click delete comment, hit cancel, make sure it's still there. Click it again, hit OK, make sure the comment disappears. Then, check the database to also ensure it's fully gone.
+  * Tested on Heroku on 12-08. Good.
 
-- _View comment in context_:  Any type of user will work. Go into a submission, and make a comment with a selected quote. For the new comment, a "Show Comment in Context" button will appear. Click the button, a new window will pop-up; in the new window, you can see who made the comment, the comment itself, and the abstract with the quoted text bolded; make sure the correct quoted text is bolded. Exit the new window; you should still see the same details view without anything different from before hitting it. This will also work if no text was highlighted for the comment, it just will not have any bolded text.
+- _View details of comment_:  Any type of user will work. Go into a submission, and make a comment with a selected quote from the abstract. For the new comment, a "details" button will appear in the drop-down. Click the button, a new window will pop-up; in the new window, you can see who made the comment (unless your role is not a reviewer, admin, or cochair), the comment itself, the timestamp for when the comment was made, and the abstract with the quoted text bolded; make sure the correct quoted text is bolded. If no text was highlighted in the abstract, there will be no bolded text in the absract. Exit the new window; you should still see the same details view in the submission details without anything different from before hitting it.
+  * Tested on Heroku on 12-08. Good.
 
-- _Responding to Comments_:  Any type of user will work for this. Go into a submission without and comments, make a comment. For the new comment, a respond to comment button should appear. Click the button, then click cancel. Open the drop down that says show comments, there should not be any comments for the comment. Now, click respond to comment, don't add any text, and click OK; again, no new comment should appear for the comment. Click respond to comment, add text this time, hit OK; a new response to the comment should now appear. If you hit hide responses again, you shouldn't be able to see the comment. The response will have the comment, a delete button if you have admin privileges and who it was made by and when it was made; make sure to check privileges on the delete response button. As an admin, hit delete and then cancel, make sure it stays. Then, hit delete and OK, make sure it disappears. Add a new response for the comment with text. Go into the database. By now, there should only be the newly created response. Make sure that response is in the database and the deleted response isn't.
+- _Responding to Comments_:  Any type of user will work for this. Go into a submission without comments, make a comment. For the new comment, a respond to comment button should appear. Click the button, then click cancel. Open the drop down that says show comments, there should not be any comments for the comment. Now, click respond to comment, don't add any text, and click OK; again, no new comment should appear for the comment. Click respond to comment, add text this time, hit OK; a new response to the comment should now appear. If you hit hide responses again, you shouldn't be able to see the comment. The response will have the comment, a delete button if you have admin privileges and who it was made by and when it was made; make sure to check privileges on the delete response button. As an admin, hit delete and then cancel, make sure it stays. Then, hit delete and OK, make sure it disappears. Add a new response for the comment with text. Go into the database. By now, there should only be the newly created response. Make sure that response is in the database and the deleted response isn't.
+  * Tested on Heroku on 12-08. Good.
 
 - ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
   * This message is from iteration 4.
@@ -341,6 +349,17 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Did the story for hiding who made comments from users involved on a submission.
 - Fixed issue on how adviser approval is handled upon resubmission.
 - Fixed other group's issues with styling.
+- Added a warning indicator if a submission is not approved but has moved forward with the submission process.
+- Fixed layout of filters on sublist.
+
+####12-10
+- Improved subform controller.
+- Updated old manual tests for commenting to fit with the new view.
+  * Ran them all on Heroku while doing so. ALl passed.
+  * Still need to write new manual tests.
+- Fixed issue where a user could still see who made a comment by looking the details view.
+- Wrote more tests.
+- Styled more stuff.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
