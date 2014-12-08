@@ -1,12 +1,12 @@
 Meeting Times
 ====================
-- Tuesday (12/2/14): lab time, 3-5 (Hongya, Dalton, Emma, Otto was unavailable)
+- Tuesday (12/2/14): lab time (Hongya, Emma, Dalton, Otto), 3-5 (Hongya, Dalton, Emma)
 - Wednesday (12/3/14): 2-4 (Dalton, Emma, Otto, Hongya coming at 3)
-- Thursday (12/4/14): lab time, 12:30-2 (Emma, Hongya, Dalton)
-- Friday (12/5/14): lab time
+- Thursday (12/4/14): lab time (Hongya, Emma, Dalton, Otto), 12:30-2 (Emma, Hongya, Dalton)
+- Friday (12/5/14): lab time (Emma, Dalton, Otto, Hongya)
 - Saturday (12/6/14): 11:30-2 (Dalton, Emma, Otto)
 - Sunday (12/7/14):
-- Monday (12/8/14): lab time
+- Monday (12/8/14): lab time (Otto, Emma, Dalton), 2-3 (Dalton, Emma)
 - Tuesday (12/9/14): lab time
 - Wednesday (12/10/14):
 
@@ -23,6 +23,7 @@ Numeros Unos stories
 * ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
   * ~~add in adviser spaces for subform editor~~ Otto and Emma (12/4/14)
 * finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab, but still needs more pondering and time; can't figure out routing issue/what's going on - 5-7 jbs
+  * ~~add t-shirt size info back into submission form~~ Emma (12/8/14)
   *  ~~get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb~~ Emma (12/4/14)
 
 Done so Far
@@ -69,6 +70,10 @@ Done so Far
 
 ###December 8, Lab Time
 * Added reviewer as a role that can see some of the filters on the submission list. Also wrote some manual tests and looked at e2e testing again. (Dalton and Otto)
+* Added an abstract book page (Emma)
+
+###December 8, 2-3
+* Added a test for abstract book, went through and added filter so that only accepted submissions show in abstract book (Dalton, Emma)
 
 Specific Instances of Pair Programming
 =============================
@@ -82,6 +87,8 @@ Specific Instances of Pair Programming
 * Hongya, Dalton, Emma worked on making the feature presentation filter and showing the feature presentation on the details view (12/4/14)
 * Otto and Emma worked on a test that we eventually gave up :( (12/5/14)
 * Otto, Emma, Dalton worked on adding the place for room assignments (12/6/14)
+* Dalton, Otto worked on writing manual tests (12/8/14)
+* Dalton, Emma worked on adding a test and filter for abstract book (12/8/14)
 
 Communications with Customer
 ============================
@@ -136,3 +143,4 @@ Things to Show Off at Presentation
 * you can sort on the submission list page based on whether the submission is okay with being a feature presentation
 * you can search based on whether submissions are flagged for resubmissions or not
 * you can add and edit the room assignment
+* abstract preview page on admin page
