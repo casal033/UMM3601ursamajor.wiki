@@ -1,3 +1,13 @@
+[Meeting Times](#meeting) <br>
+[Our Stories](#stories) <br>
+[Progress Reports](#completed) <br>
+[Pair Programming](#teamwork) <br>
+[Communications with Customer](#customer) <br>
+[Testing](#testing) <br>
+[Our Initial Estimations](#estimating) <br>
+[Presentation Plans](#presentation)
+
+<a name="meeting" />
 Meeting Times
 ====================
 - Tuesday (12/2/14): lab time (Hongya, Emma, Dalton, Otto), 3-5 (Hongya, Dalton, Emma)
@@ -10,6 +20,7 @@ Meeting Times
 - Tuesday (12/9/14): lab time
 - Wednesday (12/10/14):
 
+<a name="stories" />
 Numeros Unos stories
 ====================
 * ~~check in submission form should be umn.edu instead of morris.umn.edu - 1.5 jbs~~ Emma && Hongya (12/2/14)
@@ -26,6 +37,7 @@ Numeros Unos stories
   * ~~add t-shirt size info back into submission form~~ Emma (12/8/14)
   *  ~~get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb~~ Emma (12/4/14)
 
+<a name="completed" />
 Done so Far
 ===========
 
@@ -75,6 +87,7 @@ Done so Far
 ###December 8, 2-3
 * Added a test for abstract book, went through and added filter so that only accepted submissions show in abstract book (Dalton, Emma)
 
+<a name="teamwork" />
 Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
@@ -90,6 +103,7 @@ Specific Instances of Pair Programming
 * Dalton, Otto worked on writing manual tests (12/8/14)
 * Dalton, Emma worked on adding a test and filter for abstract book (12/8/14)
 
+<a name="customer" />
 Communications with Customer
 ============================
 * Dalton, Hongya, and Emma went to Elena's office today to discuss questions (12/2/14)
@@ -106,6 +120,7 @@ Communications with Customer
   * Asked if any adviser should be able to approve a submission or what dealing with that should be.
   * Answered that only the first adviser listed (primary adviser) should be able to approve/reject submissions
 
+<a name="testing" />
 Testing
 =======
 * To test that the check in the submission form is for umn.edu, go to the homepage, login, and create a submission. Attempt to create submission with non umn.edu emails or without valid emails, will not let you submit the submission. Now try with all the emails as umn.edu and it will work. (12/2/14)
@@ -116,7 +131,7 @@ Testing
 * To test the room assignment editor sign-in as an admin or chair. Then go to the submission list and click on the details button of a submission, the room assignment editor is at the bottom. Change the current room or add a room assignment if it is blank, click submit, then to check that it updated refresh the page and it should be the input that you entered. Another test would be to get rid of the entered room and leave a blank space and submit, then reload the page. The value should stay as the previous entry, as we decided that you shouldn't be able to enter an empty room assignment. When a submission is created though, it has an empty room assignment. (12/8/14)
 * To test the filter drop-downs that relate to resubmissions sign as any non-presenter/advisor role and make your way to the submission list. You should see drop-downs on the left side below the search bar. Before going here make sure that there are several submissions that are flagged for resubmission and that have differing responses on whether or not they would like to be considered for the feature presentation. Then choose an option from one drop-down at a time and make sure that the submissions that appear have the correct requirements for being shown by this filter. Make sure that multiple filters at once work as well. Try signing in as reviewer to make sure that the Filter by review group drop-down is not shown. 
 
-
+<a name="estimating" />
 Estimates
 =========
 This iteration, we've decided to estimate the size of stories on a jelly bean scale of 1-10, 10 being the biggest and 1 being the smallest.
@@ -130,6 +145,7 @@ This iteration, we've decided to estimate the size of stories on a jelly bean sc
 * Another story to estimate was the adding of 2 additional advisers, for a total of 3. Although this isn't too difficult, advisers are implemented in a lot of places, and so it would be a lot of refactoring to correctly make 3 advisers. Therefore, we have decided this is about 5 jbs worth.
 * And the last story we have an estimate for is when someone logs in with a non-morris email, the program logs them in, but still gives them an error page. This makes it unable for them to log out without closing the browser or holding down the back button to find another link to go to. We're currently unsure how many jbs to designate to this story, but in theory maybe the ending result would be a button to log them out on the error page so that they can log back in correctly.
 
+<a name="presentation" />
 Things to Show Off at Presentation
 ==================================
 * notice telling presenter to send the email that is about to be generated
