@@ -65,7 +65,7 @@ Done so Far
 * Added a place for assigning rooms, including a text area and a button (Emma, Dalton, Otto)
 
 ###December 7, 6:30-7:10
-* Fixed some little bugs, such as testing that primary adviser's email must be morris and finishing up implementing roomAssignments to the entire site (Emma)
+* Fixed some little bugs, such as testing that primary adviser's email must be morris, making sure an email is only sent to adviser on resubmission if an adviser changes, and finishing up implementing roomAssignments to the entire site (Emma)
 
 Specific Instances of Pair Programming
 =============================
