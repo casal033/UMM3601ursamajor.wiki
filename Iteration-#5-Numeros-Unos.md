@@ -64,6 +64,9 @@ Done so Far
 ###December 6, 11:45-2:00
 * Added a place for assigning rooms, including a text area and a button (Emma, Dalton, Otto)
 
+###December 7, 6:30-7:10
+* Fixed some little bugs, such as testing that primary adviser's email must be morris and finishing up implementing roomAssignments to the entire site (Emma)
+
 Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
