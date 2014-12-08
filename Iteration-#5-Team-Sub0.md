@@ -247,24 +247,32 @@
 - Main wiki has tests from previous iteration (iteration 2, not sure if the Mongo team for iteration 3 wrote any manual tests) that can (and should!) be run by anyone. We will list manual tests relevant to our stories here.
 
 - __Tests for Resubmission Process__:
-  * The next three tests thoroughly test all new aspects introduced by the resubmission process. If any gaps are found in the testing, document what they are and make more tests to cover them.
   * These tests shouldn't change much for last iteration, but new ones may be needed.
+  * Tests were added for iteration 5.
 
 - _Admin Privilege Accounts can Flag/Unflag for Resubmission_:  Log into an account with admin privileges. Go to the admin page. Look at System Information and note the number of submissions flagged for resubmit and the number of unapproved resubmissions. Go to submission list. Go to the details view for a submission. Click the "Flag for Resubmission" button; the button should change to a "Remove Resubmit Flag" button. GO back to System Information. There should now be one more submission flagged for resubmit. Return to the deatils for the submission you flagged and click "Remove Resubmit Flag." Return to System Info once more and verify the number of flagged submissions is back to what it started at.
 Find another submission that you can log into with the appropriate presenter. Flag the submission for resubmission. Then, log into that presenter's account. View the submission that was flagged in the details view, there should not be a button for resubmitting the submission. Go to the make a new submission page; you should see a message at the top informing you that you have a submission flagged for resubmission. Return to the admin account and unflag the submission. Go back to the presenter and look at the submission in the details view. There should now be a button saying something like "Resubmit this submission."
   * This test is for thoroughly checking that the flags for resubmission are working everywhere.
-  * The button turning into an unflag button was lost in a commit somewhere. We are planning on reimplementing as time permits.
+  * The button turning into an unflag button was lost in a commit somewhere. We are planning on reimplementing as time permits. 12/08.
+  * Tested on Heroku on 12/08. Good other than the note above.
 
 - _A Presenter can Resubmit the Submission_:  Sign in as any user role that does NOT have admin privileges. If there is no current submission that the account is a presenter of, make a new submission. Once done, go to the details view of that submission. If one already existed, go to its details view. There should be a button towards the top right that say "Resubmit this Submission." Click it. Upon clicking, your submission will automatically be flagged for resubmission and you should be redirected to the submission form page. At the top, there will now be a message indicating that you have a submission flagged for resubmitting and it will be listed. Click it, and the information for it should all show up on the submission form. Additionally, there will be a new required field at the bottom for a comment on why you are resubmitting. Make some changes and add the comment. It will submit like a normal submission. Verify in the submissions DB that it shows up as a new submission with its comment, the id of the submission that it is a resubmission of, the boolean isPrimary is false, and resubmitFlag is false; make sure the original submission's resubmissionFlag is also false now. In the submission list, the submission will now have an indicator by the title signalling that it has a pending resubmission. GO into the details view; scroll down to see the resubmission that you just submitted. It will need to be approved by an admin before it becomes the new displayed submission. Go back to the submission list view, make sure only the original submission shows up. 
   * It's a good idea to follow up this test with the one directly below it.
+  * Tested on Heroku on 12/08. Good.
 
 - _An Admin can Approve a Resubmission_:  Have a non-admin user account create a submission, and make a resubmission for it; see previous test for how to do this. Go to the submission list on an admin account. Find the submission that had a resubmission done in the list, make sure the indicator by the title is present showing that the original submission has a resubmission. (The symbol looks like a triangle with an exclamation mark in it.) Go into details. Under the original submission you can see a resubmission with the comment of why it was resubmitted. Go to the details view for the presenter; the user should not be able to make another resubmission while there is a pending resubmission. Click on the trash can to delete it; hit cnacel; verify the resubmission is there. Repeat but actually delete the resubmission; make sure it is deleted in the database and the indicator in the submission list goes away. Have the user do another resubmission. Go into its details page and hit approve; cancel it; the submission is not made the new primary submission. Actually approve it this time; verify that the resubmitted submission is now the submission showing in the submission list and the original submission doesn't show up; verify there is no indicator saying that the submission has a pending resubmission in the submission list; verify the submission can be flagged for resubmission again. Now, go into the database for the submissions and make sure the the original submission has isPrimary set to false in the resubmissionData and the new submission has isPrimary set to true.
+  * Tested on Heroku on 12/08. Good.
 
 - _Test that only primary submissions show in sublist_: Make sure there is at least one non=primary submission; this can be done by making a resubmission and approving it. Go to System information for the admin; make sure the total number of submissions and number of non-primary submissions are correct. Go to the submission list; the number of submissions in there should be equal to the total number of submissions minus the number of non-primary submissions.
+  * Tested on Heroku on 12/08. Good.
+
+- _Test that advisers are handled appropriately on resubmission_: If a presenter does not have approval for a submission, no resubmit button should appear. The admin should still have the ability to flag for resubmission. Flag a submission for resubmission that has adviser approval. Proceed to resubmit the submission and change the primary adviser. upon resubmission, you should get a warning that you need to email the adviser or they will not know. Approve the resubmission. Check that the presentation no longer has adviser approval in the details view. Beside adviser approval in the details view once the resubmission is approved, there should be an indicator stating that the status is not the initial status, but the submission does not have adviser approval. 
+  * Tested on Heroku on 12/08. Good.
 
 
 - __Tests for Commenting System__:
   * These will need to be modified as functionality is added and the page is changed.
+  * Tests updated and added for iteration 5.
 
 - _Comment Section Appears_:  Go to the details view for any submission. Once there, to the right of the abstract, there should be a button that says "New Comment", and mousing over it gives instructions.
   * For the time being, this should show up for all users and there is no filtering for comments.
@@ -291,8 +299,6 @@ Find another submission that you can log into with the appropriate presenter. Fl
 
 - _Anonymity of Commentators_: Find a submission that has a review group and you are a presenter of. Make a comment on it as anyone. Log in as the admin. Verify that below the comment you can see who made it. Also, go into details and verify that you can see who made it. Next, log into the presenter of the submission (make sure the presenter is not a reviewer, chair, or admin). GO to the submission with the comment; make sure you can no longer see who made it below it. Also, go into details and verify you do not see who made it. Log in as a chair role and verify the same results occur as an admin would see. Log in as a reviewer who has the submission in their review group, verify they can see who made the comment in both places. Log into a reviewer not for the group the submission is in. Verify you cannot see the comment in either place.
   * Tested on localhost on 12-08. Good.
-
-
 
 - ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
   * This message is from iteration 4.
