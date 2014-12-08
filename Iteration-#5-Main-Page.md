@@ -62,7 +62,8 @@ General stories (typed in order of priority to customers)
 =========================================================
 * new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
 * ~~allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions~~
-* abstract book/exporting submission/comments
+* ~~abstract book/exporting submission/comments~~
+  * look into exporting the abstract book
 * ~~add in a place to store room assignments for each submission (editable by admin or chairs)~~
 * new drop downs based on:
   * ~~feature presentation~~
