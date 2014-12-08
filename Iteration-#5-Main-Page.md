@@ -60,15 +60,14 @@ Team 00111100 00110011 Stories
 
 General stories (typed in order of priority to customers)
 =========================================================
+* new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
 * ~~allowing multiple advisers (up to 3) - modify model, submissions in seed, other functions~~
+* ~~abstract book/exporting submission/comments~~
 * ~~add in a place to store room assignments for each submission (editable by admin or chairs)~~
 * new drop downs based on:
   * ~~feature presentation~~
   * ~~re-submission flagged~~
   * ~~pending re-submissions~~
     * ~~Fix resubmit approval button so review groups and room assignments are saved.~~
-* ~~abstract book/exporting submission/comments~~
-  * look into exporting the abstract book
-* new notification system (weighted heavily) little popups that tell changes or tell what types of changes were made
 * Ability to assign review groups to multiple submissions at once.
 * timeline history (pretty useless, but more difficult to implement)
