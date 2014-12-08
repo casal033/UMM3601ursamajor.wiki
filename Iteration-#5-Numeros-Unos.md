@@ -67,6 +67,9 @@ Done so Far
 ###December 7, 6:30-7:10
 * Fixed some little bugs, such as testing that primary adviser's email must be morris, making sure an email is only sent to adviser on resubmission if an adviser changes, and finishing up implementing roomAssignments to the entire site (Emma)
 
+###December 8, Lab Time
+* Added reviewer as a role that can see some of the filters on the submission list. Also wrote some manual tests and looked at e2e testing again. (Dalton and Otto)
+
 Specific Instances of Pair Programming
 =============================
 * Otto and Dalton made warning for presenter sending emails, researched login issue, started working on t-shirt change in form (12/2/14)
