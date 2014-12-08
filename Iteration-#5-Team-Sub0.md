@@ -287,10 +287,16 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * Tested on localhost on 12-08. Good.
 
 - _Comments on resubmission point to original submission_: Find a submission that you can comment on and resubmit. Select text in the abstract and comment on it. Resubmit the submission, make sure when doing so you modify the abstract. Approve the resubmission. Make a comment on the abstract of the now resubmitted submission. Verify both comments show up on the side. View the original comment's details, you should see the abstract from before you modified it with the comment bolding the text it originally quoted. View the new comment's details, you should see the current (new) abstract from after you modified it with the comment in the correct location. If testing on localhost, go into mongo explorer and verify the comments have the ids of the submissions they were made on.
+  * Tested on localhost on 12-08. Good.
+
+- _Anonymity of Commentators_: Find a submission that has a review group and you are a presenter of. Make a comment on it as anyone. Log in as the admin. Verify that below the comment you can see who made it. Also, go into details and verify that you can see who made it. Next, log into the presenter of the submission (make sure the presenter is not a reviewer, chair, or admin). GO to the submission with the comment; make sure you can no longer see who made it below it. Also, go into details and verify you do not see who made it. Log in as a chair role and verify the same results occur as an admin would see. Log in as a reviewer who has the submission in their review group, verify they can see who made the comment in both places. Log into a reviewer not for the group the submission is in. Verify you cannot see the comment in either place.
+  * Tested on localhost on 12-08. Good.
+
 
 
 - ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
   * This message is from iteration 4.
+- All manual tests were run on 12-08. Want to rerun before the iteration ends on Heroku.
 
 
 
