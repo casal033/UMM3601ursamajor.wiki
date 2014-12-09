@@ -174,6 +174,7 @@
   * Seriously, we are fixing A LOT of other people's broken stuff.
   * Modals for comments where applicable.
   * Make buttons more flexible for resubmission.
+  * We likely did more than I can remember to put on here.
 
 
 
@@ -398,6 +399,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Reimplemented the unflag button for admins.
 - Made a button for presenters to be brought to the place where they resubmit if submission is flagged.
 - Started implementing modals in comments where appropriate.
+  * Implemented for details and delete.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
