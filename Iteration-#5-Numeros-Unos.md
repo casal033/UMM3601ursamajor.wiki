@@ -33,8 +33,7 @@ Numeros Unos stories
   * ~~change rejection from true to false and change accepted from false to true - 1 jb~~ Dalton, Emma, Otto, and Hongya (12/3/14)
 * ~~adding a space for 2 additional advisers - 5 jbs~~ Dalton and Emma (12/3/14)
   * ~~add in adviser spaces for subform editor~~ Otto and Emma (12/4/14)
-* finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab, but still needs more pondering and time; can't figure out routing issue/what's going on - 5-7 jbs
-  * ~~add t-shirt size info back into submission form~~ Emma (12/8/14)
+* ~~finish t-shirt stuff, Mitch is planning on helping us during Thursday's lab, but still needs more pondering and time; can't figure out routing issue/what's going on - 5-7 jbs~~ Dalton, Otto (12/9/14)
   *  ~~get rid of t-shirt info in subform editor and schemas (subform and submission) - 1 jb~~ Emma (12/4/14)
 
 <a name="completed" />
@@ -86,6 +85,11 @@ Done so Far
 
 ###December 8, 2-3
 * Added a test for abstract book, went through and added filter so that only accepted submissions show in abstract book (Dalton, Emma)
+
+###December 9, Lab Time
+* Got t-shirt stuff to finally work in account info (Dalton, Otto)
+* Changed Maggie to just user (Emma)
+* Got an abstractbook test to work (Dalton, Emma)
 
 <a name="teamwork" />
 Specific Instances of Pair Programming
