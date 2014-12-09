@@ -400,6 +400,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Made a button for presenters to be brought to the place where they resubmit if submission is flagged.
 - Started implementing modals in comments where appropriate.
   * Implemented for details and delete.
+- Started setting up seed and preparing for the presentation.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
