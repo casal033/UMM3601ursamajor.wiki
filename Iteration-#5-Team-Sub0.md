@@ -107,6 +107,7 @@
     * Tested on localhost, no issues. Should be tested more thoroughly on Heroku.
     * Needs manual tests.
   * Manual test written. 12/08
+  * Modals implemented for details and delete. Not doing them for input due to being more complex.
 
 - __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
   * Estimate:  1 unit
