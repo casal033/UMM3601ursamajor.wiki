@@ -92,6 +92,7 @@ Done so Far
 * Got t-shirt stuff to finally work in account info (Dalton, Otto)
 * Changed Maggie to just user (Emma)
 * Got an abstractbook test to work (Dalton, Emma)
+* Added tests for filters on sublist (Otto, Hongya)
 
 <a name="teamwork" />
 Specific Instances of Pair Programming
