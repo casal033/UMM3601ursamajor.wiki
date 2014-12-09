@@ -173,4 +173,3 @@ Things to Show Off at Presentation
   * room assignment editing in sublist (really just keeps track of assigned room)
   * search capabilities on sublist page
   * edit multiple adviser titles in subform editor
-  * you can edit the titles of the subform in the subform editor
