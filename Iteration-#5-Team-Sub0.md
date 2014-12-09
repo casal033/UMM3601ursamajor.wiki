@@ -107,7 +107,7 @@
     * Tested on localhost, no issues. Should be tested more thoroughly on Heroku.
     * Needs manual tests.
   * Manual test written. 12/08
-  * Modals implemented for details and delete. Not doing them for input due to being more complex.
+  * Modals implemented for details and delete. Not doing them for input due to being more complex. 12/08
 
 - __Story__:  Refresh the page automatically after a resubmission is approved so the user doesn't have to manually.
   * Estimate:  1 unit
@@ -122,7 +122,8 @@
     * Needs to be THOROUGHLY tested.
     * Also, need to finish removing manual replacing of comments from patches in various locations.
   * Finished removing manual replacing of comments from the rest of the patch locations. 12/02. Comments are no longer being erased as desired.
-  * Automatically manually checked through other stories.
+  * This is automatically manually checked through other stories.
+    * We have also explicitly done testing for this.
 
 - __Total Weight of Stories Shooting for__:  10 units
 - __Total Weights of Stories for Sub0__:  11 units
@@ -218,6 +219,7 @@
   * Joe and Nic on Modal stuff.
   * Mitch, Jacob, and Joe on anonymity with comments.
   * Mitch and Jacob on writing, running, and debugging manual tests.
+  * Joe and Jacob on cleaning up various files.
 - Currently, we are probably sitting at right around 80% pair programming.
 
 - Here are a few of the various examples of collaboration (Separate category now as to not blur the line between collaboration and pair programming so much:
@@ -233,6 +235,8 @@
   * Jacob, Joe and Numero Unos on dropdowns for filtering.
   * Jacob, Peter, and Joe on styling.
   * Jacob, Joe, Peter, Mitch on debugging from testing.
+  * Members of each team on presentation set up.
+
 
 
 
@@ -401,6 +405,8 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Started implementing modals in comments where appropriate.
   * Implemented for details and delete.
 - Started setting up seed and preparing for the presentation.
+- Cleaned up subform controller even more.
+- Cleaned up subformeditor controller and HTML.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
