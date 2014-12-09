@@ -17,7 +17,7 @@ Meeting Times
 - Saturday (12/6/14): 11:30-2 (Dalton, Emma, Otto)
 - Sunday (12/7/14):
 - Monday (12/8/14): lab time (Otto, Emma, Dalton), 2-3 (Dalton, Emma)
-- Tuesday (12/9/14): lab time
+- Tuesday (12/9/14): lab time (Otto, Hongya, Emma, Dalton), 3-4:40, 6:31-7:30
 - Wednesday (12/10/14):
 
 <a name="stories" />
@@ -42,7 +42,8 @@ Done so Far
 
 ###December 2, Lab Time
 * warning for presenter to submit email or else the adviser won't get a notification to approve the submission, did some research on automatically sending emails - Otto and Dalton
-* warning if there isn't a morris email but let person continue - Hongya and Emma
+* warning if there isn't a morris email bu
+  * ~~add t-shirt size info back into submission form~~ Emma (12/8/14)t let person continue - Hongya and Emma
 * check in submission form should be umn.edu instead of morris.umn.edu - Hongya and Emma
 * visited with customer (see above section on communications with customer) - Emma, Dalton, Hongya
 * reject button in addition to approve button for adviser approval - Emma and Hongya
@@ -55,6 +56,7 @@ Done so Far
 * added status (withdrawn) which is activated when someone rejects a submission (or if a presenter pulls out). It's gray color scheme.
 * finished the rejectSubmission button with full functionality for a adviser/admin to reject a submission
 * added two more advisers spaces in the subform, submissions / seed, schemas, sublist, and fixed filters and other functions in sublist.controller.js
+  * ~~add t-shirt size info back into submission form~~ Emma (12/8/14)
 
 ###December 4, Lab Time
 * Added manual tests for everything implemented up to this point (Dalton and Hongya)
@@ -106,6 +108,8 @@ Specific Instances of Pair Programming
 * Otto, Emma, Dalton worked on adding the place for room assignments (12/6/14)
 * Dalton, Otto worked on writing manual tests (12/8/14)
 * Dalton, Emma worked on adding a test and filter for abstract book (12/8/14)
+* Hongya and Otto worked on adding automated tests for the sublist filters (12/9/14)
+* Dalton and Emma worked on editing an abstractbook test so that it passes (12/9/14)
 
 <a name="customer" />
 Communications with Customer
@@ -125,8 +129,8 @@ Communications with Customer
   * Answered that only the first adviser listed (primary adviser) should be able to approve/reject submissions
 
 <a name="testing" />
-Testing
-=======
+Manual Testing
+==============
 * To test that the check in the submission form is for umn.edu, go to the homepage, login, and create a submission. Attempt to create submission with non umn.edu emails or without valid emails, will not let you submit the submission. Now try with all the emails as umn.edu and it will work. (12/2/14)
 * This test is very similar to the above, just enter an email that has umn.edu, but not the morris part and the warning will pop up. The email will pop up and the submission will still be sent, but the person with the non-morris email will not be able login to URSA-Major. (12/3/14)
 * To test the reject button, login as an admin. This will allow you to change the status of any given submission to the status "Awaiting Adviser Approval" then click on the submission and hit the reject button a window will pop-up, hitting ok will reject the submission and open a window to send an email to the admin. Currently it is sent to the admin@admin.com which will need to be changed to from being hard-coded to a dynamic variable. Now the status will be withdrawn. Hitting the approve button once the submission has been rejected will still change the status to "Reviewing in Process." One thing that we noticed upon testing this was that hitting approve once a submission had been withdrawn or rejected, will not change the comment for the status. This actually is not bug, as the comment on the status should be something that is changed manually. (12/4/14)
@@ -152,15 +156,20 @@ This iteration, we've decided to estimate the size of stories on a jelly bean sc
 <a name="presentation" />
 Things to Show Off at Presentation
 ==================================
-* notice telling presenter to send the email that is about to be generated
-* new check that allows presenter to submit a submission even if someone is using a umn email (instead of morris.umn.edu), including warning the presenter that there is a non-morris but UofM email address
-* reject submission button that currently sends emails to presenters (upon asking) and admins
-* reject button also activates local array to change status automatically
-* new status! Withdrawn
-* 2 coAdviser spots on subform and recognizes them on sublist
-* only primary adviser can reject/approve submissions
-* you can edit the titles of the subform in the subform editor
-* you can sort on the submission list page based on whether the submission is okay with being a feature presentation
-* you can search based on whether submissions are flagged for resubmissions or not
-* you can add and edit the room assignment
-* abstract preview page on admin page
+* signed in as User
+  * 2 more co adviser spots
+  * submit a submission, with incorrect emails
+    * primary adviser and primary presenter must be morris
+    * co advisers and presenters can be just umn
+  * notice telling user to send the email that will be generated
+  * recognizes co advisers on sublist
+* signed in as Adviser
+  * reject submission button sends email to admin, but only to presenter upon asking
+  * rejecting changes status to Withdrawn automatically
+  * only primary adviser can reject/approve submissions
+* signed in as Admin
+  * abstract book
+  * room assignment editing in sublist (really just keeps track of assigned room)
+  * search capabilities on sublist page
+  * edit multiple adviser titles in subform editor
+  * you can edit the titles of the subform in the subform editor
