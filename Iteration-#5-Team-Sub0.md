@@ -151,6 +151,7 @@
   * Writing clean code, commenting code, commenting out incomplete code and commenting on it.
     * _Elena stressed this as being as important as a story!!!_
     * Commented and organized code on subform. 12/03.
+    * We have commented on code and organized it in several other places. 12/10.
   * Getting rid of our picture on the site!
     * Removed on 12/04.
   * Make the website look good throughout. Lots of stylizing here. Fixing little issues.
@@ -158,6 +159,7 @@
       * Feedback from Jeremy: Thought it looked nice and intuitive. 12/05.
     * We are experimenting with how it looks on various mobile platforms since that is a possibility for what students may use. 12/02
       * As of 12/05, it should be looking good for all views that aren't limited to admins.
+      * As of 12/10, it is functional for all views on mobile (maybe not the prettiest though).
     * Working with Team 10 on replacing confirmation pop-ups with modals. Helps avoid issues with pop-up blockers. -12/04
 
 - __Additional Work Done__: 
@@ -258,6 +260,7 @@
 - Wrote tests for resubmission functions in sublist.
 - Wrote tests for the check email functions in subform.
 - As of 12/07, all the tests (except Emma's old 2) have been written by us. There are 42 tests at the time of writing this.
+- As of 12/10, more than 80% of the automated tests written are our teams.
 
 
 - __Manual Tests__:
@@ -274,6 +277,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
   * This test is for thoroughly checking that the flags for resubmission are working everywhere.
   * The button turning into an unflag button was lost in a commit somewhere. We are planning on reimplementing as time permits. 12/08.
   * Tested on Heroku on 12/08. Good other than the note above.
+    * Note above has been fixed since then.
 
 - _A Presenter can Resubmit the Submission_:  Sign in as any user role that does NOT have admin privileges. If there is no current submission that the account is a presenter of, make a new submission. Once done, go to the details view of that submission. If one already existed, go to its details view. There should be a button towards the top right that say "Resubmit this Submission." Click it. Upon clicking, your submission will automatically be flagged for resubmission and you should be redirected to the submission form page. At the top, there will now be a message indicating that you have a submission flagged for resubmitting and it will be listed. Click it, and the information for it should all show up on the submission form. Additionally, there will be a new required field at the bottom for a comment on why you are resubmitting. Make some changes and add the comment. It will submit like a normal submission. Verify in the submissions DB that it shows up as a new submission with its comment, the id of the submission that it is a resubmission of, the boolean isPrimary is false, and resubmitFlag is false; make sure the original submission's resubmissionFlag is also false now. In the submission list, the submission will now have an indicator by the title signalling that it has a pending resubmission. GO into the details view; scroll down to see the resubmission that you just submitted. It will need to be approved by an admin before it becomes the new displayed submission. Go back to the submission list view, make sure only the original submission shows up. 
   * It's a good idea to follow up this test with the one directly below it.
@@ -322,6 +326,7 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - ALL TESTS WERE RUN AFTER DEPLOYING TO HEROKU FOR THE LAST TIME ON 11/24. NO ISSUES.
   * This message is from iteration 4.
 - All manual tests were run on 12-08. Want to rerun before the iteration ends on Heroku.
+- All manual tests were run on 12-10 on Heroku before the presentation. Good!
 
 
 
@@ -407,6 +412,8 @@ Find another submission that you can log into with the appropriate presenter. Fl
 - Started setting up seed and preparing for the presentation.
 - Cleaned up subform controller even more.
 - Cleaned up subformeditor controller and HTML.
+- Cleaned more and fixed bugs.
+- Practiced presentation.
 
 ####Heroku deployment.
 - Deployed to for testing every day since 12-04. 
