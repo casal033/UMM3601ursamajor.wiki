@@ -17,7 +17,7 @@ Meeting Times
 - Saturday (12/6/14): 11:30-2 (Dalton, Emma, Otto)
 - Sunday (12/7/14):
 - Monday (12/8/14): lab time (Otto, Emma, Dalton), 2-3 (Dalton, Emma)
-- Tuesday (12/9/14): lab time (Otto, Hongya, Emma, Dalton), 3-4:40, 6:31-7:30
+- Tuesday (12/9/14): lab time (Otto, Hongya, Emma, Dalton), 3-4:40 (Emma, Dalton)
 - Wednesday (12/10/14): 2-4 (Dalton, Emma)
 
 <a name="stories" />
@@ -93,6 +93,9 @@ Done so Far
 * Changed Maggie to just user (Emma)
 * Got an abstractbook test to work (Dalton, Emma)
 * Added tests for filters on sublist (Otto, Hongya)
+
+###December 9, 3-4:40
+* Last minor bug fixes in project before running the presentation today
 
 <a name="teamwork" />
 Specific Instances of Pair Programming
