@@ -18,7 +18,7 @@ Meeting Times
 - Sunday (12/7/14):
 - Monday (12/8/14): lab time (Otto, Emma, Dalton), 2-3 (Dalton, Emma)
 - Tuesday (12/9/14): lab time (Otto, Hongya, Emma, Dalton), 3-4:40, 6:31-7:30
-- Wednesday (12/10/14):
+- Wednesday (12/10/14): 2-4 (Dalton, Emma)
 
 <a name="stories" />
 Numeros Unos stories
