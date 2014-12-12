@@ -95,7 +95,7 @@ Done so Far
 * Added tests for filters on sublist (Otto, Hongya)
 
 ###December 9, 3-4:40
-* Last minor bug fixes in project before running the presentation today
+* Last minor bug fixes in project before running the presentation today (Emma and Dalton)
 
 <a name="teamwork" />
 Specific Instances of Pair Programming
