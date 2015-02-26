@@ -2,6 +2,7 @@
 * Change detail view to see title, presenter(s), adviser(s), and abstract
   * Have the rest hidden in a drop down
 * Add names to votes on status of a submission
+* Need to populate our submissions for testing and presenting
 * Create tab in admin page for assigning submissions to review groups
 * Room Assignments
   * Create tab in Admin page
@@ -9,7 +10,8 @@
   * Alerts for conflicts of advisers or presenters
   * Feature presentation room assignments
 * Abstract Book
-  * Need to be able to add 
+  * Need to be able to add pages
+  * Need to be able to export book
 * Re-submission behavior
   * What if un-need changes are made like adviser?
 * Voting for feature presentation system
