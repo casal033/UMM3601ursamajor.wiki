@@ -1,7 +1,8 @@
 # Stories
 * Change detail view to see title, presenter(s), adviser(s), and abstract
   * Have the rest hidden in a drop down
-* Add names to votes on status of a submission
+* Add reviewer names to votes on status of a submission
+* Prioritize submission view based on conflict of votes
 * Need to populate our submissions for testing and presenting
 * Create tab in admin page for assigning submissions to review groups
 * Room Assignments
