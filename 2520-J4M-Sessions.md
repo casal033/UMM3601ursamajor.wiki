@@ -1,6 +1,22 @@
-* Add names to votes on status of a submission
+# Stories
 * Change detail view to see title, presenter(s), adviser(s), and abstract
   * Have the rest hidden in a drop down
-* 
-* 
-* Email everyone upon status change, admin can turn off emails to specific person if complains
+* Add names to votes on status of a submission
+* Create tab in admin page for assigning submissions to review groups
+* Room Assignments
+  * Create tab in Admin page
+  * Have a way to input current rooms available for use
+  * Alerts for conflicts of advisers or presenters
+  * Feature presentation room assignments
+* Abstract Book
+  * Need to be able to add 
+* Re-submission behavior
+  * What if un-need changes are made like adviser?
+* Voting for feature presentation system
+  * Mark submission as potential feature presentation
+* Email everyone upon status change, admin can turn off emails to specific person if complains.
+  * Notify if person is main presenter/adviser
+
+# Questions
+* Behavior of make submission
+  * Should it auto fill or use privilege rights?
