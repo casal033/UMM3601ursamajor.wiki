@@ -1,6 +1,7 @@
 # Stories
 * Change detail view to see title, presenter(s), adviser(s), and abstract
   * Have the rest hidden in a drop down
+  * Clean up the resubmission that shows up when there is one pending.
 * Add reviewer names to votes on status of a submission
 * Prioritize submission view based on conflict of votes
 * Need to populate our submissions for testing and presenting
