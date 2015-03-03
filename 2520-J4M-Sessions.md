@@ -22,6 +22,9 @@
   * Mark submission as potential feature presentation
 * Email everyone upon status change, admin can turn off emails to specific person if complains.
   * Notify if person is main presenter/adviser
+* Implementing a way to check for current year on submissions for various site areas. 
+  * We want this so that users aren't by default seeing all the submissions.
+  * Haven't approved this with customers, but feel it is obvious.
 
 # Questions
 * Behavior of make submission
