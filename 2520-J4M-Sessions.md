@@ -5,7 +5,8 @@
   * As of 3/03, all these stories should be complete. Ready for customer approval.
 * Add reviewer names to votes on status of a submission
 * Prioritize submission view based on conflict of votes
-* Need to populate our submissions for testing and presenting
+* ~~Need to populate our submissions for testing and presenting~~ 
+  * We believe this is good enough, for our needs. 3/03
 * Create tab in admin page for assigning submissions to review groups
 * Room Assignments
   * Create tab in Admin page
