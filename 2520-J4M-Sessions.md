@@ -7,9 +7,9 @@
 * Prioritize submission view based on conflict of votes
 * ~~Need to populate our submissions for testing and presenting~~ 
   * We believe this is good enough, for our needs. 3/03
-* Create tab in admin page for assigning submissions to review groups
+* ~~Create tab in admin page for assigning submissions to review groups~~
 * Room Assignments
-  * Create tab in Admin page
+  * ~~Create tab in Admin page~~
   * Have a way to input current rooms available for use
   * Alerts for conflicts of advisers or presenters
   * Feature presentation room assignments
