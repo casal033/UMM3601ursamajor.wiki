@@ -16,8 +16,8 @@
 * Abstract Book
   * Need to be able to add pages
   * Need to be able to export book
-* ~~Re-submission behavior~~
-  * ~~What if un-need changes are made like adviser?~~
+* Re-submission behavior
+  * What if un-need changes are made like adviser?
 * Voting for feature presentation system
   * Mark submission as potential feature presentation
 * Email everyone upon status change, admin can turn off emails to specific person if complains.
