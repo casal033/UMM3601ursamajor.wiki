@@ -28,3 +28,4 @@
 * Implementing a way to check for current year on submissions for various site areas. 
   * We want this so that users aren't by default seeing all the submissions.
   * Haven't approved this with customers, but feel it is obvious.
+* Start interaction testing with URS members other than direct customers.
