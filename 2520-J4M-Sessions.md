@@ -47,7 +47,7 @@
  * Thank you for your cooperation! Please go to: https://ursa-major-project.herokuapp.com/
  * Login with your X500 umn email by choosing the "Google+" button.
  * Please go to the "Submissions List" tab and choose a submission in your review group to.
-  * Highlight some interesting text in the abstract and post a comment, let us know what comments you made.
+   * Highlight some interesting text in the abstract and post a comment, let us know what comments you made.
  * In "Submissions List" still, choose a submission in that has a status of "Reviewing in Process" or  "Revisions Needed" and vote on what the status should be, let us know what you voted for.
  * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
  * Play around with URSA-Major, are there any features we did not include that you believe should be?
