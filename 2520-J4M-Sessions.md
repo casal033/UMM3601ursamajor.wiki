@@ -29,3 +29,26 @@
   * We want this so that users aren't by default seeing all the submissions.
   * Haven't approved this with customers, but feel it is obvious.
 * Start interaction testing with URS members other than direct customers.
+* Should we have a user's review group shown somewhere on the website?
+* Check wordings in emails currently being sent out (like adviser approval when submitting)
+* When setting my group to 2, I saw a submission from group 0 in my review tab, but I am the adviser of this...
+
+#Questions for Testing
+* Adviser
+  * You will receive a email from an advisee who needs your approval on their submission. Please follow the instructions given in the email to approve the submission.
+  * Were the instructions for approving a submission easy to follow? If no, why so?
+
+* Reviewer
+  * Please go to: https://ursa-major-project.herokuapp.com/
+  * Login with your X500 umn email by choosing the "Google+" button.
+  * Notify us when this has happened, we will then alter your role in the system.
+  * Shortly we will get back you with the guiding survey questions about the URSA-Major website.
+
+  * Thank you for your co-operation! Please go to: https://ursa-major-project.herokuapp.com/
+  * Login with your X500 umn email by choosing the "Google+" button.
+  * Please go to the "Submissions List" tab and choose a submission in your review group to post a comment on.
+  * While 
+
+* Chair
+
+* Admin
