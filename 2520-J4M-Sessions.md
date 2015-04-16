@@ -1,4 +1,4 @@
-# Stories
+``# Stories
 * ~~Change detail view to see title, presenter(s), adviser(s), and abstract~~
   * ~~Have the rest hidden in a drop down~~
   * ~~Clean up the resubmission that shows up when there is one pending.~~
@@ -36,6 +36,14 @@
 * Adviser
   * You will receive a email from an advisee who needs your approval on their submission. Please follow the instructions given in the email to approve the submission.
   * Were the instructions for approving a submission easy to follow? If no, why so?
+
+* Presenter
+ * Please go to: https://ursa-major-project.herokuapp.com/
+ * Login with your X500 umn email by choosing the "Google+" button.
+ * Now navigate to "Create a Submission" and create a test submission. 
+ * See if it shows up in "Submissions List".
+ * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
+ * Play around with URSA-Major, are there any features we did not include that you believe should be?
 
 * Reviewer
  * Please go to: https://ursa-major-project.herokuapp.com/
@@ -89,5 +97,7 @@
  * Now please navigate to the "Admin" tab. 
  * Then navigate to the "Edit Users" tab. Please select {Insert name here} and change their role to "reviewer" and assign them to group 4.
  * Then navigate to the "Edit Review Groups" tab. Please select {Insert submission name here} and change it's group to group 4.
+ * Then navigate to the "Edit Status Options" tab. Create a new status and play with the settings.
+ * Then navigate to the "Edit the Submission Form" tab. Add some text in the {Enter section} section. Check the submission form, did the changes stay?
  * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
  * Play around with URSA-Major, are there any features we did not include that you believe should be?
