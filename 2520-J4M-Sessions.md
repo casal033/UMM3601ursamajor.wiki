@@ -43,10 +43,9 @@
  * Notify us when this has happened, we will then alter your role in the system.
  * Shortly we will get back you with the guiding survey questions about the URSA-Major website.
 
-
  * Thank you for your cooperation! Please go to: https://ursa-major-project.herokuapp.com/
  * Login with your X500 umn email by choosing the "Google+" button.
- * Please go to the "Submissions List" tab and choose a submission in your review group to.
+ * Please go to the "Submissions List" tab and choose a submission in your review group that has a status of "Reviewing in Process" or  "Revisions Needed".
    * Highlight some interesting text in the abstract and post a comment, let us know what comments you made.
  * In "Submissions List" still, choose a submission in that has a status of "Reviewing in Process" or  "Revisions Needed" and vote on what the status should be, let us know what you voted for.
  * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
@@ -59,12 +58,36 @@
  * Notify us when this has happened, we will then alter your role in the system.
  * Shortly we will get back you with the guiding survey questions about the URSA-Major website.
 
- * In "Submissions List" still, flag a submission that has a status of "Revisions Needed", Let us know which one you flagged.
- * In "Submissions List" still, approve a  submission that is pending a re-submission in your review group, Let us know which one you approved. 
-
+ * Thank you for your cooperation! Please go to: https://ursa-major-project.herokuapp.com/
+ * Login with your X500 umn email by choosing the "Google+" button.
+ * Please go to the "Submissions List" tab and choose a submission that has a status of "Reviewing in Process" or  "Revisions Needed".
+   * Highlight some interesting text in the abstract and post a comment, let us know what comments you made.
+ * In "Submissions List" still, choose a submission in that has a status of "Reviewing in Process" or  "Revisions Needed" and vote on what the status should be, let us know what you voted for.
+ * In "Submissions List" still, flag a submission that has a status of "Revisions Needed", let us know which one you flagged.
+ * In "Submissions List" still, approve a  submission that is pending a re-submission, let us know which one you approved. 
+ * In "Submissions List" still, change the status of a "Reviewing in Process" or  "Revisions Needed" submission, let us know which one you changed.
+ * Now please navigate to the "Chair" tab. 
+ * Then navigate to the "Edit Users" tab. Please select {Insert name here} and change their role to "reviewer" and assign them to group 4.
+ * Then navigate to the "Edit Review Groups" tab. Please select {Insert submission name here} and change it's group to group 4.
+ * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
+ * Play around with URSA-Major, are there any features we did not include that you believe should be?
 
 * Admin
  * Please go to: https://ursa-major-project.herokuapp.com/
  * Login with your X500 umn email by choosing the "Google+" button.
  * Notify us when this has happened, we will then alter your role in the system.
  * Shortly we will get back you with the guiding survey questions about the URSA-Major website.
+
+ * Thank you for your cooperation! Please go to: https://ursa-major-project.herokuapp.com/
+ * Login with your X500 umn email by choosing the "Google+" button.
+ * Please go to the "Submissions List" tab and choose a submission that has a status of "Reviewing in Process" or  "Revisions Needed".
+   * Highlight some interesting text in the abstract and post a comment, let us know what comments you made.
+ * In "Submissions List" still, choose a submission in that has a status of "Reviewing in Process" or  "Revisions Needed" and vote on what the status should be, let us know what you voted for.
+ * In "Submissions List" still, flag a submission that has a status of "Revisions Needed", let us know which one you flagged.
+ * In "Submissions List" still, approve a  submission that is pending a re-submission, let us know which one you approved. 
+ * In "Submissions List" still, change the status of a "Reviewing in Process" or  "Revisions Needed" submission, let us know which one you changed.
+ * Now please navigate to the "Admin" tab. 
+ * Then navigate to the "Edit Users" tab. Please select {Insert name here} and change their role to "reviewer" and assign them to group 4.
+ * Then navigate to the "Edit Review Groups" tab. Please select {Insert submission name here} and change it's group to group 4.
+ * Were there any tasks that were difficult or not intuitive? If so, what were they and why?
+ * Play around with URSA-Major, are there any features we did not include that you believe should be?
