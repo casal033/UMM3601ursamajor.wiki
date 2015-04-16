@@ -30,7 +30,7 @@
   * Haven't approved this with customers, but feel it is obvious.
 * Start interaction testing with URS members other than direct customers.
 * Check wordings in emails currently being sent out (like adviser approval when submitting)
-* When setting my group to 2, I saw a submission from group 0 in my review tab, but I am the adviser of this.
+* Review group tab filter not working in submission list
 
 #Questions for Testing
 * Adviser
