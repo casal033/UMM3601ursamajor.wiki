@@ -14,22 +14,25 @@
   * ~~Alerts for conflicts of advisers or presenters~~
   * ~~Feature presentation room assignments~~
   * Talking with the customer we decided this story was not needed. 4/15
-* Abstract Book
-  * Need to be able to add pages
-  * Need to be able to export book / copy pasta
-* Re-submission behavior
-  * What if un-need changes are made like adviser?
+* ~~Abstract Book~~
+  * ~~Need to be able to add pages~~
+  * ~~Need to be able to export book / copy pasta~~
+  * Moved to "Finishing up Stories"
+* ~~Re-submission behavior~~
+  * ~~What if un-need changes are made like adviser?~~
+  * Moved to "Finishing up Stories"
 * ~~Voting for feature presentation system~~
   * ~~Mark submission as potential feature presentation~~
   * Talking with the customer we decided this story was not needed. 4/15
 * ~~Email everyone upon status change, admin can turn off emails to specific person if complains.~~
   * ~~Notify if person is main presenter/adviser~~
   * Talking with the customer we decided this story was not needed. 4/15
-* Implementing a way to check for current year on submissions for various site areas. 
-  * We want this so that users aren't by default seeing all the submissions.
-  * Haven't approved this with customers, but feel it is obvious.
+* ~~Implementing a way to check for current year on submissions for various site areas.~~
+  * ~~We want this so that users aren't by default seeing all the submissions.~~
+  * ~~Haven't approved this with customers, but feel it is obvious.~~
+  * Moved to "Finishing up Stories"
 * ~~Start interaction testing with URS members other than direct customers.~~
-* Check wordings in emails currently being sent out (like adviser approval when submitting)
+* ~~Check wordings in emails currently being sent out (like adviser approval when submitting)~~
 * ~~Review group tab filter not working in submission list~~
 
 #Finishing Up Stories
@@ -44,6 +47,7 @@
 * Remove old login fields (email & password)
   * Possibly remove login page?
 * Should we remove information from old submissions?
+* Possible new stories to come still with user testing currently happening.
 
 #Questions for Testing
 * Adviser
