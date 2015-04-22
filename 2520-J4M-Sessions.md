@@ -38,7 +38,7 @@
 #Finishing Up Stories
 * Adviser rejection message wording should be looked at
 * Modifying the year check to include this and last year submissions 
-  * (ie. fall 2014-spring 2015)
+  * (ie. fall 2014 - spring 2015)
 * Look at re-submission behavior
   * Consider on adviser change
 * Abstract book
