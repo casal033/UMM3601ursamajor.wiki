@@ -1,4 +1,4 @@
-``# Stories
+# Stories
 * ~~Change detail view to see title, presenter(s), adviser(s), and abstract~~
   * ~~Have the rest hidden in a drop down~~
   * ~~Clean up the resubmission that shows up when there is one pending.~~
@@ -28,9 +28,22 @@
 * Implementing a way to check for current year on submissions for various site areas. 
   * We want this so that users aren't by default seeing all the submissions.
   * Haven't approved this with customers, but feel it is obvious.
-* Start interaction testing with URS members other than direct customers.
+* ~~Start interaction testing with URS members other than direct customers.~~
 * Check wordings in emails currently being sent out (like adviser approval when submitting)
-* Review group tab filter not working in submission list
+* ~~Review group tab filter not working in submission list~~
+
+#Finishing Up Stories
+* Adviser rejection message wording should be looked at
+* Modifying the year check to include this and last year submissions (ie. fall 2014-spring 2015)
+* Look at re-submission behavior
+  * Consider on adviser change
+* Abstract book
+  * Copy / pasta exporting formatting
+  * Modal way, copying fields
+  * Maybe auto-highlight?
+* Remove old login fields (email & password)
+  * Possibly remove login page?
+* Should we remove information from old submissions?
 
 #Questions for Testing
 * Adviser
