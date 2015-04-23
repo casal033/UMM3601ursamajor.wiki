@@ -42,8 +42,8 @@
 * Tab for non-primary submissions.
 * Look at re-submission behavior
   * Consider on adviser change
-* Abstract book
-  * Copy / pasta exporting formatting
+* ~~Abstract book~~
+  * ~~Copy / pasta exporting formatting~~
   * ~~Modal way, copying fields? Can't do this.~~
   * ~~Maybe auto-highlight? Can't do this.~~
 * ~~Remove old login fields (email & password)~~
