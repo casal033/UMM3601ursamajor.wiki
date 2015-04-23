@@ -36,7 +36,7 @@
 * ~~Review group tab filter not working in submission list~~
 
 #Finishing Up Stories
-* Adviser rejection message wording should be looked at
+* ~~Adviser rejection message wording should be looked at. Modified it, good enough.~~
 * ~~Modifying the year check to include the full academic year.~~ 
   * ~~(ie. fall 2014 - spring 2015)~~
 * Tab for non-primary submissions.
