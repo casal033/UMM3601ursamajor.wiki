@@ -40,16 +40,16 @@
 * ~~Modifying the year check to include the full academic year.~~ 
   * ~~(ie. fall 2014 - spring 2015)~~
 * Tab for non-primary submissions.
-* Look at re-submission behavior
-  * Consider on adviser change
+* ~~Look at re-submission behavior~~
+  * ~~Consider on adviser change~~
 * ~~Abstract book~~
   * ~~Copy / pasta exporting formatting~~
   * ~~Modal way, copying fields? Can't do this.~~
   * ~~Maybe auto-highlight? Can't do this.~~
 * ~~Remove old login fields (email & password)~~
   * ~~Possibly remove login page? Decided not going to do that. Instead, add basic description of website.~~
-* Should we remove information from old submissions?
-  * T-shirt size in particular if time.
+* ~~Should we remove information from old submissions?~~
+  * ~~T-shirt size in particular if time.~~
 * Possible new stories to come still with user testing currently happening.
 
 #Questions for Testing
